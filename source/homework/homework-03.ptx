@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="writing-assignment-3"
+  xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <title>Writing Assignment 3: Slope and Linear Relationships</title>
+
+  <introduction>
+    <p>
+      This assignment asks you to compare two linear relationships, then match one relationship
+      across four representations.
+    </p>
+    <p>
+      <ul>
+        <li><p>Show your work; an answer with no supporting work could receive reduced credit.</p></li>
+        <li><p>Every answer that asks you to describe or explain should be written in complete sentences.</p></li>
+        <li><p>Upload a clean, high-quality scan of both sides to Blackboard when complete.</p></li>
+      </ul>
+    </p>
+  </introduction>
+
+  <!-- ===================================================
+       PAGE 1: Laurie's Carpets (comparing two linear relationships)
+       =================================================== -->
+  <page>
+    <exercise xml:id="ex-carpet">
+      <title>Laurie's Carpets</title>
+      <introduction>
+        <p>
+          Laurie is getting prices to have the carpets at home cleaned. Company A charges $0.40
+          per square foot. Company B charges a $60 trip fee plus $0.25 per square foot. Let
+          <m>x</m> be the number of square feet cleaned and <m>y</m> be the total cost in dollars.
+        </p>
+      </introduction>
+
+      <task xml:id="ex-carpet-table">
+        <statement>
+          <p>
+            Complete the table.
+          </p>
+          <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+            <col width="30%" right="minor"/>
+            <col width="30%" right="minor"/>
+            <col width="30%"/>
+            <row header="yes" bottom="minor">
+              <cell>Square feet</cell>
+              <cell>Company A cost</cell>
+              <cell>Company B cost</cell>
+            </row>
+            <row bottom="minor"><cell>0</cell><cell>$0</cell><cell>$60</cell></row>
+            <row bottom="minor"><cell>100</cell><cell></cell><cell></cell></row>
+            <row bottom="minor"><cell>200</cell><cell></cell><cell></cell></row>
+            <row bottom="minor"><cell>300</cell><cell></cell><cell></cell></row>
+            <row bottom="minor"><cell>500</cell><cell></cell><cell></cell></row>
+            <row><cell>600</cell><cell></cell><cell></cell></row>
+          </tabular>
+        </statement>
+      </task>
+
+      <task xml:id="ex-carpet-graph">
+        <statement>
+          <p>
+            Graph both companies on the same grid. Choose a scale, number each axis evenly, and
+            give each axis a title with units. Label each line with A or B.
+          </p>
+          <image xml:id="img-carpet-grid" width="70%">
+            <shortdescription>A blank grid with arrows on both axes and no labels.</shortdescription>
+            <description>
+              <p>
+                A blank grid 12 squares wide and 12 squares tall, with an arrow along the bottom
+                edge and an arrow along the left edge. There are no numbers or axis titles.
+              </p>
+            </description>
+            <prefigure xmlns="https://prefigure.org" label="carpet-grid">
+              <diagram dimensions="(440,340)" margins="(40,35,10,10)">
+                <coordinates bbox="(0,0,12.8,12.8)">
+                  <grid spacings="((0,1,12),(0,1,12))" stroke="lightgray"/>
+                  <line endpoints="((0,0),(12.6,0))" stroke="#3E4A59" thickness="2" arrows="1"/>
+                  <line endpoints="((0,0),(0,12.6))" stroke="#3E4A59" thickness="2" arrows="1"/>
+                </coordinates>
+              </diagram>
+            </prefigure>
+          </image>
+        </statement>
+      </task>
+
+      <task xml:id="ex-carpet-equations" workspace="0.5in">
+        <statement>
+          <p>
+            Write an equation for each company's total cost <m>y</m> in terms of the number of
+            square feet <m>x</m>.
+          </p>
+          <p>
+            Company A: <fillin characters="20"/> Company B: <fillin characters="20"/>
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-carpet-proportional" workspace="1.25in">
+        <statement>
+          <p>
+            One of these relationships is proportional. Which one? Give one reason from your
+            table, one reason from your graph, and one reason from your equation.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-carpet-rooms" workspace="1.5in">
+        <statement>
+          <p>
+            Laurie wants to clean a <m>250</m> square foot bedroom and a <m>550</m> square foot
+            basement, and is allowed to hire a different company for each room. Which company
+            should Laurie hire for each room? Explain how you decided.
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+
+  <!-- ===================================================
+       PAGE 2: Ellery's Drive (one relationship, four representations)
+       =================================================== -->
+  <page>
+    <exercise xml:id="ex-drive">
+      <title>Ellery's Drive</title>
+      <introduction>
+        <p>
+          Ellery is driving home after a weekend away. Each card below is supposed to describe the
+          same trip, where <m>x</m> is the number of hours since Ellery left and <m>y</m> is
+          Ellery's distance from home in miles. Three of the cards match each other, and one does
+          not.
+        </p>
+        <sidebyside widths="48% 48%" margins="0%" valign="top">
+          <stack>
+            <p><term>Card A</term></p>
+            <p>
+              Ellery starts <m>270</m> miles from home and drives toward home at a steady speed
+              of <m>45</m> miles per hour.
+            </p>
+
+            <p><term>Card B</term></p>
+            <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+              <col right="minor"/>
+              <col right="minor"/>
+              <col right="minor"/>
+              <col right="minor"/>
+              <col/>
+              <row bottom="minor">
+                <cell><m>x</m></cell><cell>0</cell><cell>2</cell><cell>3</cell><cell>5</cell>
+              </row>
+              <row>
+                <cell><m>y</m></cell><cell>270</cell><cell>180</cell><cell>135</cell><cell>45</cell>
+              </row>
+            </tabular>
+
+            <p><term>Card C</term></p>
+            <p>
+              <md>
+                <mrow>y = -45x + 270</mrow>
+              </md>
+            </p>
+          </stack>
+
+          <stack>
+            <p><term>Card D</term></p>
+            <image xml:id="img-drive-card-d" width="100%">
+              <shortdescription>
+                A graph of distance from home that falls in a straight line from 270 miles at
+                0 hours to 0 miles at 5 hours.
+              </shortdescription>
+              <description>
+                <p>
+                  The horizontal axis is hours since leaving, from 0 to 7 in steps of 1. The
+                  vertical axis is miles from home, from 0 to 300 in steps of 30. The graph is a
+                  line segment from (0, 270) to (5, 0), with a dot at each endpoint.
+                </p>
+              </description>
+              <prefigure xmlns="https://prefigure.org" label="drive-card-d">
+                <diagram dimensions="(320,360)" margins="(60,50,20,18)">
+                  <coordinates bbox="(0,0,7.4,315)">
+                    <grid-axes hticks="(0,1,7)" vticks="(0,30,300)" h-zero-label="yes">
+                      <xlabel alignment="se">Hours since leaving</xlabel>
+                      <ylabel alignment="ne">Miles from home</ylabel>
+                    </grid-axes>
+
+                    <line endpoints="((0,270),(5,0))" stroke="#0072CE" thickness="4"/>
+                    <point p="(0,270)" fill="#0072CE" size="4"/>
+                    <point p="(5,0)" fill="#0072CE" size="4"/>
+                  </coordinates>
+                </diagram>
+              </prefigure>
+            </image>
+          </stack>
+        </sidebyside>
+      </introduction>
+
+      <task xml:id="ex-drive-table">
+        <statement>
+          <p>
+            Find the starting value and the rate of change for each card.
+          </p>
+          <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+            <col width="16%" right="minor"/>
+            <col width="37%" right="minor"/>
+            <col width="37%"/>
+            <row header="yes" bottom="minor">
+              <cell>Card</cell>
+              <cell>Starting value</cell>
+              <cell>Rate of change</cell>
+            </row>
+            <row bottom="minor"><cell>A</cell><cell></cell><cell></cell></row>
+            <row bottom="minor"><cell>B</cell><cell></cell><cell></cell></row>
+            <row bottom="minor"><cell>C</cell><cell></cell><cell></cell></row>
+            <row><cell>D</cell><cell></cell><cell></cell></row>
+          </tabular>
+        </statement>
+      </task>
+
+      <task xml:id="ex-drive-mismatch" workspace="1in">
+        <statement>
+          <p>
+            Which card does not match the other three? Explain how you know.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-drive-classmate" workspace="1.25in">
+        <statement>
+          <p>
+            A classmate says Card B does not match, because the outputs go down by <m>90</m>,
+            then by <m>45</m>, then by <m>90</m>. Explain what the classmate missed.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-drive-fix" workspace="1.25in">
+        <statement>
+          <p>
+            Explain how to fix the card that does not match so that it agrees with the other
+            three. Then use the cards that do match to find how many hours it takes Ellery to get
+            home.
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+
+  <!-- ===================================================
+       INSTRUCTOR KEY (not rendered)
+
+       Laurie's Carpets
+       Table: 100 sq ft A $40, B $85; 200 sq ft A $80, B $110;
+         300 sq ft A $120, B $135; 500 sq ft A $200, B $185;
+         600 sq ft A $240, B $210.
+       Graph: 50 sq ft per box horizontally, $20 per box vertically works.
+         A runs from (0,0) to (600,240); B runs from (0,60) to (600,210).
+         The lines cross at (400,160).
+       Equations: A is y = 0.40x. B is y = 0.25x + 60.
+       Proportional: Company A. Table: 0 sq ft costs $0, and y/x is always
+         0.40 (doubling the square feet doubles the cost). Graph: a straight
+         line through the origin. Equation: form y = kx with nothing added.
+         B fails each test: $60 at 0 sq ft, starts at (0,60), has + 60.
+       Rooms: bedroom 250 sq ft is A $100 vs B $122.50, so hire A. Basement
+         550 sq ft is A $220 vs B $197.50, so hire B. Total $317.50.
+         Under 400 sq ft A is cheaper; over 400 sq ft B is cheaper. Accept
+         reasoning from the graph (which line is lower) or from equations.
+
+       Ellery's Drive
+       Table: A, B, C all start at 270 with rate of change -45 (miles per
+         hour). D starts at 270 with rate of change -54. Accept "decreases
+         by 45 miles per hour" in place of -45.
+       Mismatch: Card D. It reaches home at 5 hours, so it drops 270 miles in
+         5 hours, or 54 mph. The other cards drop 45 mph and reach home at
+         6 hours.
+       Classmate: the x values do not go up by the same amount; the gaps are
+         2, 1, then 2 hours. 90/2 = 45, 45/1 = 45, 90/2 = 45 miles per hour,
+         so the rate is constant and Card B matches.
+       Fix: move the end of the line on Card D from (5,0) to (6,0), so the
+         line runs from (0,270) to (6,0). Home means y = 0:
+         0 = -45x + 270 gives x = 6 hours. Also accept 270/45 = 6.
+       =================================================== -->
+
+</worksheet>
