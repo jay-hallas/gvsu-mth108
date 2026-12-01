@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-6">
+<title>Group Quiz 6: Reading Linear Graphs and Equations</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+<li>When you finish, upload a clear scan of your completed quiz to Blackboard.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: reading a linear graph; equations from representations -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-6-reading-a-line">
+<introduction>
+<p>Use the graph of the line to answer each question.</p>
+<image width="50%">
+<shortdescription>A line on a coordinate grid from negative 8 to 8</shortdescription>
+<description><p>A coordinate grid with both axes running from negative 8 to 8, labeled every 2 units. A decreasing line passes through the points (negative 4, 6), (0, 3), (4, 0), and (8, negative 3).</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-6-line">
+<diagram dimensions="(340,340)" margins="(10,10,10,10)">
+<definition>f(x) = -0.75*x + 3</definition>
+<coordinates bbox="(-8.5,-8.5,8.5,8.5)">
+<grid-axes hticks="(-8,1,8)" hlabels="(-8,2,8)" vticks="(-8,1,8)" vlabels="(-8,2,8)" spacings="((-8,1,8),(-8,1,8))"/>
+<graph function="f" domain="(-6.667,8)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="0.25in">
+<statement><p><m>y</m>-intercept: <fillin characters="6"/> <m>x</m>-intercept: <fillin characters="6"/></p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>The slope of the line is <fillin characters="8"/>.</p></statement>
+</task>
+<task workspace="0.25in">
+<statement><p>Find <m>y</m> when <m>x = -4</m>. <fillin characters="6"/></p></statement>
+</task>
+<task workspace="0.25in">
+<statement><p>Find <m>x</m> when <m>y = -3</m>. <fillin characters="6"/></p></statement>
+</task>
+<task workspace="0.25in">
+<statement><p>The equation of the line is <fillin characters="12"/>.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-6-equations">
+<introduction>
+<p>For each line below, find the slope and the <m>y</m>-intercept, then write an equation in the form <m>y = mx + b</m>. Show how you found the slope.</p>
+</introduction>
+<task workspace="0.75in">
+<statement>
+<p>The line through the points <m>(2, 7)</m> and <m>(5, 16)</m>.</p>
+<p>Slope: <fillin characters="6"/> <m>y</m>-intercept: <fillin characters="6"/> Equation: <fillin characters="12"/></p>
+</statement>
+</task>
+<task workspace="0.5in">
+<statement>
+<p>The line described by this table.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell>0</cell><cell>2</cell><cell>4</cell><cell>6</cell></row>
+<row><cell><m>y</m></cell><cell>9</cell><cell>6</cell><cell>3</cell><cell>0</cell></row>
+</tabular>
+<p>Slope: <fillin characters="6"/> <m>y</m>-intercept: <fillin characters="6"/> Equation: <fillin characters="12"/></p>
+</statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: a linear graph in context; interpreting slope          -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-6-candle">
+<introduction>
+<p>Harold lights a new candle and lets it burn until it is gone. The graph shows the height <m>H</m> of the candle, in inches, after it has burned for <m>t</m> hours.</p>
+<image width="80%">
+<shortdescription>Height of a candle over time, a decreasing line</shortdescription>
+<description><p>A grid with Time burning (hours) on the horizontal axis from 0 to 24, labeled every 4 hours, and Height of candle (inches) on the vertical axis from 0 to 12, labeled every 2 inches. A line goes from the point (0, 12) down to the point (24, 0).</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-6-candle">
+<diagram dimensions="(520,280)" margins="(50,45,160,25)">
+<coordinates bbox="(0,0,25,13)">
+<grid-axes hticks="(0,2,24)" hlabels="(0,4,24)" vticks="(0,1,12)" vlabels="(0,2,12)" spacings="((0,2,24),(0,1,12))" h-zero-label="yes">
+<xlabel alignment="se">Time burning (hours)</xlabel>
+<ylabel alignment="ne">Height of candle (inches)</ylabel>
+</grid-axes>
+<line endpoints="((0,12),(24,0))" stroke="#0072CE" thickness="3"/>
+<point p="(0,12)" size="3" fill="#0072CE"/>
+<point p="(24,0)" size="3" fill="#0072CE"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="0.75in">
+<statement>
+<p>What are the vertical and horizontal intercepts? Choose one and write a sentence explaining what it means in this situation.</p>
+<p>Vertical: <fillin characters="8"/> Horizontal: <fillin characters="8"/></p>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<p>Find the slope, including units, and write a sentence explaining what it means in this situation.</p>
+<p>Slope: <fillin characters="8"/> Units: <fillin characters="16"/></p>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<p>Find <m>H</m> when <m>t = 10</m>, and find <m>t</m> when <m>H = 3</m>. Then write an equation for <m>H</m> in terms of <m>t</m>.</p>
+<p><m>H</m> when <m>t = 10</m>: <fillin characters="6"/> <m>t</m> when <m>H = 3</m>: <fillin characters="6"/> Equation: <fillin characters="12"/></p>
+</statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-6-copier">
+<introduction>
+<p>The library copier charges <m>C = 0.15p</m> dollars to print <m>p</m> pages.</p>
+</introduction>
+<task workspace="0.75in">
+<statement>
+<p>What is the slope of this equation, including units? Write a sentence explaining what the slope means in this situation.</p>
+<p>Slope: <fillin characters="8"/> Units: <fillin characters="16"/></p>
+</statement>
+</task>
+<task workspace="1in">
+<statement>
+<p>The cost of printing at a copy shop is shown in the graph. Find the slope with units. Which place charges less per page? Explain how you know.</p>
+<image width="65%">
+<shortdescription>Cost of printing at a copy shop, an increasing line</shortdescription>
+<description><p>A grid with Pages printed on the horizontal axis from 0 to 30, labeled every 10 pages, and Cost (dollars) on the vertical axis from 0 to 6. A line starts at the origin and passes through the marked points (10, 2), (20, 4), and (30, 6).</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-6-printer">
+<diagram dimensions="(440,240)" margins="(40,45,110,25)">
+<coordinates bbox="(0,0,31,6.5)">
+<grid-axes hticks="(0,5,30)" hlabels="(0,10,30)" vticks="(0,1,6)" vlabels="(0,1,6)" spacings="((0,5,30),(0,1,6))" h-zero-label="yes">
+<xlabel alignment="se">Pages printed</xlabel>
+<ylabel alignment="ne">Cost (dollars)</ylabel>
+</grid-axes>
+<line endpoints="((0,0),(30,6))" stroke="#0072CE" thickness="3"/>
+<point p="(0,0)" size="3" fill="#0072CE"/>
+<point p="(10,2)" size="3" fill="#0072CE"/>
+<point p="(20,4)" size="3" fill="#0072CE"/>
+<point p="(30,6)" size="3" fill="#0072CE"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<p>Slope: <fillin characters="8"/> Units: <fillin characters="16"/></p>
+</statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) y-intercept 3, x-intercept 4.
+  (b) From (0,3) to (4,0) the line falls 3 and runs 4, so the slope is -3/4.
+  (c) (-4, 6) is on the line, so y = 6.
+  (d) (8, -3) is on the line, so x = 8.
+  (e) y = -(3/4)x + 3
+
+Problem 2:
+  (a) m = (16 - 7)/(5 - 2) = 9/3 = 3. Going back from (2,7) two steps in x lowers y by 6, so b = 1.
+      y = 3x + 1
+  (b) Each time x goes up by 2, y goes down by 3, so m = -3/2 = -1.5. When x = 0, y = 9.
+      y = -1.5x + 9
+
+Problem 3:
+  (a) Vertical intercept 12 inches: the candle is 12 inches tall before Harold lights it.
+      Horizontal intercept 24 hours: the candle is completely burned after 24 hours.
+  (b) Slope -12/24 = -0.5 inches per hour. The candle gets half an inch shorter each hour it burns.
+  (c) H = 7 inches when t = 10. t = 18 hours when H = 3. H = -0.5t + 12.
+
+Problem 4:
+  (a) 0.15 dollars per page. Each page costs $0.15, so each additional page adds $0.15 to the cost.
+  (b) Through (0,0) and (10,2), slope 2/10 = 0.20 dollars per page. The library copier charges less
+      per page, since $0.15 < $0.20. Its line would be less steep than the copy shop's line.
+-->
+</worksheet>
