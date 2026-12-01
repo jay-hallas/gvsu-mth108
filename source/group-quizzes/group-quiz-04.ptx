@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-4">
+<title>Group Quiz 4: Graphs and Distributing</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: drawing a graph from a story                          -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-4-walk">
+<statement>
+<p>Maya walks from her home to school. She leaves home at <m>t = 0</m> minutes. She walks at a steady pace and reaches her friend's house, which is <m>4</m> blocks from home, at <m>t = 4</m> minutes. She waits at her friend's house until <m>t = 6</m> minutes. Then she walks at a steady pace to school, arriving at <m>t = 12</m> minutes. The school is <m>10</m> blocks from home.</p>
+<p>Plot the points that describe Maya's walk on the grid below and connect them in order with straight line segments. Then label the part of your graph where Maya is waiting at her friend's house.</p>
+<image width="70%">
+<shortdescription>A grid for time in minutes and distance from home in blocks</shortdescription>
+<description><p>A grid with Time (min) on the horizontal axis from 0 to 12, labeled every 2 minutes, and Distance from Home (blocks) on the vertical axis from 0 to 10, labeled every 2 blocks. Nothing is plotted.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-4-walk-grid">
+<diagram dimensions="(520,330)" margins="(40,40,100,30)">
+<coordinates bbox="(0,0,12.5,10.5)">
+<grid-axes hticks="(0,1,12)" hlabels="(0,2,12)" vticks="(0,1,10)" vlabels="(0,2,10)" spacings="((0,1,12),(0,1,10))" h-zero-label="yes">
+<xlabel alignment="se">Time (min)</xlabel>
+<ylabel alignment="ne">Distance from Home (blocks)</ylabel>
+</grid-axes>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: reading a graph; distributing                         -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-4-gas-tank">
+<introduction>
+<p>The graph below shows the amount of gas in a car's tank during a road trip. The axes are unscaled. Use the labeled pieces to answer the questions that follow.</p>
+<image width="60%">
+<shortdescription>Gas in a car's tank over time, in four pieces labeled A through D</shortdescription>
+<description><p>An unscaled graph with time in hours on the horizontal axis and gas in the tank in gallons on the vertical axis. The graph starts partway up the vertical axis. Piece A falls slowly. Piece B falls steeply to near zero. Piece C rises very steeply to a level higher than the start. Piece D is flat at that higher level.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-4-gas">
+<diagram dimensions="(460,260)" margins="(20,20,110,30)">
+<coordinates bbox="(0,0,7.8,5.6)">
+<axes decorations="no" arrows="1">
+<xlabel alignment="east">Time (hours)</xlabel>
+<ylabel alignment="north">Gas in Tank (gallons)</ylabel>
+</axes>
+<polygon points="((0,3.6),(2.2,2.9),(3.6,0.5),(4.0,4.8),(6.4,4.8))" stroke="#002967" thickness="3"/>
+<point p="(0,3.6)" size="3" fill="#002967"/>
+<point p="(6.4,4.8)" size="3" fill="#002967"/>
+<label anchor="(1.1,3.3)" alignment="north"><m>A</m></label>
+<label anchor="(2.9,1.7)" alignment="sw"><m>B</m></label>
+<label anchor="(3.8,2.6)" alignment="east"><m>C</m></label>
+<label anchor="(5.2,4.8)" alignment="north"><m>D</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="0.75in">
+<statement><p>Pieces A and B both show the amount of gas going down. Which piece shows the gas being used up faster? How can you tell from the graph?</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>What is happening to the amount of gas during <alert>Piece C</alert>? What might be happening in real life? Why is this piece so much steeper than the others?</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>What is happening during <alert>Piece D</alert>? Is the tank more full or less full at the end of the graph than at the start? How can you tell?</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-4-distributing">
+<introduction>
+<p>Simplify the following expressions. Show your work by writing out the distribution step, and group your <m>x^2</m> terms, your <m>x</m> terms, and your constants where applicable.</p>
+</introduction>
+<task workspace="1.6in">
+<statement><p><m>4x(x - 3) - 2(x^2 - 5x + 1)</m></p></statement>
+</task>
+<task workspace="1.25in">
+<statement><p><m>(x + 4)(x - 6) - (x - 3)(x + 2)</m></p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1: Points (0,0) leaving home, (4,4) arriving at the friend's house, (6,4) leaving the friend's
+house, and (12,10) arriving at school. The flat piece from t = 4 to t = 6 is the waiting piece, since
+the distance from home does not change.
+
+Problem 2:
+  (a) Piece B. It is steeper, so the gas drops by more in the same amount of time (uphill or higher speed).
+  (b) The gas is increasing: the driver is filling up at a gas station. It is steep because the tank
+      fills in a very short amount of time.
+  (c) The gas is not changing, so the car is not being driven. The end of the graph is higher than the
+      start, so the tank is more full at the end.
+
+Problem 3:
+  (a) 4x^2 - 12x - 2x^2 + 10x - 2 = 2x^2 - 2x - 2
+  (b) (x^2 - 2x - 24) - (x^2 - x - 6) = x^2 - 2x - 24 - x^2 + x + 6 = -x - 18
+-->
+</worksheet>
