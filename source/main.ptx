@@ -76,6 +76,25 @@
 <xi:include href="./lt-practice-quiz/LT15-systems.ptx"/>
     </chapter>
 
+    <chapter xml:id="group-quizzes">
+      <title>Group Quizzes</title>
+
+      <introduction>
+        <p>
+          These are copies of the group quizzes completed in class.
+        </p>
+      </introduction>
+
+      <xi:include href="./group-quizzes/group-quiz-01.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-02.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-03.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-04.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-05.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-06.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-07.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-08.ptx"/>
+    </chapter>
+
     <chapter xml:id="homework">
       <title>Homework</title>
 

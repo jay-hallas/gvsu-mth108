@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-1">
+<title>Group Quiz 1: Number Sense, Operations, and Patterns</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: multiplication strategies and order of operations     -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-1-strategies">
+<introduction>
+<p>Evaluate <m>24 \times 15</m> <em>without</em> using a calculator. Show <alert>at least two different strategies</alert> for finding the product: for example, breaking one factor apart, an area model, doubling and halving, or another method your group agrees on.</p>
+</introduction>
+<task workspace="2in">
+<statement><p>Strategy 1:</p></statement>
+</task>
+<task workspace="2in">
+<statement><p>Strategy 2:</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-1-order-of-operations">
+<introduction>
+<p>Evaluate the following expressions step by step, without using a calculator. Show each step of your work, and remember that a fraction bar acts as a grouping symbol.</p>
+</introduction>
+<task workspace="1.4in">
+<statement><p><m>\displaystyle 7 + \frac{(12-4)^2}{4(4)}</m></p></statement>
+</task>
+<task workspace="1.4in">
+<statement><p><m>60 - 4\left(2^3 + 2(7-4)\right)</m></p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: visual pattern (columns of five squares)              -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-1-column-pattern">
+<introduction>
+<p>The first three cases of a pattern of squares are shown below. Each case is a set of columns, and each column is five squares tall.</p>
+<image width="55%">
+<shortdescription>Cases 1, 2, and 3 of a pattern made of columns of five squares</shortdescription>
+<description><p>Case 1 is a single column of 5 squares. Case 2 is two columns of 5 squares side by side. Case 3 is three columns of 5 squares side by side.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-1-pattern">
+<diagram dimensions="(360,170)" margins="(5,5,5,5)">
+<coordinates bbox="(-0.5,-2,10.5,5.5)">
+<repeat parameter="j=0..4">
+<rectangle lower-left="(0,j)" dimensions="(1,1)" fill="#AFC7CB" stroke="black" thickness="1.5"/>
+</repeat>
+<label anchor="(0.5,-1.1)">Case 1</label>
+<repeat parameter="i=0..1">
+<repeat parameter="j=0..4">
+<rectangle lower-left="(3+i,j)" dimensions="(1,1)" fill="#AFC7CB" stroke="black" thickness="1.5"/>
+</repeat>
+</repeat>
+<label anchor="(4,-1.1)">Case 2</label>
+<repeat parameter="i=0..2">
+<repeat parameter="j=0..4">
+<rectangle lower-left="(7+i,j)" dimensions="(1,1)" fill="#AFC7CB" stroke="black" thickness="1.5"/>
+</repeat>
+</repeat>
+<label anchor="(8.5,-1.1)">Case 3</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="1.5in">
+<statement><p>Draw Case 4 in the space below.</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>In your own words, describe how the pattern grows from one case to the next.</p></statement>
+</task>
+<task workspace="1.25in">
+<statement><p>How many squares would be in <alert>Case 10</alert>? Explain how your group figured it out.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1: 24 x 15 = 360.
+  Breaking a factor apart: 24 x 15 = 24 x 10 + 24 x 5 = 240 + 120 = 360.
+  Doubling and halving: 24 x 15 = 12 x 30 = 360.
+  Area model: (20 + 4)(10 + 5) = 200 + 100 + 40 + 20 = 360.
+  Any two correct, clearly different strategies earn full credit.
+
+Problem 2:
+  (a) 7 + (8)^2 / 16 = 7 + 64/16 = 7 + 4 = 11
+  (b) 60 - 4(8 + 2(3)) = 60 - 4(8 + 6) = 60 - 4(14) = 60 - 56 = 4
+
+Problem 3:
+  (a) Case 4 is four columns of five squares (20 squares).
+  (b) Each case adds one more column of five squares, so the total goes up by 5 each time.
+  (c) Case 10 has 10 columns of 5 squares, so 10 x 5 = 50 squares.
+-->
+</worksheet>

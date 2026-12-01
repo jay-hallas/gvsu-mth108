@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-2">
+<title>Group Quiz 2: Expressions, Patterns, and Data</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: order of operations and distributing                  -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-2-order-of-operations">
+<introduction>
+<p>Evaluate the following expressions step by step, without using a calculator. Show each step of your work, and remember that a fraction bar acts as a grouping symbol.</p>
+</introduction>
+<task workspace="1.75in">
+<statement><p><m>\displaystyle 9 + \frac{(15-3)^2}{6(3)}</m></p></statement>
+</task>
+<task workspace="1.75in">
+<statement><p><m>80 - 3\left(2^3 + 4(6-4)\right)</m></p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-2-distributing">
+<introduction>
+<p>Simplify the following expressions. Show your work by writing out the distribution step, and group your <m>x^2</m> terms, your <m>x</m> terms, and your constants where applicable.</p>
+</introduction>
+<task workspace="1.5in">
+<statement><p><m>5 - 3(2x - 4)</m></p></statement>
+</task>
+<task workspace="1.5in">
+<statement><p><m>4x^2 - 7x + 2 - 2(x^2 - 4x - 1)</m></p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: number pattern and scatterplot matching               -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-2-sequence">
+<introduction>
+<p>Consider the following list of numbers:</p>
+<p><md><mrow>52, 45, 38, 31, 24, \dots</mrow></md></p>
+</introduction>
+<task workspace="0.75in">
+<statement><p>Describe in your own words how to get the next number in the list.</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>The number <m>-39</m> appears later in this list. What number comes exactly <alert>two spots before</alert> it? Show your work.</p></statement>
+</task>
+<task workspace="0.5in">
+<statement>
+<p>Suppose <m>x</m> is a number in this list. Fill in the empty boxes with expressions using <m>x</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col width="22%" right="minor"/>
+<col width="22%" right="minor"/>
+<col width="22%" right="minor"/>
+<col width="22%"/>
+<row header="yes" bottom="minor"><cell>Previous</cell><cell>Current</cell><cell>Next</cell><cell>Two spots after</cell></row>
+<row><cell/><cell><m>x</m></cell><cell/><cell/></row>
+</tabular>
+</statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-2-scatter-matching" workspace="0.5in">
+<statement>
+<p>The table below gives the height and age of five people. Note that two people are the same age!</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row header="yes" bottom="minor"><cell>Person</cell><cell>Age (years)</cell><cell>Height (in)</cell></row>
+<row bottom="minor"><cell>Alice</cell><cell>20</cell><cell>64</cell></row>
+<row bottom="minor"><cell>Ben</cell><cell>45</cell><cell>72</cell></row>
+<row bottom="minor"><cell>Chloe</cell><cell>20</cell><cell>60</cell></row>
+<row bottom="minor"><cell>David</cell><cell>10</cell><cell>52</cell></row>
+<row><cell>Emma</cell><cell>65</cell><cell>63</cell></row>
+</tabular>
+<p>The scatterplot below shows the same five data points, lettered <m>A</m> through <m>E</m>, with age on the horizontal axis and height on the vertical axis. The axes are unscaled.</p>
+<image width="60%">
+<shortdescription>An unscaled scatterplot of five points labeled A through E</shortdescription>
+<description><p>Age is on the horizontal axis and height is on the vertical axis, with no scale marked. Point A is farthest left and lowest. Points B and C are directly above one another a little to the right of A, with C higher than B. Point D is near the middle and is the highest point. Point E is farthest right, at about the same height as C.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-2-scatter">
+<diagram dimensions="(420,290)" margins="(30,30,60,20)">
+<coordinates bbox="(0,45,75,80)">
+<axes decorations="no" arrows="1">
+<xlabel alignment="east">Age</xlabel>
+<ylabel alignment="north">Height</ylabel>
+</axes>
+<point p="(10,52)" fill="#0072CE" alignment="nw"><m>A</m></point>
+<point p="(20,60)" fill="#0072CE" alignment="se"><m>B</m></point>
+<point p="(20,64)" fill="#0072CE" alignment="nw"><m>C</m></point>
+<point p="(45,72)" fill="#0072CE" alignment="north"><m>D</m></point>
+<point p="(65,63)" fill="#0072CE" alignment="ne"><m>E</m></point>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<p>Match each letter to the correct person.</p>
+<p><m>A</m>: <fillin characters="8"/> <m>B</m>: <fillin characters="8"/> <m>C</m>: <fillin characters="8"/> <m>D</m>: <fillin characters="8"/> <m>E</m>: <fillin characters="8"/></p>
+</statement>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) 9 + (12)^2 / 18 = 9 + 144/18 = 9 + 8 = 17
+  (b) 80 - 3(2^3 + 4(2)) = 80 - 3(8 + 8) = 80 - 3(16) = 80 - 48 = 32
+
+Problem 2:
+  (a) 5 - 6x + 12 = -6x + 17
+  (b) 4x^2 - 7x + 2 - 2x^2 + 8x + 2 = 2x^2 + x + 4
+
+Problem 3:
+  (a) Subtract 7 from the previous number.
+  (b) Moving backward means adding 7: -39 + 7 = -32, -32 + 7 = -25. The answer is -25.
+  (c) Previous: x + 7. Next: x - 7. Two spots after: x - 14.
+
+Problem 4:
+  A: David (10, 52), youngest and farthest left.
+  B: Chloe (20, 60), the shorter of the two 20-year-olds.
+  C: Alice (20, 64), the taller of the two 20-year-olds.
+  D: Ben (45, 72), the tallest overall.
+  E: Emma (65, 63), the oldest and farthest right.
+-->
+</worksheet>
