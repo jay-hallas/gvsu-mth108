@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-8">
+<title>Group Quiz 8: Solving Equations and Linear Applications</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Build one copy of this quiz together. Take turns writing: each person writes up at least one problem and puts their initials on the line next to it.</li>
+<li>For each problem, take a minute or two to try it on your own first. Then compare your approaches before the group writes its answer.</li>
+<li>Show your work and explain your reasoning where asked. Make sure everyone agrees on the final answers.</li>
+<li>When you finish, <alert>everyone</alert> takes a photo of the completed quiz and uploads it to Blackboard.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: solving linear equations; error analysis               -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-8-solve">
+<introduction>
+<p><em>Written up by (initials):</em> <fillin characters="5"/></p>
+<p>Solve each equation. Check your answer to (b).</p>
+</introduction>
+<task workspace="1.75in">
+<statement><p><m>6(x - 2) + 3 = 2x + 11</m></p></statement>
+</task>
+<task workspace="1.75in">
+<statement><p><m>5 - 2(4w - 1) = 3w - 15</m></p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-8-error-analysis">
+<introduction>
+<p><em>Written up by (initials):</em> <fillin characters="5"/></p>
+<p>Mabel solved the equation <m>4x - 3(x - 5) = 2x + 9</m> and got <m>x = -24</m>. Mabel's work is shown below.</p>
+<p><md>
+<mrow>4x - 3(x - 5) \amp= 2x + 9</mrow>
+<mrow>4x - 3x - 15 \amp= 2x + 9</mrow>
+<mrow>x - 15 \amp= 2x + 9</mrow>
+<mrow>-15 \amp= x + 9</mrow>
+<mrow>-24 \amp= x</mrow>
+</md></p>
+</introduction>
+<task workspace="0.75in">
+<statement><p>Find the step where Mabel made a mistake. Explain what went wrong.</p></statement>
+</task>
+<task workspace="1.5in">
+<statement><p>Solve the equation correctly. Then check your answer in the original equation.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: linear applications                                   -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-8-parking">
+<introduction>
+<p><em>Written up by (initials):</em> <fillin characters="5"/></p>
+<p>A parking garage charges an entry fee plus an hourly rate. Bolin paid $11 to park for 2 hours. Another day, Bolin paid $18.50 to park for 5 hours. Let <m>h</m> be the number of hours parked and let <m>C</m> be the total cost in dollars.</p>
+</introduction>
+<task workspace="1.1in">
+<statement><p>Find the hourly rate and the entry fee. Then write an equation for <m>C</m> in terms of <m>h</m>.</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>What do the slope and the vertical intercept mean in this situation?</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Bolin has $26. How long can Bolin park?</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-8-phone-data">
+<introduction>
+<p><em>Written up by (initials):</em> <fillin characters="5"/></p>
+<p>Rory's phone plan gives a set amount of data at the start of each month. Rory uses 0.4 GB of data each day. Ten days after the month starts, Rory has 11 GB of data left. Let <m>x</m> be the number of days since the month started and let <m>D</m> be the data left, in GB.</p>
+</introduction>
+<task workspace="1in">
+<statement><p>Write an equation for <m>D</m> in terms of <m>x</m>. Show how you found the vertical intercept.</p></statement>
+</task>
+<task workspace="0.5in">
+<statement><p>What does the vertical intercept mean in this situation?</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Find <m>x</m> when <m>D = 0</m>. Will Rory run out of data before the end of a 30-day month? Explain.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) 6x - 12 + 3 = 2x + 11, so 6x - 9 = 2x + 11, 4x = 20, x = 5.
+  (b) 5 - 8w + 2 = 3w - 15, so 7 - 8w = 3w - 15, 22 = 11w, w = 2.
+      Check: 5 - 2(7) = -9 and 3(2) - 15 = -9.
+      Common errors: -2(4w - 1) = -8w - 2; subtracting 5 - 2 first to get 3(4w - 1).
+
+Problem 2:
+  (a) The mistake is in the first step. -3 times -5 is +15, so the line should be
+      4x - 3x + 15 = 2x + 9. Every later step is done correctly from the wrong equation.
+  (b) x + 15 = 2x + 9, so 15 = x + 9 and x = 6.
+      Check: 4(6) - 3(1) = 21 and 2(6) + 9 = 21.
+
+Problem 3:
+  (a) m = (18.50 - 11)/(5 - 2) = 7.50/3 = 2.50 dollars per hour. 11 = 2.5(2) + b, so b = 6.
+      C = 2.5h + 6. Common error: 11/2 = $5.50 per hour, which ignores the entry fee.
+  (b) Slope: cost goes up $2.50 for each hour parked. Vertical intercept: the $6 entry fee at 0 hours.
+  (c) 26 = 2.5h + 6, so 20 = 2.5h and h = 8 hours.
+
+Problem 4:
+  (a) m = -0.4. 11 = -0.4(10) + b, so b = 15. D = -0.4x + 15.
+      Common errors: m = +0.4; using b = 11.
+  (b) Rory's plan starts each month with 15 GB of data.
+  (c) 0 = -0.4x + 15, so x = 37.5. That is after a 30-day month ends, so Rory will not run out.
+      (At x = 30, D = 3 GB left.)
+-->
+</worksheet>

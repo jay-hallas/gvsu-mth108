@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-3">
+<title>Group Quiz 3: Graphs and Linear Patterns</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: table and graph of a linear pattern                   -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-3-crickets">
+<introduction>
+<p>A cricket's chirping rate depends on temperature: for every <m>10^\circ</m>F increase, it chirps about <m>40</m> more times per minute. At <m>50^\circ</m>F, a cricket chirps about <m>40</m> times per minute.</p>
+</introduction>
+<task>
+<statement>
+<p>Complete the table using the pattern described above.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="minor"/>
+<col width="20%"/>
+<row header="yes" bottom="minor"><cell>Temp (<m>^\circ</m>F)</cell><cell>Chirps/min</cell></row>
+<row bottom="minor"><cell>50</cell><cell>40</cell></row>
+<row bottom="minor"><cell>60</cell><cell/></row>
+<row bottom="minor"><cell>70</cell><cell/></row>
+<row bottom="minor"><cell>80</cell><cell/></row>
+<row><cell>90</cell><cell/></row>
+</tabular>
+</statement>
+</task>
+<task>
+<statement>
+<p>Plot the points from your table on the grid below. Choose and label a scale for each axis, then draw a straight line through the points.</p>
+<image width="45%">
+<shortdescription>A blank grid with no numbers on the axes</shortdescription>
+<description><p>A blank grid 11 squares wide and 9 squares tall, with arrowed axes along the bottom and left side. There are no numbers or titles on either axis.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-3-blank-grid">
+<diagram dimensions="(300,250)" margins="(10,10,10,10)">
+<coordinates bbox="(0,0,11.6,9.6)">
+<grid spacings="((0,1,11),(0,1,9))" stroke="lightgray"/>
+<line endpoints="((0,0),(11.6,0))" stroke="#3E4A59" thickness="2" arrows="1"/>
+<line endpoints="((0,0),(0,9.6))" stroke="#3E4A59" thickness="2" arrows="1"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Use your graph to estimate the chirps per minute at <m>65^\circ</m>F.</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>Use your graph to predict the chirps per minute at <m>110^\circ</m>F. Is this interpolation or extrapolation? Explain.</p></statement>
+</task>
+<task workspace="0.9in">
+<statement><p>According to the pattern, at what temperature would the chirping reach 0 per minute? Does this seem realistic? Why might the pattern break down at low temperatures?</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: sketching a graph; interpreting a graph               -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-3-pot-of-water">
+<introduction>
+<p>A pot of water sits on a stove. It starts at <m>68^\circ</m>F. The burner is turned on at <m>t=0</m>, and the water heats steadily until it reaches a rolling boil at <m>212^\circ</m>F at <m>t=6</m> minutes. It continues boiling at <m>212^\circ</m>F until <m>t=10</m> minutes, when the pot is removed from the heat. After that, the water cools steadily, reaching <m>140^\circ</m>F by <m>t=20</m> minutes.</p>
+</introduction>
+<task>
+<statement>
+<p>Sketch a qualitative graph of the water's <alert>temperature</alert> (vertical axis) vs. <alert>time</alert> (horizontal axis). Mark the moment it starts boiling and the moment it is removed from the heat directly on your graph.</p>
+<image width="70%">
+<shortdescription>Blank axes for time and water temperature</shortdescription>
+<description><p>A pair of axes with light grid lines and no numbers. The horizontal axis is labeled Time (min) and the vertical axis is labeled Water Temperature (degrees F).</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-3-pot-axes">
+<diagram dimensions="(500,220)" margins="(20,20,90,30)">
+<coordinates bbox="(0,0,9.8,6.2)">
+<grid spacings="((0,1,9),(0,1,5))" stroke="lightgray"/>
+<axes decorations="no" arrows="1">
+<xlabel alignment="east">Time (min)</xlabel>
+<ylabel alignment="north">Water Temperature (°F)</ylabel>
+</axes>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement><p>Which part of your graph is steeper: the water heating up to a boil, or the water cooling down after it's removed from the heat? Explain what this tells you about the two rates.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-3-classroom">
+<introduction>
+<p>The graph below shows the number of people in a classroom over the course of a 70-minute block, from just before class starts to just after it ends. Use the labeled pieces to answer the questions that follow.</p>
+<image width="65%">
+<shortdescription>The number of people in a classroom over time, in four pieces labeled A through D</shortdescription>
+<description><p>An unscaled graph with time in minutes on the horizontal axis and people in the room on the vertical axis. Piece A rises steeply from zero. Piece B is a long flat stretch at the top. Piece C drops even more steeply back to zero. Piece D is flat along the horizontal axis until the end of the graph.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-3-classroom">
+<diagram dimensions="(460,230)" margins="(20,20,90,30)">
+<coordinates bbox="(0,0,75,32)">
+<axes decorations="no" arrows="1">
+<xlabel alignment="east">Time (min)</xlabel>
+<ylabel alignment="north">People in Room</ylabel>
+</axes>
+<polygon points="((0,0),(8,25),(50,25),(55,0),(70,0))" stroke="#002967" thickness="3"/>
+<point p="(0,0)" size="3" fill="#002967"/>
+<point p="(70,0)" size="3" fill="#002967"/>
+<label anchor="(4,14)" alignment="west"><m>A</m></label>
+<label anchor="(29,25)" alignment="north"><m>B</m></label>
+<label anchor="(52.5,14)" alignment="east"><m>C</m></label>
+<label anchor="(62,0)" alignment="north"><m>D</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="0.4in">
+<statement><p>What is happening during <alert>Piece A</alert>? What does the increasing count represent?</p></statement>
+</task>
+<task workspace="0.4in">
+<statement><p>During <alert>Piece B</alert>, is the number of people in the room changing? What does this tell you about that part of the block?</p></statement>
+</task>
+<task workspace="0.4in">
+<statement><p><alert>Piece C</alert> is the steepest part of the graph. What real-world event does this represent, and why does it drop so quickly compared to Piece A?</p></statement>
+</task>
+<task workspace="0.4in">
+<statement><p>What does <alert>Piece D</alert> tell you about the room after <m>t=55</m> minutes?</p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) 60 gives 80, 70 gives 120, 80 gives 160, 90 gives 200 (add 40 chirps for each 10 degrees F).
+  (b) Points (50,40), (60,80), (70,120), (80,160), (90,200) on a straight line; students choose the scale.
+  (c) 65 degrees F is halfway between 60 (80 chirps) and 70 (120 chirps), so about 100 chirps per minute.
+  (d) About 280 chirps per minute. This is extrapolation, since 110 degrees F is outside the table's
+      range (50 to 90 degrees F).
+  (e) Extending the line back, it reaches 0 chirps at 40 degrees F. Crickets slow down and stop chirping
+      in cold weather, but the relationship is not necessarily a straight line all the way down. A
+      linear pattern found in one range is not guaranteed to hold far outside that range.
+
+Problem 2:
+  (a) Key points (0,68), rising to (6,212), flat to (10,212) while boiling, then falling to (20,140).
+      The falling piece should be less steep than the rising piece, and the graph should never go
+      above 212 or below the starting 68.
+  (b) The heating piece (68 to 212 in 6 minutes) is steeper than the cooling piece (212 to 140 in
+      10 minutes). The water heated up faster than it cooled down.
+
+Problem 3:
+  (a) The number of people is increasing steadily: students arriving before class begins.
+  (b) No, the graph is flat at 25 people. Once class starts, no one arrives or leaves.
+  (c) Dismissal, when everyone leaves at once. It drops faster than Piece A rises because students
+      leave in a 5-minute window but arrived over 8 minutes.
+  (d) The room is empty and stays empty for the rest of the time shown.
+-->
+</worksheet>

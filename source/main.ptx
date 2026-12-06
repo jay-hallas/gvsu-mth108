@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- This is the main course file for ... . It is used to generate all the public facing course materials so those can be hosted online.  -->
+<!-- This is the main course file for MTH 108. It is used to generate all the public facing course materials so those can be hosted online.  -->
 <pretext xmlns:xi="http://www.w3.org/2001/XInclude">
   <!-- Include common macros etc: -->
   <xi:include href="./docinfo.ptx" />
@@ -13,31 +13,83 @@
     <!-- Optional: include frontmatter with author info and date -->
     <xi:include href="./frontmatter.ptx" />
 
+    <!-- ===================================================
+         HIDDEN: syllabus and weekly notes. To show either one
+         again, move it back outside this comment.
+
     <chapter xml:id="course-documents">
       <title>Course Documents</title>
-
-      <!-- Course syllabus -->
       <xi:include href="./syllabus/syllabus.ptx" />
-      <!-- Other documents could go here, like a schedule, project description, etc. -->
     </chapter>
 
     <chapter xml:id="course-notes">
       <title>Course Notes</title>
-
       <introduction>
         <p>
           The following notes are intended to remind you what we covered each week.
           They are not a substitute for attending class and not a substitute for reading the textbook.
         </p>
       </introduction>
-
       <xi:include href="./notes/week01.ptx"/>
       <xi:include href="./notes/week02.ptx"/>
-      <!-- etc. -->
+    </chapter>
+         =================================================== -->
 
+    <!-- ========== Writing Assignments ========== -->
+    <chapter xml:id="homework">
+      <title>Writing Assignments</title>
+
+      <xi:include href="./homework/homework-01.ptx"/>
+      <xi:include href="./homework/homework-02.ptx"/>
+      <xi:include href="./homework/homework-03.ptx"/>
+      <xi:include href="./homework/homework-04.ptx"/>
     </chapter>
 
+    <!-- ========== Group Quizzes ========== -->
+    <chapter xml:id="group-quizzes">
+      <title>Group Quizzes</title>
 
+      <introduction>
+        <p>
+          These are copies of the group quizzes completed in class.
+        </p>
+      </introduction>
+
+      <xi:include href="./group-quizzes/group-quiz-01.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-02.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-03.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-04.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-05.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-06.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-07.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-08.ptx"/>
+    </chapter>
+
+    <!-- ========== Practice Learning Targets ========== -->
+    <chapter xml:id="handouts">
+      <title>Practice Learning Targets</title>
+
+      <xi:include href="./lt-practice-quiz/LT1-operations.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT2-patterns.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT3-sequences.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT4-terms.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT5-Scatter.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT6-draw.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT7-describe.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT8-proportion.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT9-slope.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT10-linearforms.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT11-lineargraph.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT12-linearapps.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT13-lineareq.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT14-regression.ptx"/>
+      <xi:include href="./lt-practice-quiz/LT15-systems.ptx"/>
+    </chapter>
+
+    <!-- ========== Midterm Review ========== -->
+    <xi:include href="./lt-practice-quiz/midterm-review.ptx"/>
+
+    <!-- ========== In-Class Activities ========== -->
     <chapter xml:id="activities">
       <title>In-Class Activities</title>
 
@@ -47,46 +99,13 @@
         </p>
       </introduction>
 
-      <!-- Remove the example and replace with your own activities -->
       <xi:include href="./activities/01-operations.ptx"/>
-<xi:include href="./activities/02-fours.ptx"/>
-<xi:include href="./activities/03-patterns.ptx"/>
-<xi:include href="./activities/04-100.ptx"/>
-<xi:include href="./activities/05-sequences.ptx"/>
-<xi:include href="./activities/06-terms.ptx"/>
-      <!-- Add more xi:include files here to include them in the main course -->
-    </chapter>
-<xi:include href="./lt-practice-quiz/midterm-review.ptx"/>
-    <chapter xml:id="handouts">
-      <title>Learning Target Practice</title>
-<xi:include href="./lt-practice-quiz/LT1-operations.ptx"/>
-<xi:include href="./lt-practice-quiz/LT2-patterns.ptx"/>
-<xi:include href="./lt-practice-quiz/LT3-sequences.ptx"/>
-<xi:include href="./lt-practice-quiz/LT4-terms.ptx"/>
-<xi:include href="./lt-practice-quiz/LT5-Scatter.ptx"/>
-<xi:include href="./lt-practice-quiz/LT6-draw.ptx"/>
-<xi:include href="./lt-practice-quiz/LT7-describe.ptx"/>
-<xi:include href="./lt-practice-quiz/LT8-proportion.ptx"/>
-<xi:include href="./lt-practice-quiz/LT9-slope.ptx"/>
-<xi:include href="./lt-practice-quiz/LT10-linearforms.ptx"/>
-<xi:include href="./lt-practice-quiz/LT11-lineargraph.ptx"/>
-<xi:include href="./lt-practice-quiz/LT12-linearapps.ptx"/>
-<xi:include href="./lt-practice-quiz/LT13-lineareq.ptx"/>
-<xi:include href="./lt-practice-quiz/LT14-regression.ptx"/>
-<xi:include href="./lt-practice-quiz/LT15-systems.ptx"/>
+      <xi:include href="./activities/02-fours.ptx"/>
+      <xi:include href="./activities/03-patterns.ptx"/>
+      <xi:include href="./activities/04-100.ptx"/>
+      <xi:include href="./activities/05-sequences.ptx"/>
+      <xi:include href="./activities/06-terms.ptx"/>
     </chapter>
 
-    <chapter xml:id="homework">
-      <title>Homework</title>
-
-    
-      <xi:include href="./homework/homework-01.ptx"/>
-      <xi:include href="./homework/homework-02.ptx"/>
-      <xi:include href="./homework/homework-03.ptx"/>
-
-    </chapter>
-
-    <!-- Include additional chapters for other categories -->
-
-    </book>
-  </pretext>
+  </book>
+</pretext>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth108-group-quiz-5">
+<title>Group Quiz 5: Graphs and Proportional Relationships</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: drawing a graph from a story; reading a graph          -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-5-rain-barrel">
+<statement>
+<p>A rain barrel is empty at the start of a storm. At first a light rain falls, and the water level rises slowly and steadily. Then the rain stops for a while and the water level stays the same. Next, a heavy downpour fills the barrel quickly until it is full. Finally, a gardener opens the spigot and the barrel drains at a steady pace, and she closes the spigot before the barrel is empty.</p>
+<p>Sketch a graph of the water level in the barrel over time. The axes are unscaled, so focus on the overall shape. Then label the piece of your graph where the barrel is draining.</p>
+<image width="55%">
+<shortdescription>Blank unscaled axes for time and water level</shortdescription>
+<description><p>A pair of blank axes. The horizontal axis is labeled Time (hours) and the vertical axis is labeled Water Level (inches). There are no numbers on either axis.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-5-barrel-axes">
+<diagram dimensions="(440,260)" margins="(20,30,100,30)">
+<coordinates bbox="(0,0,8,5.6)">
+<axes decorations="no" arrows="1">
+<xlabel alignment="south">Time (hours)</xlabel>
+<ylabel alignment="north">Water Level (inches)</ylabel>
+</axes>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+</exercise>
+
+<exercise xml:id="gq108-5-delivery-driver">
+<introduction>
+<p>The graph shows a delivery driver's distance from the warehouse during a work day. The axes are unscaled. Use the labeled pieces to answer the questions below.</p>
+<image width="60%">
+<shortdescription>Distance from the warehouse over time, in four pieces labeled A through D</shortdescription>
+<description><p>An unscaled graph with time in hours on the horizontal axis and distance in miles on the vertical axis. Piece A rises steadily from the origin. Piece B is flat. Piece C rises more steeply than piece A. Piece D falls slowly and ends above the horizontal axis.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-5-delivery">
+<diagram dimensions="(480,260)" margins="(20,30,110,30)">
+<coordinates bbox="(0,0,7.8,5.6)">
+<axes decorations="no" arrows="1">
+<xlabel alignment="south">Time (hours)</xlabel>
+<ylabel alignment="north">Distance (miles)</ylabel>
+</axes>
+<polygon points="((0,0),(1.8,1.6),(3.2,1.6),(5,4.6),(7.4,2.4))" stroke="#002967" thickness="3"/>
+<point p="(0,0)" size="3" fill="#002967"/>
+<point p="(7.4,2.4)" size="3" fill="#002967"/>
+<label anchor="(0.8,1.2)" alignment="nw"><m>A</m></label>
+<label anchor="(2.5,1.6)" alignment="north"><m>B</m></label>
+<label anchor="(4.1,3.1)" alignment="se"><m>C</m></label>
+<label anchor="(6.2,3.5)" alignment="ne"><m>D</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="0.75in">
+<statement><p>Pieces A and C both show the driver moving away from the warehouse. Which piece shows the driver moving faster? How can you tell from the graph?</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>What is the driver doing during <alert>Piece B</alert>? How can you tell?</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>What is happening during <alert>Piece D</alert>? Is the driver back at the warehouse at the end of the graph? How can you tell?</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: proportional relationship; interpreting slope          -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq108-5-rope">
+<introduction>
+<p>A hardware store sells rope for $1.75 per foot. The cost of the rope depends on how many feet you buy.</p>
+</introduction>
+<task>
+<statement>
+<p>Complete the table.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col width="12%" right="minor"/>
+<col width="12%" right="minor"/>
+<col width="12%" right="minor"/>
+<col width="12%"/>
+<row bottom="minor"><cell>Length (feet)</cell><cell>0</cell><cell>2</cell><cell>5</cell><cell>8</cell></row>
+<row><cell>Cost (dollars)</cell><cell/><cell/><cell/><cell/></row>
+</tabular>
+</statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Write an equation for the cost in terms of the length. Define each variable, including units.</p></statement>
+</task>
+<task>
+<statement>
+<p>Graph the relationship on the grid. Plot the points from your table and connect them if it makes sense to do so.</p>
+<image width="65%">
+<shortdescription>A grid for length in feet and cost in dollars</shortdescription>
+<description><p>A grid with Length (feet) on the horizontal axis from 0 to 8 in steps of 1 and Cost (dollars) on the vertical axis from 0 to 14 in steps of 2. Nothing is plotted.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq108-5-rope-grid">
+<diagram dimensions="(460,300)" margins="(50,45,110,25)">
+<coordinates bbox="(0,0,8.5,15)">
+<grid-axes hticks="(0,1,8)" hlabels="(0,1,8)" vticks="(0,2,14)" vlabels="(0,2,14)" spacings="((0,1,8),(0,2,14))" h-zero-label="yes">
+<xlabel alignment="se">Length (feet)</xlabel>
+<ylabel alignment="ne">Cost (dollars)</ylabel>
+</grid-axes>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+</task>
+<task workspace="0.5in">
+<statement><p>How much does <m>10</m> feet of rope cost?</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>How many feet of rope can you buy with $21?</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq108-5-hiker-water">
+<introduction>
+<p>A hiker drinks water at a steady rate. Let <m>W = 0.75h</m>, where <m>W</m> is the liters of water the hiker has drunk after <m>h</m> hours of hiking.</p>
+</introduction>
+<task workspace="0.4in">
+<statement><p>What is the slope of this equation? Include units.</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Write a sentence explaining what the slope means in this situation.</p></statement>
+</task>
+<task workspace="0.9in">
+<statement>
+<p>A second hiker's water use is shown in the table. Is this relationship proportional? Find the slope with units, then decide which hiker drinks water at the faster rate and explain how you know.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell>Time (hours)</cell><cell>0</cell><cell>2</cell><cell>4</cell><cell>6</cell></row>
+<row><cell>Water drunk (liters)</cell><cell>0</cell><cell>1.8</cell><cell>3.6</cell><cell>5.4</cell></row>
+</tabular>
+</statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1: The graph starts at the origin, rises with a small slope, goes flat, rises with a much
+steeper slope up to the top of the graph, then falls in a straight line that ends above the
+horizontal axis. The falling piece is the draining piece. The downpour is the steepest rising
+piece, and the final point is above zero because the barrel is not empty.
+
+Problem 2:
+  (a) Piece C. It is steeper, so the distance from the warehouse grows by more in the same amount of time.
+  (b) The driver is stopped, perhaps making a delivery. The graph is flat, so the distance is not changing.
+  (c) The distance is decreasing, so the driver is heading back toward the warehouse. The graph ends
+      above the horizontal axis, so the distance is not 0 and the driver has not made it back yet.
+
+Problem 3:
+  (a) $0, $3.50, $8.75, $14.00
+  (b) Let L be the length of rope in feet and C the cost in dollars. C = 1.75L.
+  (c) Points (0,0), (2,3.5), (5,8.75), (8,14) lie on a line through the origin. Rope can be cut to
+      any length, so it makes sense to connect them.
+  (d) C = 1.75(10) = 17.5, so $17.50.
+  (e) 21 = 1.75L, so L = 21/1.75 = 12 feet.
+
+Problem 4:
+  (a) 0.75 liters per hour.
+  (b) The hiker drinks 0.75 liters of water per hour; each additional hour adds 0.75 liters.
+  (c) Yes. 1.8/2 = 3.6/4 = 5.4/6 = 0.9 and 0 hours gives 0 liters. The slope is 0.9 liters per hour.
+      Since 0.9 > 0.75, the second hiker drinks water at the faster rate.
+-->
+</worksheet>
