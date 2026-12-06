@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="diagram" width="370" height="180">
+  <defs>
+    <clipPath id="clipPath-0">
+      <rect x="5.0" y="5.0" width="360.0" height="170.0"/>
+    </clipPath>
+    <clipPath id="clipPath-1">
+      <rect x="5.0" y="5.0" width="360.0" height="170.0"/>
+    </clipPath>
+  </defs>
+  <g id="g-0">
+    <path id="path-0-j=0" d="M 21.4 129.7 L 54.1 129.7 L 54.1 107.0 L 21.4 107.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    <path id="path-1-j=1" d="M 21.4 107.0 L 54.1 107.0 L 54.1 84.3 L 21.4 84.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    <path id="path-2-j=2" d="M 21.4 84.3 L 54.1 84.3 L 54.1 61.7 L 21.4 61.7 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    <path id="path-3-j=3" d="M 21.4 61.7 L 54.1 61.7 L 54.1 39.0 L 21.4 39.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    <path id="path-4-j=4" d="M 21.4 39.0 L 54.1 39.0 L 54.1 16.3 L 21.4 16.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+  </g>
+  <g id="label-0" transform="translate(37.7,154.6) translate(-23.8,-5.3)">
+    <g id="g-8">
+      <text font-family="sans" font-size="14" x="0.0" y="10.4">Case 1</text>
+    </g>
+  </g>
+  <g id="g-1">
+    <g id="g-2-i=0">
+      <path id="path-5-i=0-j=0" d="M 119.5 129.7 L 152.3 129.7 L 152.3 107.0 L 119.5 107.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-6-i=0-j=1" d="M 119.5 107.0 L 152.3 107.0 L 152.3 84.3 L 119.5 84.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-7-i=0-j=2" d="M 119.5 84.3 L 152.3 84.3 L 152.3 61.7 L 119.5 61.7 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-8-i=0-j=3" d="M 119.5 61.7 L 152.3 61.7 L 152.3 39.0 L 119.5 39.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-9-i=0-j=4" d="M 119.5 39.0 L 152.3 39.0 L 152.3 16.3 L 119.5 16.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    </g>
+    <g id="g-3-i=1">
+      <path id="path-10-i=1-j=0" d="M 152.3 129.7 L 185.0 129.7 L 185.0 107.0 L 152.3 107.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-11-i=1-j=1" d="M 152.3 107.0 L 185.0 107.0 L 185.0 84.3 L 152.3 84.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-12-i=1-j=2" d="M 152.3 84.3 L 185.0 84.3 L 185.0 61.7 L 152.3 61.7 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-13-i=1-j=3" d="M 152.3 61.7 L 185.0 61.7 L 185.0 39.0 L 152.3 39.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-14-i=1-j=4" d="M 152.3 39.0 L 185.0 39.0 L 185.0 16.3 L 152.3 16.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    </g>
+  </g>
+  <g id="label-1" transform="translate(152.3,154.6) translate(-23.8,-5.3)">
+    <g id="g-9">
+      <text font-family="sans" font-size="14" x="0.0" y="10.4">Case 2</text>
+    </g>
+  </g>
+  <g id="g-4">
+    <g id="g-5-i=0">
+      <path id="path-15-i=0-j=0" d="M 250.5 129.7 L 283.2 129.7 L 283.2 107.0 L 250.5 107.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-16-i=0-j=1" d="M 250.5 107.0 L 283.2 107.0 L 283.2 84.3 L 250.5 84.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-17-i=0-j=2" d="M 250.5 84.3 L 283.2 84.3 L 283.2 61.7 L 250.5 61.7 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-18-i=0-j=3" d="M 250.5 61.7 L 283.2 61.7 L 283.2 39.0 L 250.5 39.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-19-i=0-j=4" d="M 250.5 39.0 L 283.2 39.0 L 283.2 16.3 L 250.5 16.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    </g>
+    <g id="g-6-i=1">
+      <path id="path-20-i=1-j=0" d="M 283.2 129.7 L 315.9 129.7 L 315.9 107.0 L 283.2 107.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-21-i=1-j=1" d="M 283.2 107.0 L 315.9 107.0 L 315.9 84.3 L 283.2 84.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-22-i=1-j=2" d="M 283.2 84.3 L 315.9 84.3 L 315.9 61.7 L 283.2 61.7 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-23-i=1-j=3" d="M 283.2 61.7 L 315.9 61.7 L 315.9 39.0 L 283.2 39.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-24-i=1-j=4" d="M 283.2 39.0 L 315.9 39.0 L 315.9 16.3 L 283.2 16.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    </g>
+    <g id="g-7-i=2">
+      <path id="path-25-i=2-j=0" d="M 315.9 129.7 L 348.6 129.7 L 348.6 107.0 L 315.9 107.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-26-i=2-j=1" d="M 315.9 107.0 L 348.6 107.0 L 348.6 84.3 L 315.9 84.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-27-i=2-j=2" d="M 315.9 84.3 L 348.6 84.3 L 348.6 61.7 L 315.9 61.7 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-28-i=2-j=3" d="M 315.9 61.7 L 348.6 61.7 L 348.6 39.0 L 315.9 39.0 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+      <path id="path-29-i=2-j=4" d="M 315.9 39.0 L 348.6 39.0 L 348.6 16.3 L 315.9 16.3 Z" stroke="black" stroke-width="1.5" fill="#AFC7CB"/>
+    </g>
+  </g>
+  <g id="label-2" transform="translate(299.5,154.6) translate(-23.8,-5.3)">
+    <g id="g-10">
+      <text font-family="sans" font-size="14" x="0.0" y="10.4">Case 3</text>
+    </g>
+  </g>
+</svg>
