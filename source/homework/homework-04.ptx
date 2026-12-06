@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="writing-assignment-4"
+  xmlns:xi="http://www.w3.org/2001/XInclude">
+
+  <title>Writing Assignment 4: Systems and Regression</title>
+
+  <introduction>
+    <p>
+      This assignment covers building and solving a system of equations and finding a regression
+      line from data.
+    </p>
+    <p>
+      <ul>
+        <li><p>Show your work; an answer with no reasoning will not earn credit.</p></li>
+        <li><p>Answer interpretation questions in complete sentences, in context, with units.</p></li>
+        <li><p>Upload a clean, high-quality scan of both sides to Blackboard when complete.</p></li>
+      </ul>
+    </p>
+  </introduction>
+
+  <!-- ===================================================
+       PAGE 1: Bake sale (system of equations)
+       =================================================== -->
+  <page>
+    <exercise xml:id="ex-bake-sale">
+      <introduction>
+        <p>
+          The math club is running a bake sale to raise money for a conference trip. They sell
+          only two items: cookies for $2 each and brownies for $3 each. By the end of the sale,
+          they had sold <m>96</m> items in total and collected exactly $246. How many cookies and
+          how many brownies did they sell?
+        </p>
+      </introduction>
+
+      <task xml:id="ex-bake-sale-variables" workspace="0.4in">
+        <statement>
+          <p>Define your variables.</p>
+          <p>Let <m>x =</m> <fillin characters="40"/></p>
+          <p>Let <m>y =</m> <fillin characters="40"/></p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-bake-sale-equations">
+        <statement>
+          <p>Write two equations that describe this situation.</p>
+          <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+            <col width="40%" right="minor"/>
+            <col width="50%"/>
+            <row header="yes" bottom="minor">
+              <cell>What the equation tracks</cell>
+              <cell>Equation</cell>
+            </row>
+            <row bottom="minor"><cell>Total number of items sold</cell><cell><fillin characters="28"/></cell></row>
+            <row><cell>Total money collected (dollars)</cell><cell><fillin characters="28"/></cell></row>
+          </tabular>
+        </statement>
+      </task>
+
+      <task xml:id="ex-bake-sale-desmos" workspace="0.3in">
+        <statement>
+          <p>
+            Graph both equations in Desmos. Write the window you used so that both lines and the
+            point where they cross are visible.
+          </p>
+          <p>
+            <m>x</m> from <fillin characters="6"/> to <fillin characters="6"/>
+            <nbsp/><nbsp/><nbsp/>
+            <m>y</m> from <fillin characters="6"/> to <fillin characters="6"/>
+          </p>
+          <p>Point where the lines cross: <m>(x, y) =</m> <fillin characters="16"/></p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-bake-sale-meaning" workspace="0.6in">
+        <statement>
+          <p>
+            What does this solution mean in the context of the bake sale? Write a complete
+            sentence.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-bake-sale-check" workspace="0.9in">
+        <statement>
+          <p>Check your solution by substituting your values into both equations.</p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-bake-sale-guess" workspace="1.3in">
+        <statement>
+          <p>
+            One club member remembers selling <m>50</m> cookies and <m>46</m> brownies. Which
+            equation does the point <m>(50, 46)</m> make true, and which does it make false? Is
+            <m>(50, 46)</m> a solution of the system? Explain.
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+
+  <!-- ===================================================
+       PAGE 2: Cricket chirps (linear regression)
+       =================================================== -->
+  <page>
+    <exercise xml:id="ex-crickets">
+      <introduction>
+        <p>
+          Crickets chirp faster when the air is warmer. The table below shows field data: the
+          number of chirps a striped ground cricket made in <m>15</m> seconds, along with the air
+          temperature at the time.<fn>Data source: G.W. Pierce, <pubtitle>The Song of Insects</pubtitle>, Harvard University Press.</fn>
+        </p>
+        <tabular halign="center" top="major" bottom="major" left="minor" right="minor">
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell>Chirps in 15 seconds, <m>x</m></cell>
+            <cell>15</cell><cell>16</cell><cell>16</cell><cell>17</cell>
+            <cell>17</cell><cell>18</cell><cell>20</cell><cell>20</cell>
+          </row>
+          <row>
+            <cell>Temperature (<m>^\circ</m>F), <m>y</m></cell>
+            <cell>70</cell><cell>72</cell><cell>75</cell><cell>81</cell>
+            <cell>82</cell><cell>84</cell><cell>89</cell><cell>93</cell>
+          </row>
+        </tabular>
+        <p><term>Finding the regression line in Desmos</term></p>
+        <p>
+          <ol>
+            <li><p>Enter the data into a table in Desmos, with chirps as <m>x_1</m> and temperature as <m>y_1</m>. Zoom so all of the points show.</p></li>
+            <li><p>Below the table, type <m>y_1 \sim mx_1 + b</m>.</p></li>
+            <li><p>Desmos will show the values of <m>m</m> and <m>b</m>. Round each to <m>3</m> decimal places.</p></li>
+          </ol>
+        </p>
+      </introduction>
+
+      <task xml:id="ex-crickets-equation" workspace="0.3in">
+        <statement>
+          <p>Write the equation of the regression line.</p>
+          <p><m>y =</m> <fillin characters="24"/></p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-crickets-fit" workspace="0.6in">
+        <statement>
+          <p>
+            Look at the regression line along with the data points. Does a line seem like a good
+            fit for this data? Explain in a sentence.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-crickets-temp" workspace="0.8in">
+        <statement>
+          <p>
+            A cricket chirps <m>19</m> times in <m>15</m> seconds. Use your equation to predict the
+            air temperature.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-crickets-chirps" workspace="0.9in">
+        <statement>
+          <p>
+            Suppose the air temperature is <m>78^\circ</m>F. Use your equation to predict how many
+            chirps you would hear in <m>15</m> seconds.
+          </p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-crickets-slope" workspace="0.6in">
+        <statement>
+          <p>
+            What is the slope of your line? Write a sentence that explains what it means in the
+            context of this problem.
+          </p>
+          <p>Slope: <fillin characters="10"/></p>
+        </statement>
+      </task>
+
+      <task xml:id="ex-crickets-intercept" workspace="0.8in">
+        <statement>
+          <p>
+            What is the vertical intercept of your line? Write a sentence that explains what it
+            means in this context. Does this value make sense here? Why or why not?
+          </p>
+          <p>Vertical intercept: <fillin characters="12"/></p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+
+  <!-- ===================================================
+       INSTRUCTOR KEY (not rendered)
+
+       Bake sale
+       (a) x = number of cookies sold; y = number of brownies sold.
+       (b) Items: x + y = 96. Money: 2x + 3y = 246.
+       (c) A window such as x from 0 to 130, y from 0 to 100 works.
+           The lines cross at (42, 54).
+       (d) The math club sold 42 cookies and 54 brownies.
+       (e) 42 + 54 = 96 (items check); 2(42) + 3(54) = 84 + 162 = 246 (money checks).
+       (f) 50 + 46 = 96, so the items equation is true.
+           2(50) + 3(46) = 100 + 138 = 238, not 246, so the money equation is false.
+           Since (50, 46) does not make both equations true, it is not a solution
+           of the system. (It would bring in $8 too little.)
+
+       Cricket chirps
+       (a) y = 4.220x + 7.429  (m about 4.21951, b about 7.42857)
+       (b) Yes; the points fall close to an increasing line (r about 0.966).
+       (c) y = 4.220(19) + 7.429 = 87.609. About 87.6 degrees F.
+       (d) 78 = 4.220x + 7.429, so 70.571 = 4.220x and x is about 16.72.
+           About 17 chirps.
+       (e) Slope 4.220: for each additional chirp in 15 seconds, the model predicts
+           the air temperature is about 4.22 degrees F warmer.
+       (f) Vertical intercept (0, 7.429): the model predicts that a cricket making
+           0 chirps in 15 seconds means the temperature is about 7.4 degrees F.
+           This does not make sense; the data only covers 15 to 20 chirps, and
+           crickets stop chirping in cold weather, so silence does not point to one
+           specific temperature. Accept any reasonable explanation about extending
+           the model far outside the data.
+       =================================================== -->
+
+</worksheet>

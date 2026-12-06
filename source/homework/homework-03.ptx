@@ -129,68 +129,62 @@
           Ellery's distance from home in miles. Three of the cards match each other, and one does
           not.
         </p>
-        <sidebyside widths="48% 48%" margins="0%" valign="top">
-          <stack>
-            <p><term>Card A</term></p>
+        <p><term>Card A</term></p>
+        <p>
+          Ellery starts <m>270</m> miles from home and drives toward home at a steady speed
+          of <m>45</m> miles per hour.
+        </p>
+
+        <p><term>Card B</term></p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell><cell>0</cell><cell>2</cell><cell>3</cell><cell>5</cell>
+          </row>
+          <row>
+            <cell><m>y</m></cell><cell>270</cell><cell>180</cell><cell>135</cell><cell>45</cell>
+          </row>
+        </tabular>
+
+        <p><term>Card C</term></p>
+        <p>
+          <md>
+            <mrow>y = -45x + 270</mrow>
+          </md>
+        </p>
+
+        <p><term>Card D</term></p>
+        <image xml:id="img-drive-card-d" width="50%">
+          <shortdescription>
+            A graph of distance from home that falls in a straight line from 270 miles at
+            0 hours to 0 miles at 5 hours.
+          </shortdescription>
+          <description>
             <p>
-              Ellery starts <m>270</m> miles from home and drives toward home at a steady speed
-              of <m>45</m> miles per hour.
+              The horizontal axis is hours since leaving, from 0 to 7 in steps of 1. The
+              vertical axis is miles from home, from 0 to 300 in steps of 30. The graph is a
+              line segment from (0, 270) to (5, 0), with a dot at each endpoint.
             </p>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="drive-card-d">
+            <diagram dimensions="(320,360)" margins="(60,50,20,18)">
+              <coordinates bbox="(0,0,7.4,315)">
+                <grid-axes hticks="(0,1,7)" vticks="(0,30,300)" h-zero-label="yes">
+                  <xlabel alignment="se">Hours since leaving</xlabel>
+                  <ylabel alignment="ne">Miles from home</ylabel>
+                </grid-axes>
 
-            <p><term>Card B</term></p>
-            <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
-              <col right="minor"/>
-              <col right="minor"/>
-              <col right="minor"/>
-              <col right="minor"/>
-              <col/>
-              <row bottom="minor">
-                <cell><m>x</m></cell><cell>0</cell><cell>2</cell><cell>3</cell><cell>5</cell>
-              </row>
-              <row>
-                <cell><m>y</m></cell><cell>270</cell><cell>180</cell><cell>135</cell><cell>45</cell>
-              </row>
-            </tabular>
-
-            <p><term>Card C</term></p>
-            <p>
-              <md>
-                <mrow>y = -45x + 270</mrow>
-              </md>
-            </p>
-          </stack>
-
-          <stack>
-            <p><term>Card D</term></p>
-            <image xml:id="img-drive-card-d" width="100%">
-              <shortdescription>
-                A graph of distance from home that falls in a straight line from 270 miles at
-                0 hours to 0 miles at 5 hours.
-              </shortdescription>
-              <description>
-                <p>
-                  The horizontal axis is hours since leaving, from 0 to 7 in steps of 1. The
-                  vertical axis is miles from home, from 0 to 300 in steps of 30. The graph is a
-                  line segment from (0, 270) to (5, 0), with a dot at each endpoint.
-                </p>
-              </description>
-              <prefigure xmlns="https://prefigure.org" label="drive-card-d">
-                <diagram dimensions="(320,360)" margins="(60,50,20,18)">
-                  <coordinates bbox="(0,0,7.4,315)">
-                    <grid-axes hticks="(0,1,7)" vticks="(0,30,300)" h-zero-label="yes">
-                      <xlabel alignment="se">Hours since leaving</xlabel>
-                      <ylabel alignment="ne">Miles from home</ylabel>
-                    </grid-axes>
-
-                    <line endpoints="((0,270),(5,0))" stroke="#0072CE" thickness="4"/>
-                    <point p="(0,270)" fill="#0072CE" size="4"/>
-                    <point p="(5,0)" fill="#0072CE" size="4"/>
-                  </coordinates>
-                </diagram>
-              </prefigure>
-            </image>
-          </stack>
-        </sidebyside>
+                <line endpoints="((0,270),(5,0))" stroke="#0072CE" thickness="4"/>
+                <point p="(0,270)" fill="#0072CE" size="4"/>
+                <point p="(5,0)" fill="#0072CE" size="4"/>
+              </coordinates>
+            </diagram>
+          </prefigure>
+        </image>
       </introduction>
 
       <task xml:id="ex-drive-table">
