@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="gq108-3-pot-axes-figure" width="610" height="270" viewBox="0 0 610 270">
+  <defs>
+    <clipPath id="gq108-3-pot-axes-__clipPath-0">
+      <rect x="20.0" y="30.0" width="500.0" height="220.0"/>
+    </clipPath>
+    <clipPath id="gq108-3-pot-axes-__clipPath-1">
+      <rect x="20.0" y="30.0" width="500.0" height="220.0"/>
+    </clipPath>
+    <marker id="gq108-3-pot-axes-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="gq108-3-pot-axes-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="gq108-3-pot-axes-arrow-head-start-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="gq108-3-pot-axes-arrow-head-start-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="gq108-3-pot-axes-grid" stroke="lightgray" stroke-width="1">
+    <line x1="20.0" y1="250.0" x2="20.0" y2="30.0"/>
+    <line x1="71.0" y1="250.0" x2="71.0" y2="30.0"/>
+    <line x1="122.0" y1="250.0" x2="122.0" y2="30.0"/>
+    <line x1="173.1" y1="250.0" x2="173.1" y2="30.0"/>
+    <line x1="224.1" y1="250.0" x2="224.1" y2="30.0"/>
+    <line x1="275.1" y1="250.0" x2="275.1" y2="30.0"/>
+    <line x1="326.1" y1="250.0" x2="326.1" y2="30.0"/>
+    <line x1="377.1" y1="250.0" x2="377.1" y2="30.0"/>
+    <line x1="428.2" y1="250.0" x2="428.2" y2="30.0"/>
+    <line x1="479.2" y1="250.0" x2="479.2" y2="30.0"/>
+    <line x1="20.0" y1="250.0" x2="520.0" y2="250.0"/>
+    <line x1="20.0" y1="214.5" x2="520.0" y2="214.5"/>
+    <line x1="20.0" y1="179.0" x2="520.0" y2="179.0"/>
+    <line x1="20.0" y1="143.5" x2="520.0" y2="143.5"/>
+    <line x1="20.0" y1="108.1" x2="520.0" y2="108.1"/>
+    <line x1="20.0" y1="72.6" x2="520.0" y2="72.6"/>
+  </g>
+  <g id="gq108-3-pot-axes-axes" stroke="black" stroke-width="2">
+    <line id="gq108-3-pot-axes-__line-16" x1="20.0" y1="250.0" x2="520.0" y2="250.0" stroke="black" stroke-width="2" marker-end="url(#gq108-3-pot-axes-arrow-head-end-2_None_24_60-black)"/>
+    <line id="gq108-3-pot-axes-__line-17" x1="20.0" y1="250.0" x2="20.0" y2="30.0" stroke="black" stroke-width="2" marker-end="url(#gq108-3-pot-axes-arrow-head-end-2_None_24_60-black)"/>
+  </g>
+  <g id="gq108-3-pot-axes-__label-0" transform="translate(526.0,250.0) translate(-0.0,0.0)">
+    <g id="gq108-3-pot-axes-__g-0">
+      <text font-family="sans-serif" font-size="14">Time (min)</text>
+    </g>
+  </g>
+  <g id="gq108-3-pot-axes-__label-1" transform="translate(20.0,26.0) translate(2.2,0.0)">
+    <g id="gq108-3-pot-axes-__g-1">
+      <text font-family="sans-serif" font-size="14">Water Temperature (°F)</text>
+    </g>
+  </g>
+</svg>

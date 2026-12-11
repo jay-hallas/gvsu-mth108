@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="hc-expression-grid-figure" width="570" height="300" viewBox="0 0 570 300">
+  <defs>
+    <clipPath id="hc-expression-grid-__clipPath-0">
+      <rect x="5.0" y="5.0" width="560.0" height="290.0"/>
+    </clipPath>
+    <clipPath id="hc-expression-grid-__clipPath-1">
+      <rect x="5.0" y="5.0" width="560.0" height="290.0"/>
+    </clipPath>
+  </defs>
+  <g id="hc-expression-grid-__group-0">
+    <g id="hc-expression-grid-__group-1-row_0">
+      <path id="hc-expression-grid-__path-0-row_0-col_0" d="M 5.0 295.0 L 117.0 295.0 L 117.0 237.0 L 5.0 237.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-1-row_0-col_1" d="M 117.0 295.0 L 229.0 295.0 L 229.0 237.0 L 117.0 237.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-2-row_0-col_2" d="M 229.0 295.0 L 341.0 295.0 L 341.0 237.0 L 229.0 237.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-3-row_0-col_3" d="M 341.0 295.0 L 453.0 295.0 L 453.0 237.0 L 341.0 237.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-4-row_0-col_4" d="M 453.0 295.0 L 565.0 295.0 L 565.0 237.0 L 453.0 237.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+    </g>
+    <g id="hc-expression-grid-__group-2-row_1">
+      <path id="hc-expression-grid-__path-5-row_1-col_0" d="M 5.0 237.0 L 117.0 237.0 L 117.0 179.0 L 5.0 179.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-6-row_1-col_1" d="M 117.0 237.0 L 229.0 237.0 L 229.0 179.0 L 117.0 179.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-7-row_1-col_2" d="M 229.0 237.0 L 341.0 237.0 L 341.0 179.0 L 229.0 179.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-8-row_1-col_3" d="M 341.0 237.0 L 453.0 237.0 L 453.0 179.0 L 341.0 179.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-9-row_1-col_4" d="M 453.0 237.0 L 565.0 237.0 L 565.0 179.0 L 453.0 179.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+    </g>
+    <g id="hc-expression-grid-__group-3-row_2">
+      <path id="hc-expression-grid-__path-10-row_2-col_0" d="M 5.0 179.0 L 117.0 179.0 L 117.0 121.0 L 5.0 121.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-11-row_2-col_1" d="M 117.0 179.0 L 229.0 179.0 L 229.0 121.0 L 117.0 121.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-12-row_2-col_2" d="M 229.0 179.0 L 341.0 179.0 L 341.0 121.0 L 229.0 121.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-13-row_2-col_3" d="M 341.0 179.0 L 453.0 179.0 L 453.0 121.0 L 341.0 121.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-14-row_2-col_4" d="M 453.0 179.0 L 565.0 179.0 L 565.0 121.0 L 453.0 121.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+    </g>
+    <g id="hc-expression-grid-__group-4-row_3">
+      <path id="hc-expression-grid-__path-15-row_3-col_0" d="M 5.0 121.0 L 117.0 121.0 L 117.0 63.0 L 5.0 63.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-16-row_3-col_1" d="M 117.0 121.0 L 229.0 121.0 L 229.0 63.0 L 117.0 63.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-17-row_3-col_2" d="M 229.0 121.0 L 341.0 121.0 L 341.0 63.0 L 229.0 63.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-18-row_3-col_3" d="M 341.0 121.0 L 453.0 121.0 L 453.0 63.0 L 341.0 63.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-19-row_3-col_4" d="M 453.0 121.0 L 565.0 121.0 L 565.0 63.0 L 453.0 63.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+    </g>
+    <g id="hc-expression-grid-__group-5-row_4">
+      <path id="hc-expression-grid-__path-20-row_4-col_0" d="M 5.0 63.0 L 117.0 63.0 L 117.0 5.0 L 5.0 5.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-21-row_4-col_1" d="M 117.0 63.0 L 229.0 63.0 L 229.0 5.0 L 117.0 5.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-22-row_4-col_2" d="M 229.0 63.0 L 341.0 63.0 L 341.0 5.0 L 229.0 5.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-23-row_4-col_3" d="M 341.0 63.0 L 453.0 63.0 L 453.0 5.0 L 341.0 5.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+      <path id="hc-expression-grid-__path-24-row_4-col_4" d="M 453.0 63.0 L 565.0 63.0 L 565.0 5.0 L 453.0 5.0 Z" stroke="#777" stroke-width="1" fill="none"/>
+    </g>
+  </g>
+  <g id="hc-expression-grid-__label-0" transform="translate(285.0,150.0) translate(-5.2,-4.1)">
+    <g id="hc-expression-grid-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="hc-expression-grid-MJX-2-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:x" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#hc-expression-grid-MJX-2-NCM-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="hc-expression-grid-__label-1" transform="translate(173.0,208.0) translate(-20.8,-6.8)">
+    <g id="hc-expression-grid-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -1.504px" width="41.528px" height="13.560px" role="img" focusable="false" viewBox="0 -666 2294.4 749" x="0.0" y="0.0">
+        <defs>
+          <path id="hc-expression-grid-MJX-3-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+          <path id="hc-expression-grid-MJX-3-NCM-N-2B" d="M698 274L413 274L413 559C413 575 405 583 389 583C373 583 365 575 365 559L365 274L80 274C64 274 56 266 56 250C56 234 64 226 80 226L365 226L365-59C365-75 373-83 389-83C405-83 413-75 413-59L413 226L698 226C714 226 722 234 722 250C722 263 711 274 698 274Z"/>
+          <path id="hc-expression-grid-MJX-3-NCM-N-39" d="M116 140C83 140 67 123 67 89C67 14 128-22 207-22C287-22 351 18 398 99C437 166 457 243 457 329C457 456 434 546 388 599C349 644 304 666 253 666C194 666 145 645 106 602C63 557 42 503 42 440C42 379 60 327 96 284C134 238 183 215 242 215C294 215 334 243 361 299L361 286C361 177 342 103 303 63C272 30 239 14 206 14C166 14 137 23 118 42C149 42 165 60 165 91C165 119 144 140 116 140M243 246C204 246 175 266 155 306C144 329 138 374 138 439C138 504 145 548 158 573C180 613 212 633 253 633C294 633 324 608 343 558C354 531 361 485 361 420C361 333 322 246 243 246Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math" data-semantic-type="infixop" data-semantic-role="addition" data-semantic-annotation="depth:1" data-semantic-id="3" data-semantic-children="0,2" data-semantic-content="1" data-semantic-attributes="latex:x+9" data-semantic-speech="x plus 9">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="3" data-semantic-attributes="latex:x" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#hc-expression-grid-MJX-3-NCM-I-1D465"/>
+            </g>
+            <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="addition" data-semantic-annotation="depth:2" data-semantic-id="1" data-semantic-parent="3" data-semantic-attributes="latex:+" data-semantic-operator="infixop,+" data-semantic-speech="plus" transform="translate(794.2,0)">
+              <use data-c="2B" xlink:href="#hc-expression-grid-MJX-3-NCM-N-2B"/>
+            </g>
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;depth:2" data-semantic-id="2" data-semantic-parent="3" data-semantic-attributes="latex:9" data-semantic-speech="9" transform="translate(1794.4,0)">
+              <use data-c="39" xlink:href="#hc-expression-grid-MJX-3-NCM-N-39"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

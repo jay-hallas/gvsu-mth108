@@ -1,283 +1,283 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="diagram" width="340" height="340">
+<svg xmlns="http://www.w3.org/2000/svg" id="gq108-7-line-a-figure" width="340" height="340" viewBox="0 0 340 340">
   <defs>
-    <clipPath id="clipPath-0">
+    <clipPath id="gq108-7-line-a-__clipPath-0">
       <rect x="10.0" y="10.0" width="320.0" height="320.0"/>
     </clipPath>
-    <clipPath id="clipPath-1">
+    <clipPath id="gq108-7-line-a-__clipPath-1">
       <rect x="10.0" y="10.0" width="320.0" height="320.0"/>
     </clipPath>
   </defs>
-  <g id="grid-axes">
-    <g id="grid" stroke="#ccc" stroke-width="1">
-      <line id="line-0" x1="22.3" y1="330.0" x2="22.3" y2="10.0"/>
-      <line id="line-1" x1="46.9" y1="330.0" x2="46.9" y2="10.0"/>
-      <line id="line-2" x1="71.5" y1="330.0" x2="71.5" y2="10.0"/>
-      <line id="line-3" x1="96.2" y1="330.0" x2="96.2" y2="10.0"/>
-      <line id="line-4" x1="120.8" y1="330.0" x2="120.8" y2="10.0"/>
-      <line id="line-5" x1="145.4" y1="330.0" x2="145.4" y2="10.0"/>
-      <line id="line-6" x1="170.0" y1="330.0" x2="170.0" y2="10.0"/>
-      <line id="line-7" x1="194.6" y1="330.0" x2="194.6" y2="10.0"/>
-      <line id="line-8" x1="219.2" y1="330.0" x2="219.2" y2="10.0"/>
-      <line id="line-9" x1="243.8" y1="330.0" x2="243.8" y2="10.0"/>
-      <line id="line-10" x1="268.5" y1="330.0" x2="268.5" y2="10.0"/>
-      <line id="line-11" x1="293.1" y1="330.0" x2="293.1" y2="10.0"/>
-      <line id="line-12" x1="317.7" y1="330.0" x2="317.7" y2="10.0"/>
-      <line id="line-13" x1="10.0" y1="317.7" x2="330.0" y2="317.7"/>
-      <line id="line-14" x1="10.0" y1="293.1" x2="330.0" y2="293.1"/>
-      <line id="line-15" x1="10.0" y1="268.5" x2="330.0" y2="268.5"/>
-      <line id="line-16" x1="10.0" y1="243.8" x2="330.0" y2="243.8"/>
-      <line id="line-17" x1="10.0" y1="219.2" x2="330.0" y2="219.2"/>
-      <line id="line-18" x1="10.0" y1="194.6" x2="330.0" y2="194.6"/>
-      <line id="line-19" x1="10.0" y1="170.0" x2="330.0" y2="170.0"/>
-      <line id="line-20" x1="10.0" y1="145.4" x2="330.0" y2="145.4"/>
-      <line id="line-21" x1="10.0" y1="120.8" x2="330.0" y2="120.8"/>
-      <line id="line-22" x1="10.0" y1="96.2" x2="330.0" y2="96.2"/>
-      <line id="line-23" x1="10.0" y1="71.5" x2="330.0" y2="71.5"/>
-      <line id="line-24" x1="10.0" y1="46.9" x2="330.0" y2="46.9"/>
-      <line id="line-25" x1="10.0" y1="22.3" x2="330.0" y2="22.3"/>
+  <g id="gq108-7-line-a-grid-axes">
+    <g id="gq108-7-line-a-grid" stroke="#ccc" stroke-width="1">
+      <line x1="22.3" y1="330.0" x2="22.3" y2="10.0"/>
+      <line x1="46.9" y1="330.0" x2="46.9" y2="10.0"/>
+      <line x1="71.5" y1="330.0" x2="71.5" y2="10.0"/>
+      <line x1="96.2" y1="330.0" x2="96.2" y2="10.0"/>
+      <line x1="120.8" y1="330.0" x2="120.8" y2="10.0"/>
+      <line x1="145.4" y1="330.0" x2="145.4" y2="10.0"/>
+      <line x1="170.0" y1="330.0" x2="170.0" y2="10.0"/>
+      <line x1="194.6" y1="330.0" x2="194.6" y2="10.0"/>
+      <line x1="219.2" y1="330.0" x2="219.2" y2="10.0"/>
+      <line x1="243.8" y1="330.0" x2="243.8" y2="10.0"/>
+      <line x1="268.5" y1="330.0" x2="268.5" y2="10.0"/>
+      <line x1="293.1" y1="330.0" x2="293.1" y2="10.0"/>
+      <line x1="317.7" y1="330.0" x2="317.7" y2="10.0"/>
+      <line x1="10.0" y1="317.7" x2="330.0" y2="317.7"/>
+      <line x1="10.0" y1="293.1" x2="330.0" y2="293.1"/>
+      <line x1="10.0" y1="268.5" x2="330.0" y2="268.5"/>
+      <line x1="10.0" y1="243.8" x2="330.0" y2="243.8"/>
+      <line x1="10.0" y1="219.2" x2="330.0" y2="219.2"/>
+      <line x1="10.0" y1="194.6" x2="330.0" y2="194.6"/>
+      <line x1="10.0" y1="170.0" x2="330.0" y2="170.0"/>
+      <line x1="10.0" y1="145.4" x2="330.0" y2="145.4"/>
+      <line x1="10.0" y1="120.8" x2="330.0" y2="120.8"/>
+      <line x1="10.0" y1="96.2" x2="330.0" y2="96.2"/>
+      <line x1="10.0" y1="71.5" x2="330.0" y2="71.5"/>
+      <line x1="10.0" y1="46.9" x2="330.0" y2="46.9"/>
+      <line x1="10.0" y1="22.3" x2="330.0" y2="22.3"/>
     </g>
-    <g id="axes" stroke="black" stroke-width="2">
-      <line id="line-26" x1="10.0" y1="170.0" x2="330.0" y2="170.0" stroke="black" stroke-width="2"/>
-      <g id="g-0">
-        <line id="line-27" x1="22.3" y1="173.0" x2="22.3" y2="167.0"/>
-        <line id="line-28" x1="46.9" y1="173.0" x2="46.9" y2="167.0"/>
-        <line id="line-29" x1="71.5" y1="173.0" x2="71.5" y2="167.0"/>
-        <line id="line-30" x1="96.2" y1="173.0" x2="96.2" y2="167.0"/>
-        <line id="line-31" x1="120.8" y1="173.0" x2="120.8" y2="167.0"/>
-        <line id="line-32" x1="145.4" y1="173.0" x2="145.4" y2="167.0"/>
-        <line id="line-33" x1="194.6" y1="173.0" x2="194.6" y2="167.0"/>
-        <line id="line-34" x1="219.2" y1="173.0" x2="219.2" y2="167.0"/>
-        <line id="line-35" x1="243.8" y1="173.0" x2="243.8" y2="167.0"/>
-        <line id="line-36" x1="268.5" y1="173.0" x2="268.5" y2="167.0"/>
-        <line id="line-37" x1="293.1" y1="173.0" x2="293.1" y2="167.0"/>
-        <line id="line-38" x1="317.7" y1="173.0" x2="317.7" y2="167.0"/>
-        <line id="line-39" x1="22.3" y1="173.0" x2="22.3" y2="167.0"/>
-        <line id="line-40" x1="71.5" y1="173.0" x2="71.5" y2="167.0"/>
-        <line id="line-41" x1="120.8" y1="173.0" x2="120.8" y2="167.0"/>
-        <line id="line-42" x1="219.2" y1="173.0" x2="219.2" y2="167.0"/>
-        <line id="line-43" x1="268.5" y1="173.0" x2="268.5" y2="167.0"/>
-        <line id="line-44" x1="317.7" y1="173.0" x2="317.7" y2="167.0"/>
+    <g id="gq108-7-line-a-axes" stroke="black" stroke-width="2">
+      <line id="gq108-7-line-a-__line-26" x1="10.0" y1="170.0" x2="330.0" y2="170.0" stroke="black" stroke-width="2"/>
+      <g id="gq108-7-line-a-__g-0">
+        <line id="gq108-7-line-a-__line-27" x1="22.3" y1="173.0" x2="22.3" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-28" x1="46.9" y1="173.0" x2="46.9" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-29" x1="71.5" y1="173.0" x2="71.5" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-30" x1="96.2" y1="173.0" x2="96.2" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-31" x1="120.8" y1="173.0" x2="120.8" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-32" x1="145.4" y1="173.0" x2="145.4" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-33" x1="194.6" y1="173.0" x2="194.6" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-34" x1="219.2" y1="173.0" x2="219.2" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-35" x1="243.8" y1="173.0" x2="243.8" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-36" x1="268.5" y1="173.0" x2="268.5" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-37" x1="293.1" y1="173.0" x2="293.1" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-38" x1="317.7" y1="173.0" x2="317.7" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-39" x1="22.3" y1="173.0" x2="22.3" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-40" x1="71.5" y1="173.0" x2="71.5" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-41" x1="120.8" y1="173.0" x2="120.8" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-42" x1="219.2" y1="173.0" x2="219.2" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-43" x1="268.5" y1="173.0" x2="268.5" y2="167.0"/>
+        <line id="gq108-7-line-a-__line-44" x1="317.7" y1="173.0" x2="317.7" y2="167.0"/>
       </g>
-      <line id="line-45" x1="170.0" y1="330.0" x2="170.0" y2="10.0" stroke="black" stroke-width="2"/>
-      <g id="g-1">
-        <line id="line-46" x1="167.0" y1="317.7" x2="173.0" y2="317.7"/>
-        <line id="line-47" x1="167.0" y1="293.1" x2="173.0" y2="293.1"/>
-        <line id="line-48" x1="167.0" y1="268.5" x2="173.0" y2="268.5"/>
-        <line id="line-49" x1="167.0" y1="243.8" x2="173.0" y2="243.8"/>
-        <line id="line-50" x1="167.0" y1="219.2" x2="173.0" y2="219.2"/>
-        <line id="line-51" x1="167.0" y1="194.6" x2="173.0" y2="194.6"/>
-        <line id="line-52" x1="167.0" y1="145.4" x2="173.0" y2="145.4"/>
-        <line id="line-53" x1="167.0" y1="120.8" x2="173.0" y2="120.8"/>
-        <line id="line-54" x1="167.0" y1="96.2" x2="173.0" y2="96.2"/>
-        <line id="line-55" x1="167.0" y1="71.5" x2="173.0" y2="71.5"/>
-        <line id="line-56" x1="167.0" y1="46.9" x2="173.0" y2="46.9"/>
-        <line id="line-57" x1="167.0" y1="22.3" x2="173.0" y2="22.3"/>
-        <line id="line-58" x1="167.0" y1="317.7" x2="173.0" y2="317.7"/>
-        <line id="line-59" x1="167.0" y1="268.5" x2="173.0" y2="268.5"/>
-        <line id="line-60" x1="167.0" y1="219.2" x2="173.0" y2="219.2"/>
-        <line id="line-61" x1="167.0" y1="120.8" x2="173.0" y2="120.8"/>
-        <line id="line-62" x1="167.0" y1="71.5" x2="173.0" y2="71.5"/>
-        <line id="line-63" x1="167.0" y1="22.3" x2="173.0" y2="22.3"/>
+      <line id="gq108-7-line-a-__line-45" x1="170.0" y1="330.0" x2="170.0" y2="10.0" stroke="black" stroke-width="2"/>
+      <g id="gq108-7-line-a-__g-1">
+        <line id="gq108-7-line-a-__line-46" x1="167.0" y1="317.7" x2="173.0" y2="317.7"/>
+        <line id="gq108-7-line-a-__line-47" x1="167.0" y1="293.1" x2="173.0" y2="293.1"/>
+        <line id="gq108-7-line-a-__line-48" x1="167.0" y1="268.5" x2="173.0" y2="268.5"/>
+        <line id="gq108-7-line-a-__line-49" x1="167.0" y1="243.8" x2="173.0" y2="243.8"/>
+        <line id="gq108-7-line-a-__line-50" x1="167.0" y1="219.2" x2="173.0" y2="219.2"/>
+        <line id="gq108-7-line-a-__line-51" x1="167.0" y1="194.6" x2="173.0" y2="194.6"/>
+        <line id="gq108-7-line-a-__line-52" x1="167.0" y1="145.4" x2="173.0" y2="145.4"/>
+        <line id="gq108-7-line-a-__line-53" x1="167.0" y1="120.8" x2="173.0" y2="120.8"/>
+        <line id="gq108-7-line-a-__line-54" x1="167.0" y1="96.2" x2="173.0" y2="96.2"/>
+        <line id="gq108-7-line-a-__line-55" x1="167.0" y1="71.5" x2="173.0" y2="71.5"/>
+        <line id="gq108-7-line-a-__line-56" x1="167.0" y1="46.9" x2="173.0" y2="46.9"/>
+        <line id="gq108-7-line-a-__line-57" x1="167.0" y1="22.3" x2="173.0" y2="22.3"/>
+        <line id="gq108-7-line-a-__line-58" x1="167.0" y1="317.7" x2="173.0" y2="317.7"/>
+        <line id="gq108-7-line-a-__line-59" x1="167.0" y1="268.5" x2="173.0" y2="268.5"/>
+        <line id="gq108-7-line-a-__line-60" x1="167.0" y1="219.2" x2="173.0" y2="219.2"/>
+        <line id="gq108-7-line-a-__line-61" x1="167.0" y1="120.8" x2="173.0" y2="120.8"/>
+        <line id="gq108-7-line-a-__line-62" x1="167.0" y1="71.5" x2="173.0" y2="71.5"/>
+        <line id="gq108-7-line-a-__line-63" x1="167.0" y1="22.3" x2="173.0" y2="22.3"/>
       </g>
     </g>
-    <g id="label-0" transform="translate(22.3,181.0) translate(-7.5,-0.0)">
-      <g id="g-2">
+    <g id="gq108-7-line-a-__label-0" transform="translate(22.3,181.0) translate(-7.5,-0.0)">
+      <g id="gq108-7-line-a-__g-2">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="15.080px" height="12.456px" role="img" focusable="false" viewBox="0 -666 833 688" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-2-TEX-N-2D" d="M11 179V252H277V179H11Z"/>
-            <path id="MJX-2-TEX-N-36" d="M42 313Q42 476 123 571T303 666Q372 666 402 630T432 550Q432 525 418 510T379 495Q356 495 341 509T326 548Q326 592 373 601Q351 623 311 626Q240 626 194 566Q147 500 147 364L148 360Q153 366 156 373Q197 433 263 433H267Q313 433 348 414Q372 400 396 374T435 317Q456 268 456 210V192Q456 169 451 149Q440 90 387 34T253 -22Q225 -22 199 -14T143 16T92 75T56 172T42 313ZM257 397Q227 397 205 380T171 335T154 278T148 216Q148 133 160 97T198 39Q222 21 251 21Q302 21 329 59Q342 77 347 104T352 209Q352 289 347 316T329 361Q302 397 257 397Z"/>
+            <path id="gq108-7-line-a-MJX-2-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq108-7-line-a-MJX-2-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="hyphen 6">
-                <use data-c="2D" xlink:href="#MJX-2-TEX-N-2D"/>
-                <use data-c="36" xlink:href="#MJX-2-TEX-N-36" transform="translate(333,0)"/>
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-6}" data-semantic-speech="minus 6">
+                <use data-c="2D" xlink:href="#gq108-7-line-a-MJX-2-NCM-N-2D"/>
+                <use data-c="36" xlink:href="#gq108-7-line-a-MJX-2-NCM-N-36" transform="translate(333,0)"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-1" transform="translate(71.5,181.0) translate(-7.5,-0.0)">
-      <g id="g-3">
+    <g id="gq108-7-line-a-__label-1" transform="translate(71.5,181.0) translate(-7.5,-0.0)">
+      <g id="gq108-7-line-a-__g-3">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.256px" role="img" focusable="false" viewBox="0 -677 833 677" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-3-TEX-N-2D" d="M11 179V252H277V179H11Z"/>
-            <path id="MJX-3-TEX-N-34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z"/>
+            <path id="gq108-7-line-a-MJX-3-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq108-7-line-a-MJX-3-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="hyphen 4">
-                <use data-c="2D" xlink:href="#MJX-3-TEX-N-2D"/>
-                <use data-c="34" xlink:href="#MJX-3-TEX-N-34" transform="translate(333,0)"/>
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-4}" data-semantic-speech="minus 4">
+                <use data-c="2D" xlink:href="#gq108-7-line-a-MJX-3-NCM-N-2D"/>
+                <use data-c="34" xlink:href="#gq108-7-line-a-MJX-3-NCM-N-34" transform="translate(333,0)"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-2" transform="translate(120.8,181.0) translate(-7.5,-0.0)">
-      <g id="g-4">
+    <g id="gq108-7-line-a-__label-2" transform="translate(120.8,181.0) translate(-7.5,-0.0)">
+      <g id="gq108-7-line-a-__g-4">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-4-TEX-N-2D" d="M11 179V252H277V179H11Z"/>
-            <path id="MJX-4-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+            <path id="gq108-7-line-a-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq108-7-line-a-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="hyphen 2">
-                <use data-c="2D" xlink:href="#MJX-4-TEX-N-2D"/>
-                <use data-c="32" xlink:href="#MJX-4-TEX-N-32" transform="translate(333,0)"/>
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#gq108-7-line-a-MJX-4-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#gq108-7-line-a-MJX-4-NCM-N-32" transform="translate(333,0)"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-3" transform="translate(219.2,181.0) translate(-4.5,-0.0)">
-      <g id="g-5">
+    <g id="gq108-7-line-a-__label-3" transform="translate(219.2,181.0) translate(-4.5,-0.0)">
+      <g id="gq108-7-line-a-__g-5">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-5-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+            <path id="gq108-7-line-a-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="2">
-                <use data-c="32" xlink:href="#MJX-5-TEX-N-32"/>
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#gq108-7-line-a-MJX-5-NCM-N-32"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-4" transform="translate(268.5,181.0) translate(-4.5,-0.0)">
-      <g id="g-6">
+    <g id="gq108-7-line-a-__label-4" transform="translate(268.5,181.0) translate(-4.5,-0.0)">
+      <g id="gq108-7-line-a-__g-6">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-6-TEX-N-34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z"/>
+            <path id="gq108-7-line-a-MJX-6-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="4">
-                <use data-c="34" xlink:href="#MJX-6-TEX-N-34"/>
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{4}" data-semantic-speech="4">
+                <use data-c="34" xlink:href="#gq108-7-line-a-MJX-6-NCM-N-34"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-5" transform="translate(317.7,181.0) translate(-4.5,-0.0)">
-      <g id="g-7">
+    <g id="gq108-7-line-a-__label-5" transform="translate(317.7,181.0) translate(-4.5,-0.0)">
+      <g id="gq108-7-line-a-__g-7">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-7-TEX-N-36" d="M42 313Q42 476 123 571T303 666Q372 666 402 630T432 550Q432 525 418 510T379 495Q356 495 341 509T326 548Q326 592 373 601Q351 623 311 626Q240 626 194 566Q147 500 147 364L148 360Q153 366 156 373Q197 433 263 433H267Q313 433 348 414Q372 400 396 374T435 317Q456 268 456 210V192Q456 169 451 149Q440 90 387 34T253 -22Q225 -22 199 -14T143 16T92 75T56 172T42 313ZM257 397Q227 397 205 380T171 335T154 278T148 216Q148 133 160 97T198 39Q222 21 251 21Q302 21 329 59Q342 77 347 104T352 209Q352 289 347 316T329 361Q302 397 257 397Z"/>
+            <path id="gq108-7-line-a-MJX-7-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="6">
-                <use data-c="36" xlink:href="#MJX-7-TEX-N-36"/>
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{6}" data-semantic-speech="6">
+                <use data-c="36" xlink:href="#gq108-7-line-a-MJX-7-NCM-N-36"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-6" transform="translate(159.0,317.7) translate(-15.1,-6.2)">
-      <g id="g-8">
+    <g id="gq108-7-line-a-__label-6" transform="translate(159.0,317.7) translate(-15.1,-6.2)">
+      <g id="gq108-7-line-a-__g-8">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="15.080px" height="12.456px" role="img" focusable="false" viewBox="0 -666 833 688" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-8-TEX-N-2D" d="M11 179V252H277V179H11Z"/>
-            <path id="MJX-8-TEX-N-36" d="M42 313Q42 476 123 571T303 666Q372 666 402 630T432 550Q432 525 418 510T379 495Q356 495 341 509T326 548Q326 592 373 601Q351 623 311 626Q240 626 194 566Q147 500 147 364L148 360Q153 366 156 373Q197 433 263 433H267Q313 433 348 414Q372 400 396 374T435 317Q456 268 456 210V192Q456 169 451 149Q440 90 387 34T253 -22Q225 -22 199 -14T143 16T92 75T56 172T42 313ZM257 397Q227 397 205 380T171 335T154 278T148 216Q148 133 160 97T198 39Q222 21 251 21Q302 21 329 59Q342 77 347 104T352 209Q352 289 347 316T329 361Q302 397 257 397Z"/>
+            <path id="gq108-7-line-a-MJX-8-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq108-7-line-a-MJX-8-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="hyphen 6">
-                <use data-c="2D" xlink:href="#MJX-8-TEX-N-2D"/>
-                <use data-c="36" xlink:href="#MJX-8-TEX-N-36" transform="translate(333,0)"/>
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-6}" data-semantic-speech="minus 6">
+                <use data-c="2D" xlink:href="#gq108-7-line-a-MJX-8-NCM-N-2D"/>
+                <use data-c="36" xlink:href="#gq108-7-line-a-MJX-8-NCM-N-36" transform="translate(333,0)"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-7" transform="translate(159.0,268.5) translate(-15.1,-6.1)">
-      <g id="g-9">
+    <g id="gq108-7-line-a-__label-7" transform="translate(159.0,268.5) translate(-15.1,-6.1)">
+      <g id="gq108-7-line-a-__g-9">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.256px" role="img" focusable="false" viewBox="0 -677 833 677" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-9-TEX-N-2D" d="M11 179V252H277V179H11Z"/>
-            <path id="MJX-9-TEX-N-34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z"/>
+            <path id="gq108-7-line-a-MJX-9-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq108-7-line-a-MJX-9-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="hyphen 4">
-                <use data-c="2D" xlink:href="#MJX-9-TEX-N-2D"/>
-                <use data-c="34" xlink:href="#MJX-9-TEX-N-34" transform="translate(333,0)"/>
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-4}" data-semantic-speech="minus 4">
+                <use data-c="2D" xlink:href="#gq108-7-line-a-MJX-9-NCM-N-2D"/>
+                <use data-c="34" xlink:href="#gq108-7-line-a-MJX-9-NCM-N-34" transform="translate(333,0)"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-8" transform="translate(159.0,219.2) translate(-15.1,-6.0)">
-      <g id="g-10">
+    <g id="gq108-7-line-a-__label-8" transform="translate(159.0,219.2) translate(-15.1,-6.0)">
+      <g id="gq108-7-line-a-__g-10">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-10-TEX-N-2D" d="M11 179V252H277V179H11Z"/>
-            <path id="MJX-10-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+            <path id="gq108-7-line-a-MJX-10-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq108-7-line-a-MJX-10-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="hyphen 2">
-                <use data-c="2D" xlink:href="#MJX-10-TEX-N-2D"/>
-                <use data-c="32" xlink:href="#MJX-10-TEX-N-32" transform="translate(333,0)"/>
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#gq108-7-line-a-MJX-10-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#gq108-7-line-a-MJX-10-NCM-N-32" transform="translate(333,0)"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-9" transform="translate(159.0,120.8) translate(-9.0,-6.0)">
-      <g id="g-11">
+    <g id="gq108-7-line-a-__label-9" transform="translate(159.0,120.8) translate(-9.0,-6.0)">
+      <g id="gq108-7-line-a-__g-11">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-11-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+            <path id="gq108-7-line-a-MJX-11-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="2">
-                <use data-c="32" xlink:href="#MJX-11-TEX-N-32"/>
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#gq108-7-line-a-MJX-11-NCM-N-32"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-10" transform="translate(159.0,71.5) translate(-9.0,-6.1)">
-      <g id="g-12">
+    <g id="gq108-7-line-a-__label-10" transform="translate(159.0,71.5) translate(-9.0,-6.1)">
+      <g id="gq108-7-line-a-__g-12">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-12-TEX-N-34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z"/>
+            <path id="gq108-7-line-a-MJX-12-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="4">
-                <use data-c="34" xlink:href="#MJX-12-TEX-N-34"/>
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{4}" data-semantic-speech="4">
+                <use data-c="34" xlink:href="#gq108-7-line-a-MJX-12-NCM-N-34"/>
               </g>
             </g>
           </g>
         </svg>
       </g>
     </g>
-    <g id="label-11" transform="translate(159.0,22.3) translate(-9.0,-6.2)">
-      <g id="g-13">
+    <g id="gq108-7-line-a-__label-11" transform="translate(159.0,22.3) translate(-9.0,-6.2)">
+      <g id="gq108-7-line-a-__g-13">
         <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
           <defs>
-            <path id="MJX-13-TEX-N-36" d="M42 313Q42 476 123 571T303 666Q372 666 402 630T432 550Q432 525 418 510T379 495Q356 495 341 509T326 548Q326 592 373 601Q351 623 311 626Q240 626 194 566Q147 500 147 364L148 360Q153 366 156 373Q197 433 263 433H267Q313 433 348 414Q372 400 396 374T435 317Q456 268 456 210V192Q456 169 451 149Q440 90 387 34T253 -22Q225 -22 199 -14T143 16T92 75T56 172T42 313ZM257 397Q227 397 205 380T171 335T154 278T148 216Q148 133 160 97T198 39Q222 21 251 21Q302 21 329 59Q342 77 347 104T352 209Q352 289 347 316T329 361Q302 397 257 397Z"/>
+            <path id="gq108-7-line-a-MJX-13-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
           </defs>
           <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
             <g data-mml-node="math">
-              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit" data-semantic-id="0" data-semantic-speech="6">
-                <use data-c="36" xlink:href="#MJX-13-TEX-N-36"/>
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{6}" data-semantic-speech="6">
+                <use data-c="36" xlink:href="#gq108-7-line-a-MJX-13-NCM-N-36"/>
               </g>
             </g>
           </g>
@@ -285,20 +285,20 @@
       </g>
     </g>
   </g>
-  <line id="line-64" x1="22.3" y1="293.1" x2="317.7" y2="96.2" stroke="#002967" stroke-width="3" fill="none"/>
-  <circle id="circle-0" cx="96.2" cy="243.8" r="3" stroke="black" stroke-width="2" fill="#002967"/>
-  <circle id="circle-1" cx="170.0" cy="194.6" r="3" stroke="black" stroke-width="2" fill="#002967"/>
-  <circle id="circle-2" cx="243.8" cy="145.4" r="3" stroke="black" stroke-width="2" fill="#002967"/>
-  <g id="label-12" transform="translate(303.8,99.5) translate(-13.6,-13.0)">
-    <g id="g-14">
+  <line id="gq108-7-line-a-__line-64" x1="22.3" y1="293.1" x2="317.7" y2="96.2" stroke="#002967" stroke-width="3" fill="none"/>
+  <circle id="gq108-7-line-a-__circle-0" cx="96.2" cy="243.8" r="3" stroke="black" stroke-width="2" fill="#002967"/>
+  <circle id="gq108-7-line-a-__circle-1" cx="170.0" cy="194.6" r="3" stroke="black" stroke-width="2" fill="#002967"/>
+  <circle id="gq108-7-line-a-__circle-2" cx="243.8" cy="145.4" r="3" stroke="black" stroke-width="2" fill="#002967"/>
+  <g id="gq108-7-line-a-__label-12" transform="translate(303.8,99.5) translate(-13.6,-13.0)">
+    <g id="gq108-7-line-a-__g-14">
       <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.576px" height="12.960px" role="img" focusable="false" viewBox="0 -716 750 716" x="0.0" y="0.0">
         <defs>
-          <path id="MJX-14-TEX-I-1D434" d="M208 74Q208 50 254 46Q272 46 272 35Q272 34 270 22Q267 8 264 4T251 0Q249 0 239 0T205 1T141 2Q70 2 50 0H42Q35 7 35 11Q37 38 48 46H62Q132 49 164 96Q170 102 345 401T523 704Q530 716 547 716H555H572Q578 707 578 706L606 383Q634 60 636 57Q641 46 701 46Q726 46 726 36Q726 34 723 22Q720 7 718 4T704 0Q701 0 690 0T651 1T578 2Q484 2 455 0H443Q437 6 437 9T439 27Q443 40 445 43L449 46H469Q523 49 533 63L521 213H283L249 155Q208 86 208 74ZM516 260Q516 271 504 416T490 562L463 519Q447 492 400 412L310 260L413 259Q516 259 516 260Z"/>
+          <path id="gq108-7-line-a-MJX-14-NCM-I-1D434" d="M137 3C155 3 217 0 236 0C251 0 258 8 258 23C258 32 252 38 239 39C210 40 196 50 196 69C196 78 205 98 224 128C251 173 270 206 283 228L526 228C526 221 527 207 530 185C537 112 541 72 541 67C541 48 519 39 474 39C455 39 446 31 446 15C446 5 452 0 464 0C488 0 564 3 588 3C608 3 679 0 699 0C714 0 721 8 721 24C721 34 712 39 694 39C666 39 649 41 644 44C639 47 635 56 634 71L574 689C571 708 572 716 551 716C539 716 529 710 522 697L178 120C148 70 108 43 59 39C43 38 35 30 35 15C35 5 41 0 52 0C68 0 121 3 137 3M492 577L522 267L307 267Z"/>
         </defs>
         <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
           <g data-mml-node="math">
-            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple" data-semantic-id="0" data-semantic-speech="upper A">
-              <use data-c="1D434" xlink:href="#MJX-14-TEX-I-1D434"/>
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:A" data-semantic-speech="upper A">
+              <use data-c="1D434" xlink:href="#gq108-7-line-a-MJX-14-NCM-I-1D434"/>
             </g>
           </g>
         </g>

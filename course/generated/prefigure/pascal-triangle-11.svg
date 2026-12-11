@@ -1,0 +1,495 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="pascal-triangle-figure" width="455" height="370" viewBox="0 0 455 370">
+  <defs>
+    <clipPath id="pascal-triangle-__clipPath-0">
+      <rect x="5.0" y="5.0" width="445.0" height="360.0"/>
+    </clipPath>
+    <clipPath id="pascal-triangle-__clipPath-1">
+      <rect x="5.0" y="5.0" width="445.0" height="360.0"/>
+    </clipPath>
+  </defs>
+  <g id="pascal-triangle-__group-0">
+    <g id="pascal-triangle-__label-0-r_0" transform="translate(45.0,35.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-0">
+        <text font-family="sans-serif" font-size="14">Row 0</text>
+      </g>
+    </g>
+    <g id="pascal-triangle-__label-1-r_1" transform="translate(45.0,85.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-1">
+        <text font-family="sans-serif" font-size="14">Row 1</text>
+      </g>
+    </g>
+    <g id="pascal-triangle-__label-2-r_2" transform="translate(45.0,135.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-2">
+        <text font-family="sans-serif" font-size="14">Row 2</text>
+      </g>
+    </g>
+    <g id="pascal-triangle-__label-3-r_3" transform="translate(45.0,185.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-3">
+        <text font-family="sans-serif" font-size="14">Row 3</text>
+      </g>
+    </g>
+    <g id="pascal-triangle-__label-4-r_4" transform="translate(45.0,235.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-4">
+        <text font-family="sans-serif" font-size="14">Row 4</text>
+      </g>
+    </g>
+    <g id="pascal-triangle-__label-5-r_5" transform="translate(45.0,285.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-5">
+        <text font-family="sans-serif" font-size="14">Row 5</text>
+      </g>
+    </g>
+    <g id="pascal-triangle-__label-6-r_6" transform="translate(45.0,335.0) translate(2.2,0.0)">
+      <g id="pascal-triangle-__g-6">
+        <text font-family="sans-serif" font-size="14">Row 6</text>
+      </g>
+    </g>
+  </g>
+  <g id="pascal-triangle-__group-1">
+    <path id="pascal-triangle-__path-0-k_0" d="M 247.5 52.5 L 292.5 52.5 L 292.5 17.5 L 247.5 17.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__group-2">
+    <path id="pascal-triangle-__path-1-k_0" d="M 222.5 102.5 L 267.5 102.5 L 267.5 67.5 L 222.5 67.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-2-k_1" d="M 272.5 102.5 L 317.5 102.5 L 317.5 67.5 L 272.5 67.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__group-3">
+    <path id="pascal-triangle-__path-3-k_0" d="M 197.5 152.5 L 242.5 152.5 L 242.5 117.5 L 197.5 117.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-4-k_1" d="M 247.5 152.5 L 292.5 152.5 L 292.5 117.5 L 247.5 117.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-5-k_2" d="M 297.5 152.5 L 342.5 152.5 L 342.5 117.5 L 297.5 117.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__group-4">
+    <path id="pascal-triangle-__path-6-k_0" d="M 172.5 202.5 L 217.5 202.5 L 217.5 167.5 L 172.5 167.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-7-k_1" d="M 222.5 202.5 L 267.5 202.5 L 267.5 167.5 L 222.5 167.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-8-k_2" d="M 272.5 202.5 L 317.5 202.5 L 317.5 167.5 L 272.5 167.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-9-k_3" d="M 322.5 202.5 L 367.5 202.5 L 367.5 167.5 L 322.5 167.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__group-5">
+    <path id="pascal-triangle-__path-10-k_0" d="M 147.5 252.5 L 192.5 252.5 L 192.5 217.5 L 147.5 217.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-11-k_1" d="M 197.5 252.5 L 242.5 252.5 L 242.5 217.5 L 197.5 217.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-12-k_2" d="M 247.5 252.5 L 292.5 252.5 L 292.5 217.5 L 247.5 217.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-13-k_3" d="M 297.5 252.5 L 342.5 252.5 L 342.5 217.5 L 297.5 217.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-14-k_4" d="M 347.5 252.5 L 392.5 252.5 L 392.5 217.5 L 347.5 217.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__group-6">
+    <path id="pascal-triangle-__path-15-k_0" d="M 122.5 302.5 L 167.5 302.5 L 167.5 267.5 L 122.5 267.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-16-k_1" d="M 172.5 302.5 L 217.5 302.5 L 217.5 267.5 L 172.5 267.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-17-k_2" d="M 222.5 302.5 L 267.5 302.5 L 267.5 267.5 L 222.5 267.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-18-k_3" d="M 272.5 302.5 L 317.5 302.5 L 317.5 267.5 L 272.5 267.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-19-k_4" d="M 322.5 302.5 L 367.5 302.5 L 367.5 267.5 L 322.5 267.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-20-k_5" d="M 372.5 302.5 L 417.5 302.5 L 417.5 267.5 L 372.5 267.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__group-7">
+    <path id="pascal-triangle-__path-21-k_0" d="M 97.5 352.5 L 142.5 352.5 L 142.5 317.5 L 97.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-22-k_1" d="M 147.5 352.5 L 192.5 352.5 L 192.5 317.5 L 147.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-23-k_2" d="M 197.5 352.5 L 242.5 352.5 L 242.5 317.5 L 197.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-24-k_3" d="M 247.5 352.5 L 292.5 352.5 L 292.5 317.5 L 247.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-25-k_4" d="M 297.5 352.5 L 342.5 352.5 L 342.5 317.5 L 297.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-26-k_5" d="M 347.5 352.5 L 392.5 352.5 L 392.5 317.5 L 347.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+    <path id="pascal-triangle-__path-27-k_6" d="M 397.5 352.5 L 442.5 352.5 L 442.5 317.5 L 397.5 317.5 Z" stroke="navy" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="pascal-triangle-__label-7" transform="translate(270.0,35.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-2-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-2-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-8" transform="translate(245.0,85.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-3-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-3-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-9" transform="translate(295.0,85.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-9">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-4-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-4-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-10" transform="translate(220.0,135.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-10">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-5-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-5-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-11" transform="translate(270.0,135.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-11">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-6-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:2" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#pascal-triangle-MJX-6-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-12" transform="translate(320.0,135.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-12">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-7-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-7-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-13" transform="translate(195.0,185.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-13">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-8-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-8-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-14" transform="translate(245.0,185.0) translate(-4.5,-6.2)">
+    <g id="pascal-triangle-__g-14">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-9-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:3" data-semantic-speech="3">
+              <use data-c="33" xlink:href="#pascal-triangle-MJX-9-NCM-N-33"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-15" transform="translate(295.0,185.0) translate(-4.5,-6.2)">
+    <g id="pascal-triangle-__g-15">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-10-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:3" data-semantic-speech="3">
+              <use data-c="33" xlink:href="#pascal-triangle-MJX-10-NCM-N-33"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-16" transform="translate(345.0,185.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-16">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-11-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-11-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-17" transform="translate(170.0,235.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-17">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-12-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-12-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-18" transform="translate(220.0,235.0) translate(-4.5,-6.1)">
+    <g id="pascal-triangle-__g-18">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-13-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:4" data-semantic-speech="4">
+              <use data-c="34" xlink:href="#pascal-triangle-MJX-13-NCM-N-34"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-19" transform="translate(270.0,235.0) translate(-4.5,-6.2)">
+    <g id="pascal-triangle-__g-19">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-14-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:6" data-semantic-speech="6">
+              <use data-c="36" xlink:href="#pascal-triangle-MJX-14-NCM-N-36"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-20" transform="translate(320.0,235.0) translate(-4.5,-6.1)">
+    <g id="pascal-triangle-__g-20">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-15-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:4" data-semantic-speech="4">
+              <use data-c="34" xlink:href="#pascal-triangle-MJX-15-NCM-N-34"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-21" transform="translate(370.0,235.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-21">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-16-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-16-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-22" transform="translate(145.0,285.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-22">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-17-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-17-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-23" transform="translate(195.0,285.0) translate(-4.5,-6.2)">
+    <g id="pascal-triangle-__g-23">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-18-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:5" data-semantic-speech="5">
+              <use data-c="35" xlink:href="#pascal-triangle-MJX-18-NCM-N-35"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-24" transform="translate(245.0,285.0) translate(-9.0,-6.2)">
+    <g id="pascal-triangle-__g-24">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-19-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          <path id="pascal-triangle-MJX-19-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:10" data-semantic-speech="10">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-19-NCM-N-31"/>
+              <use data-c="30" xlink:href="#pascal-triangle-MJX-19-NCM-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-25" transform="translate(295.0,285.0) translate(-9.0,-6.2)">
+    <g id="pascal-triangle-__g-25">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-20-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          <path id="pascal-triangle-MJX-20-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:10" data-semantic-speech="10">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-20-NCM-N-31"/>
+              <use data-c="30" xlink:href="#pascal-triangle-MJX-20-NCM-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-26" transform="translate(345.0,285.0) translate(-4.5,-6.2)">
+    <g id="pascal-triangle-__g-26">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-21-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:5" data-semantic-speech="5">
+              <use data-c="35" xlink:href="#pascal-triangle-MJX-21-NCM-N-35"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-27" transform="translate(395.0,285.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-27">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-22-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-22-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-28" transform="translate(120.0,335.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-28">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-23-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-23-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-29" transform="translate(170.0,335.0) translate(-4.5,-6.2)">
+    <g id="pascal-triangle-__g-29">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-24-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:6" data-semantic-speech="6">
+              <use data-c="36" xlink:href="#pascal-triangle-MJX-24-NCM-N-36"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-30" transform="translate(270.0,335.0) translate(-9.0,-6.2)">
+    <g id="pascal-triangle-__g-30">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-25-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          <path id="pascal-triangle-MJX-25-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:20" data-semantic-speech="20">
+              <use data-c="32" xlink:href="#pascal-triangle-MJX-25-NCM-N-32"/>
+              <use data-c="30" xlink:href="#pascal-triangle-MJX-25-NCM-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="pascal-triangle-__label-31" transform="translate(420.0,335.0) translate(-4.5,-6.0)">
+    <g id="pascal-triangle-__g-31">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="pascal-triangle-MJX-26-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:1" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#pascal-triangle-MJX-26-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

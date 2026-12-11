@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="mr-rain-barrel-figure" width="720" height="398" viewBox="0 0 720 398">
+  <defs>
+    <clipPath id="mr-rain-barrel-__clipPath-0">
+      <rect x="60.0" y="18.0" width="540.0" height="330.0"/>
+    </clipPath>
+    <clipPath id="mr-rain-barrel-__clipPath-1">
+      <rect x="60.0" y="18.0" width="540.0" height="330.0"/>
+    </clipPath>
+  </defs>
+  <g id="mr-rain-barrel-grid-axes">
+    <g id="mr-rain-barrel-grid" stroke="#ccc" stroke-width="1">
+      <line x1="74.4" y1="348.0" x2="74.4" y2="18.0"/>
+      <line x1="164.4" y1="348.0" x2="164.4" y2="18.0"/>
+      <line x1="254.4" y1="348.0" x2="254.4" y2="18.0"/>
+      <line x1="344.4" y1="348.0" x2="344.4" y2="18.0"/>
+      <line x1="434.4" y1="348.0" x2="434.4" y2="18.0"/>
+      <line x1="524.4" y1="348.0" x2="524.4" y2="18.0"/>
+      <line x1="60.0" y1="328.6" x2="600.0" y2="328.6"/>
+      <line x1="60.0" y1="280.1" x2="600.0" y2="280.1"/>
+      <line x1="60.0" y1="231.5" x2="600.0" y2="231.5"/>
+      <line x1="60.0" y1="183.0" x2="600.0" y2="183.0"/>
+      <line x1="60.0" y1="134.5" x2="600.0" y2="134.5"/>
+      <line x1="60.0" y1="85.9" x2="600.0" y2="85.9"/>
+      <line x1="60.0" y1="37.4" x2="600.0" y2="37.4"/>
+    </g>
+    <g id="mr-rain-barrel-axes" stroke="black" stroke-width="2">
+      <line id="mr-rain-barrel-__line-13" x1="60.0" y1="328.6" x2="600.0" y2="328.6" stroke="black" stroke-width="2"/>
+      <g id="mr-rain-barrel-__g-0">
+        <line id="mr-rain-barrel-__line-14" x1="74.4" y1="331.6" x2="74.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-15" x1="110.4" y1="331.6" x2="110.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-16" x1="146.4" y1="331.6" x2="146.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-17" x1="182.4" y1="331.6" x2="182.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-18" x1="218.4" y1="331.6" x2="218.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-19" x1="254.4" y1="331.6" x2="254.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-20" x1="290.4" y1="331.6" x2="290.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-21" x1="326.4" y1="331.6" x2="326.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-22" x1="362.4" y1="331.6" x2="362.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-23" x1="398.4" y1="331.6" x2="398.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-24" x1="434.4" y1="331.6" x2="434.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-25" x1="470.4" y1="331.6" x2="470.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-26" x1="506.4" y1="331.6" x2="506.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-27" x1="542.4" y1="331.6" x2="542.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-28" x1="578.4" y1="331.6" x2="578.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-29" x1="74.4" y1="331.6" x2="74.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-30" x1="254.4" y1="331.6" x2="254.4" y2="325.6"/>
+        <line id="mr-rain-barrel-__line-31" x1="434.4" y1="331.6" x2="434.4" y2="325.6"/>
+      </g>
+      <line id="mr-rain-barrel-__line-32" x1="74.4" y1="348.0" x2="74.4" y2="18.0" stroke="black" stroke-width="2"/>
+      <g id="mr-rain-barrel-__g-1">
+        <line id="mr-rain-barrel-__line-33" x1="71.4" y1="280.1" x2="77.4" y2="280.1"/>
+        <line id="mr-rain-barrel-__line-34" x1="71.4" y1="231.5" x2="77.4" y2="231.5"/>
+        <line id="mr-rain-barrel-__line-35" x1="71.4" y1="183.0" x2="77.4" y2="183.0"/>
+        <line id="mr-rain-barrel-__line-36" x1="71.4" y1="134.5" x2="77.4" y2="134.5"/>
+        <line id="mr-rain-barrel-__line-37" x1="71.4" y1="85.9" x2="77.4" y2="85.9"/>
+        <line id="mr-rain-barrel-__line-38" x1="71.4" y1="37.4" x2="77.4" y2="37.4"/>
+        <line id="mr-rain-barrel-__line-39" x1="71.4" y1="231.5" x2="77.4" y2="231.5"/>
+        <line id="mr-rain-barrel-__line-40" x1="71.4" y1="134.5" x2="77.4" y2="134.5"/>
+        <line id="mr-rain-barrel-__line-41" x1="71.4" y1="37.4" x2="77.4" y2="37.4"/>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-0" transform="translate(605.0,332.6) translate(-0.0,0.0)">
+      <g id="mr-rain-barrel-__g-2">
+        <text font-family="sans-serif" font-size="14">Time (days)</text>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-1" transform="translate(78.4,14.0) translate(-0.0,0.0)">
+      <g id="mr-rain-barrel-__g-3">
+        <text font-family="sans-serif" font-size="14">Water (gallons)</text>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-2" transform="translate(74.4,339.6) translate(-4.5,-0.0)">
+      <g id="mr-rain-barrel-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+          <defs>
+            <path id="mr-rain-barrel-MJX-2-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{0}" data-semantic-speech="0">
+                <use data-c="30" xlink:href="#mr-rain-barrel-MJX-2-NCM-N-30"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-3" transform="translate(254.4,339.6) translate(-4.5,-0.0)">
+      <g id="mr-rain-barrel-__g-5">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+          <defs>
+            <path id="mr-rain-barrel-MJX-3-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{5}" data-semantic-speech="5">
+                <use data-c="35" xlink:href="#mr-rain-barrel-MJX-3-NCM-N-35"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-4" transform="translate(434.4,339.6) translate(-9.0,-0.0)">
+      <g id="mr-rain-barrel-__g-6">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+          <defs>
+            <path id="mr-rain-barrel-MJX-4-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+            <path id="mr-rain-barrel-MJX-4-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{10}" data-semantic-speech="10">
+                <use data-c="31" xlink:href="#mr-rain-barrel-MJX-4-NCM-N-31"/>
+                <use data-c="30" xlink:href="#mr-rain-barrel-MJX-4-NCM-N-30" transform="translate(500,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-5" transform="translate(63.4,231.5) translate(-18.1,-6.2)">
+      <g id="mr-rain-barrel-__g-7">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+          <defs>
+            <path id="mr-rain-barrel-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+            <path id="mr-rain-barrel-MJX-5-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{20}" data-semantic-speech="20">
+                <use data-c="32" xlink:href="#mr-rain-barrel-MJX-5-NCM-N-32"/>
+                <use data-c="30" xlink:href="#mr-rain-barrel-MJX-5-NCM-N-30" transform="translate(500,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-6" transform="translate(63.4,134.5) translate(-18.1,-6.3)">
+      <g id="mr-rain-barrel-__g-8">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.648px" role="img" focusable="false" viewBox="0 -677 1000 699" x="0.0" y="0.0">
+          <defs>
+            <path id="mr-rain-barrel-MJX-6-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+            <path id="mr-rain-barrel-MJX-6-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{40}" data-semantic-speech="40">
+                <use data-c="34" xlink:href="#mr-rain-barrel-MJX-6-NCM-N-34"/>
+                <use data-c="30" xlink:href="#mr-rain-barrel-MJX-6-NCM-N-30" transform="translate(500,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="mr-rain-barrel-__label-7" transform="translate(63.4,37.4) translate(-18.1,-6.2)">
+      <g id="mr-rain-barrel-__g-9">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+          <defs>
+            <path id="mr-rain-barrel-MJX-7-NCM-N-36" d="M383 504C416 504 432 521 432 555C432 627 378 666 304 666C221 666 155 627 106 548C63 480 42 403 42 316C42 189 65 100 112 47C152 1 198-22 251-22C312-22 362 1 401 47C438 91 457 144 457 205C457 266 439 318 403 361C365 407 316 431 257 431C205 431 165 402 138 346L138 352C138 465 166 561 226 605C252 624 279 633 306 633C342 633 368 623 385 602C351 602 334 583 334 553C334 525 355 504 383 504M344 340C355 317 361 272 361 206C361 141 356 98 345 76C325 35 294 14 251 14C222 14 200 24 184 44C171 60 162 74 158 85C146 116 140 163 140 227C140 255 144 282 151 308C164 355 201 399 256 399C295 399 325 379 344 340Z"/>
+            <path id="mr-rain-barrel-MJX-7-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{60}" data-semantic-speech="60">
+                <use data-c="36" xlink:href="#mr-rain-barrel-MJX-7-NCM-N-36"/>
+                <use data-c="30" xlink:href="#mr-rain-barrel-MJX-7-NCM-N-30" transform="translate(500,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <path id="mr-rain-barrel-__path-0" d="M 74.4 280.1 L 146.4 280.1 L 218.4 134.5 L 290.4 134.5 L 362.4 231.5 L 398.4 231.5 L 434.4 85.9 L 578.4 183.0" stroke="purple" stroke-width="3" fill="none" clip-path="url(#mr-rain-barrel-__clipPath-1)"/>
+  <circle id="mr-rain-barrel-__circle-0" cx="74.4" cy="280.1" r="3" stroke="black" stroke-width="2" fill="purple"/>
+  <circle id="mr-rain-barrel-__circle-1" cx="578.4" cy="183.0" r="3" stroke="black" stroke-width="2" fill="purple"/>
+</svg>

@@ -1432,6 +1432,501 @@ var ptx_lunr_docs = [
   "body": " Problem 12: Proportional Formulas   Each formula below describes a proportional relationship. For each one, name the input and the output with their units, identify the slope and its units, and explain in a complete sentence what the slope means in the situation.      , where is the height of a sunflower seedling, in centimeters, days after it sprouts.  Input, with units:  Output, with units:  Slope: Units of the slope:  What the slope means:    The input is , the time since sprouting in days. The output is , the height in centimeters. The slope is , in centimeters per day.  The seedling grows 1.5 centimeters taller each day.       , where is the cost of electricity, in dollars, for kilowatt-hours used.  Input, with units:  Output, with units:  Slope: Units of the slope:  What the slope means:    The input is , the electricity used in kilowatt-hours. The output is , the cost in dollars. The slope is , in dollars per kilowatt-hour.  Each additional kilowatt-hour of electricity adds 12 cents to the cost.       , where is the number of eggs in cartons.  Input, with units:  Output, with units:  Slope: Units of the slope:  What the slope means:    The input is , the number of cartons. The output is , the number of eggs. The slope is , in eggs per carton.  Each additional carton adds 12 more eggs.       , where is the area of wall, in square feet, that gallons of paint will cover.  Input, with units:  Output, with units:  Slope: Units of the slope:  What the slope means:    The input is , the amount of paint in gallons. The output is , the area covered in square feet. The slope is , in square feet per gallon.  Each additional gallon of paint covers 350 more square feet of wall.       , where is the sales tax, in dollars, on a purchase that costs dollars.  Input, with units:  Output, with units:  Slope: Units of the slope:  What the slope means:    The input is , the price of the purchase in dollars. The output is , the sales tax in dollars. The slope is , in dollars of tax per dollar spent.  For every dollar spent, the sales tax goes up by 6 cents.    "
 },
 {
+  "id": "xr108-lt1",
+  "level": "1",
+  "url": "xr108-lt1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT1: Order of Operations",
+  "body": " LT1: Order of Operations   On the final, this learning target is one question with two expressions to evaluate. Treat each fraction bar as a grouping symbol: simplify the top and the bottom separately, then divide. Show one step at a time so it is clear which operation you did.       Evaluate each expression without a calculator. Show each step.        Work the numerator and the denominator separately. Exponent on top, parentheses on the bottom:  Multiply on top and on the bottom:  Subtract, then divide:         Parentheses first, then the exponent:  The fraction bar is a division, and multiplication and division go left to right:  Add and subtract from left to right:  Watch for . Subtraction comes first here because it is on the left.         Exponent first:  Division and multiplication from left to right, so divide before multiplying:  Multiplying first gives , which is not correct.         Inside the parentheses on top, multiply before subtracting. On the bottom, evaluate the exponent:  Finish the parentheses, then square:         Start inside the brackets. The fraction is its own group, so evaluate the exponent in its numerator:  Multiply, then subtract:  Watch for as a first step. The is multiplied by the brackets, and multiplication comes before subtraction.         Exponents on the top and the bottom:  Multiply on the bottom, then add and subtract:  means , not .          Two students evaluated the same expression and got different answers.  Student A:   Student B:      Describe the mistake each student made.    Student A multiplied before dividing. Division and multiplication are done from left to right, and the division comes first.  Student B added before subtracting. Addition and subtraction are also done from left to right, so comes first.      Find the correct value of the expression. Show each step.           Without any parentheses, the expression below has the value .     Show why the value is .    Multiply and divide first: and . Then .      Place one pair of parentheses in the expression so its value is . Show that your answer works.         Place one pair of parentheses in the expression so its value is . Show that your answer works.     Inside the parentheses, the division still comes before the addition.      "
+},
+{
+  "id": "xr108-lt1-evaluate",
+  "level": "2",
+  "url": "xr108-lt1.html#xr108-lt1-evaluate",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Evaluate each expression without a calculator. Show each step.        Work the numerator and the denominator separately. Exponent on top, parentheses on the bottom:  Multiply on top and on the bottom:  Subtract, then divide:         Parentheses first, then the exponent:  The fraction bar is a division, and multiplication and division go left to right:  Add and subtract from left to right:  Watch for . Subtraction comes first here because it is on the left.         Exponent first:  Division and multiplication from left to right, so divide before multiplying:  Multiplying first gives , which is not correct.         Inside the parentheses on top, multiply before subtracting. On the bottom, evaluate the exponent:  Finish the parentheses, then square:         Start inside the brackets. The fraction is its own group, so evaluate the exponent in its numerator:  Multiply, then subtract:  Watch for as a first step. The is multiplied by the brackets, and multiplication comes before subtraction.         Exponents on the top and the bottom:  Multiply on the bottom, then add and subtract:  means , not .    "
+},
+{
+  "id": "xr108-lt1-errors",
+  "level": "2",
+  "url": "xr108-lt1.html#xr108-lt1-errors",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Two students evaluated the same expression and got different answers.  Student A:   Student B:      Describe the mistake each student made.    Student A multiplied before dividing. Division and multiplication are done from left to right, and the division comes first.  Student B added before subtracting. Addition and subtraction are also done from left to right, so comes first.      Find the correct value of the expression. Show each step.       "
+},
+{
+  "id": "xr108-lt1-parentheses",
+  "level": "2",
+  "url": "xr108-lt1.html#xr108-lt1-parentheses",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Without any parentheses, the expression below has the value .     Show why the value is .    Multiply and divide first: and . Then .      Place one pair of parentheses in the expression so its value is . Show that your answer works.         Place one pair of parentheses in the expression so its value is . Show that your answer works.     Inside the parentheses, the division still comes before the addition.    "
+},
+{
+  "id": "xr108-lt2",
+  "level": "1",
+  "url": "xr108-lt2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT2: Visual Patterns",
+  "body": " LT2: Visual Patterns   On the final, this learning target is one question about a tile pattern. You describe how the pattern grows, draw the next case, find the number of tiles in a later case, and work backward to find which case has a given number of tiles. In each pattern, look for the part that stays the same and the part that grows.       The first three cases of a tile pattern are shown below. In each case, the square of four dark tiles in the corner stays the same.   Three cases of a tile pattern shaped like the letter L, with a square of four dark tiles in the corner and two light arms that grow.   Each case has a square of four dark tiles in the lower left corner. A row of light tiles extends to the right from the bottom of the square, and a column of light tiles extends up from the left side of the square. In Case 1 each arm has 1 light tile, for 6 tiles. In Case 2 each arm has 2 light tiles, for 8 tiles. In Case 3 each arm has 3 light tiles, for 10 tiles.            \\text{Case 1}          \\text{Case 2}            \\text{Case 3}         How does the number of tiles change from one case to the next? Describe where the new tiles appear in the picture.    Each case has more tiles than the case before it. One new tile is added to the end of the arm along the bottom, and one new tile is added to the top of the arm going up. The counts are , , and .      Draw Case 4.    Case 4 has the square of four dark tiles with light tiles going to the right and light tiles going up, for tiles.   Case 4 of the corner pattern.   A square of four dark tiles in the lower left corner, with a row of 4 light tiles extending to the right from the bottom of the square and a column of 4 light tiles extending up from the left side of the square.                  \\text{Case 4}          How many tiles are in Case 10? Explain how you know without drawing it.    In Case 10, each arm has light tiles, and the dark square has tiles, so there are  Another way: Case 3 has tiles, and getting to Case 10 takes more steps of tiles, so .      Which case has tiles? Show how you found it.    Take away the four dark tiles: light tiles are left. They are split evenly between the two arms, so each arm has tiles. That is Case .  Check: .      Describe in words how to find the number of tiles in any case of this pattern.    Double the case number and add . The doubled case number counts the light tiles in the two arms, and the counts the dark square.          The first three cases of a different tile pattern are shown below. In each case, the column of five dark tiles on the left stays the same.   Three cases of a tile pattern shaped like the letter E, with a column of five dark tiles and three light arms that grow to the right.   Each case has a column of five dark tiles. Light arms extend to the right from the top, middle, and bottom dark tiles. In Case 1 each arm has 1 light tile, for 8 tiles. In Case 2 each arm has 2 light tiles, for 11 tiles. In Case 3 each arm has 3 light tiles, for 14 tiles.              \\text{Case 1}             \\text{Case 2}                \\text{Case 3}         How does the number of tiles change from one case to the next? Describe where the new tiles appear in the picture.    Each case has more tiles than the case before it. One new tile is added to the end of each of the three arms: the top arm, the middle arm, and the bottom arm. The counts are , , and .      Draw Case 4.    Case 4 has the column of five dark tiles with three arms of light tiles each, for tiles.   Case 4 of the E pattern.   A column of five dark tiles with three arms of 4 light tiles each, extending to the right from the top, middle, and bottom dark tiles.                       \\text{Case 4}          How many tiles are in Case 10? Explain how you know without drawing it.    In Case 10, each of the three arms has light tiles, and the dark column has tiles, so there are  Watch for , which forgets the dark column.      Which case has tiles? Show how you found it.    Take away the five dark tiles: light tiles. They are split evenly among three arms, so each arm has tiles. That is Case .  Check: .      Is there a case with exactly tiles? Explain.    No. Taking away the five dark tiles leaves light tiles, and cannot be split evenly into three arms, since is not a whole number. Case 11 has tiles and Case 12 has tiles, so the pattern skips over .      "
+},
+{
+  "id": "xr108-lt2-corner",
+  "level": "2",
+  "url": "xr108-lt2.html#xr108-lt2-corner",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The first three cases of a tile pattern are shown below. In each case, the square of four dark tiles in the corner stays the same.   Three cases of a tile pattern shaped like the letter L, with a square of four dark tiles in the corner and two light arms that grow.   Each case has a square of four dark tiles in the lower left corner. A row of light tiles extends to the right from the bottom of the square, and a column of light tiles extends up from the left side of the square. In Case 1 each arm has 1 light tile, for 6 tiles. In Case 2 each arm has 2 light tiles, for 8 tiles. In Case 3 each arm has 3 light tiles, for 10 tiles.            \\text{Case 1}          \\text{Case 2}            \\text{Case 3}         How does the number of tiles change from one case to the next? Describe where the new tiles appear in the picture.    Each case has more tiles than the case before it. One new tile is added to the end of the arm along the bottom, and one new tile is added to the top of the arm going up. The counts are , , and .      Draw Case 4.    Case 4 has the square of four dark tiles with light tiles going to the right and light tiles going up, for tiles.   Case 4 of the corner pattern.   A square of four dark tiles in the lower left corner, with a row of 4 light tiles extending to the right from the bottom of the square and a column of 4 light tiles extending up from the left side of the square.                  \\text{Case 4}          How many tiles are in Case 10? Explain how you know without drawing it.    In Case 10, each arm has light tiles, and the dark square has tiles, so there are  Another way: Case 3 has tiles, and getting to Case 10 takes more steps of tiles, so .      Which case has tiles? Show how you found it.    Take away the four dark tiles: light tiles are left. They are split evenly between the two arms, so each arm has tiles. That is Case .  Check: .      Describe in words how to find the number of tiles in any case of this pattern.    Double the case number and add . The doubled case number counts the light tiles in the two arms, and the counts the dark square.    "
+},
+{
+  "id": "xr108-lt2-e",
+  "level": "2",
+  "url": "xr108-lt2.html#xr108-lt2-e",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The first three cases of a different tile pattern are shown below. In each case, the column of five dark tiles on the left stays the same.   Three cases of a tile pattern shaped like the letter E, with a column of five dark tiles and three light arms that grow to the right.   Each case has a column of five dark tiles. Light arms extend to the right from the top, middle, and bottom dark tiles. In Case 1 each arm has 1 light tile, for 8 tiles. In Case 2 each arm has 2 light tiles, for 11 tiles. In Case 3 each arm has 3 light tiles, for 14 tiles.              \\text{Case 1}             \\text{Case 2}                \\text{Case 3}         How does the number of tiles change from one case to the next? Describe where the new tiles appear in the picture.    Each case has more tiles than the case before it. One new tile is added to the end of each of the three arms: the top arm, the middle arm, and the bottom arm. The counts are , , and .      Draw Case 4.    Case 4 has the column of five dark tiles with three arms of light tiles each, for tiles.   Case 4 of the E pattern.   A column of five dark tiles with three arms of 4 light tiles each, extending to the right from the top, middle, and bottom dark tiles.                       \\text{Case 4}          How many tiles are in Case 10? Explain how you know without drawing it.    In Case 10, each of the three arms has light tiles, and the dark column has tiles, so there are  Watch for , which forgets the dark column.      Which case has tiles? Show how you found it.    Take away the five dark tiles: light tiles. They are split evenly among three arms, so each arm has tiles. That is Case .  Check: .      Is there a case with exactly tiles? Explain.    No. Taking away the five dark tiles leaves light tiles, and cannot be split evenly into three arms, since is not a whole number. Case 11 has tiles and Case 12 has tiles, so the pattern skips over .    "
+},
+{
+  "id": "xr108-lt3",
+  "level": "1",
+  "url": "xr108-lt3.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT3: Number Patterns",
+  "body": " LT3: Number Patterns   On the final, this learning target is one question about a list of numbers that changes by the same amount each step. You describe the pattern, move several spots forward and back from a number in the list, and write nearby numbers in terms of . If the list goes up by each step, moving spots forward adds and moving spots back subtracts .       The numbers below follow a pattern.     Describe in words how to get from one number in the list to the next.    Add to get the next number.      The number is in this list. Find the number six spots after and the number three spots before . Show how you found each one.    Six spots after: moving forward six spots adds six times.  Three spots before: moving back three spots subtracts three times.  Watch for . Six spots means six steps of , not adding .      Suppose is a number somewhere in this list. Fill in the table, writing each entry in terms of .         Two spots before  Previous  Current  Next  Two spots after             Each step forward adds and each step back subtracts , so the row reads      Write the number ten spots after in terms of .    Ten steps of adds , so the number is .          A different list follows the pattern below.     Describe in words how to get from one number in the list to the next.    Subtract to get the next number.      The number is in this list. Find the number three spots after and the number two spots before .    Three spots after: each step subtracts , so  Two spots before: going back undoes the subtraction, so add twice.      If is a number in this list, write the next number, the previous number, the number three spots after , and the number two spots before , all in terms of .    Next: . Previous: . Three spots after: . Two spots before: .  In a list that goes down, the numbers after are smaller, so they subtract, and the numbers before are larger, so they add. Watch for and , which have the signs switched.        A list of numbers changes by the same amount each step. If is a number in the list, the number three spots after is .     How much does the list change from one number to the next? Explain how you know.    Three steps add in all, so each step adds . The list goes up by each time.      The number is in this list. What number comes right before ? What number is two spots after ?    Right before: . Two spots after: .      "
+},
+{
+  "id": "xr108-lt3-up",
+  "level": "2",
+  "url": "xr108-lt3.html#xr108-lt3-up",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The numbers below follow a pattern.     Describe in words how to get from one number in the list to the next.    Add to get the next number.      The number is in this list. Find the number six spots after and the number three spots before . Show how you found each one.    Six spots after: moving forward six spots adds six times.  Three spots before: moving back three spots subtracts three times.  Watch for . Six spots means six steps of , not adding .      Suppose is a number somewhere in this list. Fill in the table, writing each entry in terms of .         Two spots before  Previous  Current  Next  Two spots after             Each step forward adds and each step back subtracts , so the row reads      Write the number ten spots after in terms of .    Ten steps of adds , so the number is .    "
+},
+{
+  "id": "xr108-lt3-down",
+  "level": "2",
+  "url": "xr108-lt3.html#xr108-lt3-down",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A different list follows the pattern below.     Describe in words how to get from one number in the list to the next.    Subtract to get the next number.      The number is in this list. Find the number three spots after and the number two spots before .    Three spots after: each step subtracts , so  Two spots before: going back undoes the subtraction, so add twice.      If is a number in this list, write the next number, the previous number, the number three spots after , and the number two spots before , all in terms of .    Next: . Previous: . Three spots after: . Two spots before: .  In a list that goes down, the numbers after are smaller, so they subtract, and the numbers before are larger, so they add. Watch for and , which have the signs switched.    "
+},
+{
+  "id": "xr108-lt3-backward",
+  "level": "2",
+  "url": "xr108-lt3.html#xr108-lt3-backward",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A list of numbers changes by the same amount each step. If is a number in the list, the number three spots after is .     How much does the list change from one number to the next? Explain how you know.    Three steps add in all, so each step adds . The list goes up by each time.      The number is in this list. What number comes right before ? What number is two spots after ?    Right before: . Two spots after: .    "
+},
+{
+  "id": "xr108-lt4",
+  "level": "1",
+  "url": "xr108-lt4.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT4: Distributing and Combining Like Terms",
+  "body": " LT4: Distributing and Combining Like Terms   On the final, this learning target is one question with three expressions to simplify: one with a single number to distribute, one product of two groups, and one with two groups of three terms. The number in front of a group multiplies every term inside, and its sign comes with it. When two groups are multiplied, multiply each term in the first group by each term in the second.       Simplify each expression by distributing and then combining like terms. Show each step.        Distribute the to both terms. Notice that .  Group and combine the like terms:  Watch for as a first step. The belongs to the parentheses, so it has to be multiplied before anything is subtracted.         Distribute the , and distribute the negative sign to both terms in the second group:  Combine the like terms:         Distribute the and the :  Combine the like terms:  The times gives .        Multiply and simplify. A box can help you keep track of every product.        Multiply each term in the first group by each term in the second:  Combine the like terms:          Watch for , which only multiplies the first terms and the last terms and misses the two middle products.          The last product is .          Simplify each expression by distributing and then combining like terms. Show each step.        Distribute the and the :  Group and combine the like terms:  The multiplies every term in the second group, so becomes .         Distribute the and the :  Combine the like terms:         Distribute the and the :  Combine the like terms:        Each simplification below has a mistake.     A student simplified this way: Describe the mistake, then simplify the expression correctly.    The student subtracted first. The is multiplied by the group, and multiplication comes before subtraction. Distribute the instead:      A student simplified as . Describe the mistake, then simplify the expression correctly.    The student only multiplied the first terms and the last terms. There are four products in all:      "
+},
+{
+  "id": "xr108-lt4-distribute",
+  "level": "2",
+  "url": "xr108-lt4.html#xr108-lt4-distribute",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Simplify each expression by distributing and then combining like terms. Show each step.        Distribute the to both terms. Notice that .  Group and combine the like terms:  Watch for as a first step. The belongs to the parentheses, so it has to be multiplied before anything is subtracted.         Distribute the , and distribute the negative sign to both terms in the second group:  Combine the like terms:         Distribute the and the :  Combine the like terms:  The times gives .    "
+},
+{
+  "id": "xr108-lt4-products",
+  "level": "2",
+  "url": "xr108-lt4.html#xr108-lt4-products",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Multiply and simplify. A box can help you keep track of every product.        Multiply each term in the first group by each term in the second:  Combine the like terms:          Watch for , which only multiplies the first terms and the last terms and misses the two middle products.          The last product is .    "
+},
+{
+  "id": "xr108-lt4-trinomials",
+  "level": "2",
+  "url": "xr108-lt4.html#xr108-lt4-trinomials",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Simplify each expression by distributing and then combining like terms. Show each step.        Distribute the and the :  Group and combine the like terms:  The multiplies every term in the second group, so becomes .         Distribute the and the :  Combine the like terms:         Distribute the and the :  Combine the like terms:    "
+},
+{
+  "id": "xr108-lt4-errors",
+  "level": "2",
+  "url": "xr108-lt4.html#xr108-lt4-errors",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Each simplification below has a mistake.     A student simplified this way: Describe the mistake, then simplify the expression correctly.    The student subtracted first. The is multiplied by the group, and multiplication comes before subtraction. Distribute the instead:      A student simplified as . Describe the mistake, then simplify the expression correctly.    The student only multiplied the first terms and the last terms. There are four products in all:    "
+},
+{
+  "id": "xr108-lt5",
+  "level": "1",
+  "url": "xr108-lt5.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT5: Scatterplots",
+  "body": " LT5: Scatterplots   On the final, this learning target is one question. You make a scatterplot of a data table on a blank grid, label each axis with what it measures and its units, choose a scale so the points use most of the grid, and describe the trend. To choose a scale, divide the largest value by the number of squares, then round up to a friendly number. The two axes can have different scales.       A garden club measured the height of a sunflower at the end of several weeks after it was planted.    Weeks after planting  Height (cm)               Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.   A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.   A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.               Weeks after planting go on the horizontal axis and height goes on the vertical axis. The weeks reach and there are squares across, so week per square works. The heights reach , and , so round up to centimeters per square.   Scatterplot of sunflower height against weeks after planting, with points rising in a nearly straight line.   The horizontal axis is weeks after planting, from 0 to 12 with 1 week per square. The vertical axis is height in centimeters, from 0 to 100 with 10 centimeters per square. The points (2, 14), (3, 22), (5, 39), (6, 46), (8, 63), (9, 70), (11, 88), and (12, 95) rise from left to right in a nearly straight line.       Weeks after planting  Height (cm)                   Describe the trend in the data. Do the points look like they fall close to a line?    As the weeks go by, the sunflower gets taller. The points fall close to a straight line, and the plant grows about centimeters each week.          On a summer afternoon, a driver recorded the air temperature at several elevations while driving up a mountain road.    Elevation (feet)  Temperature (°F)               Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.   A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.   A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.               Elevation goes on the horizontal axis and temperature on the vertical axis. The elevations reach , and , so round up to feet per square. The temperatures reach , and , so round up to degrees per square.   Scatterplot of temperature against elevation, with points falling in a nearly straight line.   The horizontal axis is elevation in feet, from 0 to 12,000 with 1000 feet per square. The vertical axis is temperature in degrees Fahrenheit, from 0 to 100 with 10 degrees per square. The points (1200, 91), (2500, 87), (3600, 83), (4800, 79), (6100, 75), (7300, 71), (8500, 67), and (9800, 62) fall from left to right in a nearly straight line.       Elevation (feet)  Temperature (degrees F)                   What scale did you use on the horizontal axis? Why would feet per square not work?    The scale is feet per square. With feet per square, the squares would only reach feet, and every point after the first would be off the grid.      Describe the trend in the data. Do the points look like they fall close to a line?    As the elevation goes up, the temperature goes down. The points fall close to a straight line, with the temperature dropping about or degrees for every feet of elevation.          An orchard recorded the age of several apple trees and the number of apples picked from each tree in one season.    Age of tree (years)  Apples picked                Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.   A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.   A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.               Age goes on the horizontal axis and apples picked on the vertical axis. The ages reach , and , so round up to years per square. The apple counts reach , and , so round up to apples per square.   Scatterplot of apples picked against age of tree, with points that rise steeply and then level off.   The horizontal axis is age of tree in years, from 0 to 24 with 2 years per square. The vertical axis is apples picked, from 0 to 1000 with 100 apples per square. The points (2, 40), (4, 160), (6, 330), (8, 520), (10, 680), (13, 800), (16, 850), (19, 870), and (22, 880) rise steeply at first and then level off near 850 to 880.       Age of tree (years)  Apples picked                    Describe the trend in the data. Do the points look like they fall close to a line?    Older trees produce more apples, but the increase slows down. The count climbs quickly for young trees, then levels off for trees older than about years. The points bend, so they do not fall close to a single straight line.      "
+},
+{
+  "id": "xr108-lt5-sunflower",
+  "level": "2",
+  "url": "xr108-lt5.html#xr108-lt5-sunflower",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A garden club measured the height of a sunflower at the end of several weeks after it was planted.    Weeks after planting  Height (cm)               Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.   A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.   A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.               Weeks after planting go on the horizontal axis and height goes on the vertical axis. The weeks reach and there are squares across, so week per square works. The heights reach , and , so round up to centimeters per square.   Scatterplot of sunflower height against weeks after planting, with points rising in a nearly straight line.   The horizontal axis is weeks after planting, from 0 to 12 with 1 week per square. The vertical axis is height in centimeters, from 0 to 100 with 10 centimeters per square. The points (2, 14), (3, 22), (5, 39), (6, 46), (8, 63), (9, 70), (11, 88), and (12, 95) rise from left to right in a nearly straight line.       Weeks after planting  Height (cm)                   Describe the trend in the data. Do the points look like they fall close to a line?    As the weeks go by, the sunflower gets taller. The points fall close to a straight line, and the plant grows about centimeters each week.    "
+},
+{
+  "id": "xr108-lt5-elevation",
+  "level": "2",
+  "url": "xr108-lt5.html#xr108-lt5-elevation",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  On a summer afternoon, a driver recorded the air temperature at several elevations while driving up a mountain road.    Elevation (feet)  Temperature (°F)               Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.   A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.   A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.               Elevation goes on the horizontal axis and temperature on the vertical axis. The elevations reach , and , so round up to feet per square. The temperatures reach , and , so round up to degrees per square.   Scatterplot of temperature against elevation, with points falling in a nearly straight line.   The horizontal axis is elevation in feet, from 0 to 12,000 with 1000 feet per square. The vertical axis is temperature in degrees Fahrenheit, from 0 to 100 with 10 degrees per square. The points (1200, 91), (2500, 87), (3600, 83), (4800, 79), (6100, 75), (7300, 71), (8500, 67), and (9800, 62) fall from left to right in a nearly straight line.       Elevation (feet)  Temperature (degrees F)                   What scale did you use on the horizontal axis? Why would feet per square not work?    The scale is feet per square. With feet per square, the squares would only reach feet, and every point after the first would be off the grid.      Describe the trend in the data. Do the points look like they fall close to a line?    As the elevation goes up, the temperature goes down. The points fall close to a straight line, with the temperature dropping about or degrees for every feet of elevation.    "
+},
+{
+  "id": "xr108-lt5-orchard",
+  "level": "2",
+  "url": "xr108-lt5.html#xr108-lt5-orchard",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  An orchard recorded the age of several apple trees and the number of apples picked from each tree in one season.    Age of tree (years)  Apples picked                Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.   A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.   A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.               Age goes on the horizontal axis and apples picked on the vertical axis. The ages reach , and , so round up to years per square. The apple counts reach , and , so round up to apples per square.   Scatterplot of apples picked against age of tree, with points that rise steeply and then level off.   The horizontal axis is age of tree in years, from 0 to 24 with 2 years per square. The vertical axis is apples picked, from 0 to 1000 with 100 apples per square. The points (2, 40), (4, 160), (6, 330), (8, 520), (10, 680), (13, 800), (16, 850), (19, 870), and (22, 880) rise steeply at first and then level off near 850 to 880.       Age of tree (years)  Apples picked                    Describe the trend in the data. Do the points look like they fall close to a line?    Older trees produce more apples, but the increase slows down. The count climbs quickly for young trees, then levels off for trees older than about years. The points bend, so they do not fall close to a single straight line.    "
+},
+{
+  "id": "xr108-lt6",
+  "level": "1",
+  "url": "xr108-lt6.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT6: Sketching Graphs from a Story",
+  "body": " LT6: Sketching Graphs from a Story   On the final, this learning target is one question. You read a short story, sketch a graph of one quantity over time, label each axis, and explain what different pieces of the graph mean. No numbers are needed. Rising means the output is increasing, falling means it is decreasing, flat means it is not changing, and steeper means faster.       A student leaves the dining hall and walks toward class at a steady pace. Partway there, the student stops to talk with a friend for a few minutes. Then the student realizes class is about to start and jogs the rest of the way at a steady pace. The student stays in class until it ends.     Identify the input and output quantities in this story.    The input is the time since the student left the dining hall. The output is the student's distance from the dining hall.      On the axes, sketch the student's distance from the dining hall over time. Label each axis with the quantity it shows.   Blank axes with arrows and no labels.   A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.              The graph starts at zero, rises steadily while the student walks, stays flat while the student talks, rises more steeply while the student jogs, and stays flat during class.   A sample graph of distance from the dining hall over time.   The horizontal axis is labeled Time and the vertical axis is labeled Distance from dining hall. The graph starts at the origin, rises in a straight segment, stays flat for a short time, rises in a steeper straight segment, and then stays flat until the right edge.         Time  Distance from dining hall          Where does your graph touch the horizontal axis? Explain using the story.    Only at the very start. The student is at the dining hall when the story begins, and the student never goes back, so the distance is never zero again.      Which piece of your graph is steepest? Which pieces are flat? Explain why using the story.    The jogging piece is steepest, because the distance changes fastest when the student jogs. The two flat pieces are the time talking with the friend and the time in class, since the student is not moving and the distance is not changing.          A family starts a road trip with a full tank of gas and drives on the highway at a steady speed. After a few hours, they stop for lunch. After lunch, they drive again at the same speed until the tank is nearly empty. They stop at a gas station and quickly fill the tank, then drive the rest of the way at the same speed.     Identify the input and output quantities in this story.    The input is the time since the trip started. The output is the amount of gas in the tank.      On the axes, sketch the amount of gas in the tank over time. Label each axis with the quantity it shows.   Blank axes with arrows and no labels.   A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.              The graph starts high, falls steadily, stays flat during lunch, falls again with the same steepness until it is close to the horizontal axis, jumps back up to the starting height in a very short time, and then falls with the same steepness as before.   A sample graph of the amount of gas in the tank over time.   The horizontal axis is labeled Time and the vertical axis is labeled Gas in tank. The graph starts high, falls in a straight segment, stays flat, falls again with the same steepness to a low value, rises almost straight up back to the starting height, and then falls again with the same steepness until the right edge.         Time  Gas in tank          The three pieces where the family is driving should all have the same steepness. Explain why using the story.    The family drives at the same steady speed each time, so the car uses gas at the same rate each time. The same rate means the same steepness.      Which piece of your graph is steepest, and what is happening then? Does your graph ever touch the horizontal axis?    The steepest piece is the fill-up at the gas station, where the amount of gas rises a lot in a very short time. The graph does not touch the horizontal axis, because the tank is nearly empty but never completely empty.          An oven starts at room temperature. It is turned on to preheat, and its temperature rises steadily until it reaches degrees, where it stays. When a tray of cookies goes in, opening the door makes the temperature drop quickly, and then the oven heats back up to degrees. When the cookies are done, the oven is turned off, and it slowly cools.     On the axes, sketch the temperature of the oven over time. Label each axis with the quantity it shows.   Blank axes with arrows and no labels.   A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.              The horizontal axis is the time since the oven was turned on, and the vertical axis is the temperature of the oven.   A sample graph of oven temperature over time.   The horizontal axis is labeled Time and the vertical axis is labeled Oven temperature. The graph starts a little above the horizontal axis, rises in a straight segment, stays flat at a high level, drops quickly a short way, rises back to the same high level, stays flat again, and then falls more and more gently until the right edge.         Time  Oven temperature          Where are the flat pieces of your graph, and what is happening during each one?    There are two flat pieces, both at degrees: once after preheating and once while the cookies bake. The oven is holding its temperature, so the temperature is not changing.      Your graph falls two times. Which drop should be steeper? Explain using the story.    The drop when the door opens should be steeper, because the story says the temperature drops quickly. After the oven is turned off, it cools slowly, so that piece of the graph is less steep.      Why does the graph start above the horizontal axis instead of at it?    A height of zero would mean the oven is at degrees. The oven starts at room temperature, which is well above zero.      "
+},
+{
+  "id": "xr108-lt6-class",
+  "level": "2",
+  "url": "xr108-lt6.html#xr108-lt6-class",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A student leaves the dining hall and walks toward class at a steady pace. Partway there, the student stops to talk with a friend for a few minutes. Then the student realizes class is about to start and jogs the rest of the way at a steady pace. The student stays in class until it ends.     Identify the input and output quantities in this story.    The input is the time since the student left the dining hall. The output is the student's distance from the dining hall.      On the axes, sketch the student's distance from the dining hall over time. Label each axis with the quantity it shows.   Blank axes with arrows and no labels.   A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.              The graph starts at zero, rises steadily while the student walks, stays flat while the student talks, rises more steeply while the student jogs, and stays flat during class.   A sample graph of distance from the dining hall over time.   The horizontal axis is labeled Time and the vertical axis is labeled Distance from dining hall. The graph starts at the origin, rises in a straight segment, stays flat for a short time, rises in a steeper straight segment, and then stays flat until the right edge.         Time  Distance from dining hall          Where does your graph touch the horizontal axis? Explain using the story.    Only at the very start. The student is at the dining hall when the story begins, and the student never goes back, so the distance is never zero again.      Which piece of your graph is steepest? Which pieces are flat? Explain why using the story.    The jogging piece is steepest, because the distance changes fastest when the student jogs. The two flat pieces are the time talking with the friend and the time in class, since the student is not moving and the distance is not changing.    "
+},
+{
+  "id": "xr108-lt6-gas",
+  "level": "2",
+  "url": "xr108-lt6.html#xr108-lt6-gas",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A family starts a road trip with a full tank of gas and drives on the highway at a steady speed. After a few hours, they stop for lunch. After lunch, they drive again at the same speed until the tank is nearly empty. They stop at a gas station and quickly fill the tank, then drive the rest of the way at the same speed.     Identify the input and output quantities in this story.    The input is the time since the trip started. The output is the amount of gas in the tank.      On the axes, sketch the amount of gas in the tank over time. Label each axis with the quantity it shows.   Blank axes with arrows and no labels.   A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.              The graph starts high, falls steadily, stays flat during lunch, falls again with the same steepness until it is close to the horizontal axis, jumps back up to the starting height in a very short time, and then falls with the same steepness as before.   A sample graph of the amount of gas in the tank over time.   The horizontal axis is labeled Time and the vertical axis is labeled Gas in tank. The graph starts high, falls in a straight segment, stays flat, falls again with the same steepness to a low value, rises almost straight up back to the starting height, and then falls again with the same steepness until the right edge.         Time  Gas in tank          The three pieces where the family is driving should all have the same steepness. Explain why using the story.    The family drives at the same steady speed each time, so the car uses gas at the same rate each time. The same rate means the same steepness.      Which piece of your graph is steepest, and what is happening then? Does your graph ever touch the horizontal axis?    The steepest piece is the fill-up at the gas station, where the amount of gas rises a lot in a very short time. The graph does not touch the horizontal axis, because the tank is nearly empty but never completely empty.    "
+},
+{
+  "id": "xr108-lt6-oven",
+  "level": "2",
+  "url": "xr108-lt6.html#xr108-lt6-oven",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  An oven starts at room temperature. It is turned on to preheat, and its temperature rises steadily until it reaches degrees, where it stays. When a tray of cookies goes in, opening the door makes the temperature drop quickly, and then the oven heats back up to degrees. When the cookies are done, the oven is turned off, and it slowly cools.     On the axes, sketch the temperature of the oven over time. Label each axis with the quantity it shows.   Blank axes with arrows and no labels.   A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.              The horizontal axis is the time since the oven was turned on, and the vertical axis is the temperature of the oven.   A sample graph of oven temperature over time.   The horizontal axis is labeled Time and the vertical axis is labeled Oven temperature. The graph starts a little above the horizontal axis, rises in a straight segment, stays flat at a high level, drops quickly a short way, rises back to the same high level, stays flat again, and then falls more and more gently until the right edge.         Time  Oven temperature          Where are the flat pieces of your graph, and what is happening during each one?    There are two flat pieces, both at degrees: once after preheating and once while the cookies bake. The oven is holding its temperature, so the temperature is not changing.      Your graph falls two times. Which drop should be steeper? Explain using the story.    The drop when the door opens should be steeper, because the story says the temperature drops quickly. After the oven is turned off, it cools slowly, so that piece of the graph is less steep.      Why does the graph start above the horizontal axis instead of at it?    A height of zero would mean the oven is at degrees. The oven starts at room temperature, which is well above zero.    "
+},
+{
+  "id": "xr108-lt7",
+  "level": "1",
+  "url": "xr108-lt7.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT7: Reading Graphs",
+  "body": " LT7: Reading Graphs   On the final, this learning target is one question about a graph of a quantity over time. You tell when the quantity is not changing and why, describe what is happening on an interval and how fast, with units, and compare two pieces of the graph. Rate of change is the change in output divided by the change in input, in output units per input unit.       The graph shows the height of an elevator above the lobby floor, in feet. The input is time, in seconds after the elevator leaves the lobby.   A graph of elevator height over 70 seconds with two rises, two flat pieces, and one long drop.   The horizontal axis is time in seconds, from 0 to 70. The vertical axis is height in feet, from 0 to 120. Straight segments connect (0, 0), (10, 40), (25, 40), (35, 100), (50, 100), and (70, 0).       Time (seconds)  Height (feet)           During which seconds is the height of the elevator not changing? What could explain that?    From to seconds and from to seconds. The elevator is stopped at a floor, at feet and then at feet, so people can get on and off.      What is happening from second to second ? How fast is the height changing during that time? Include units.    The elevator goes down from feet back to the lobby. The height changes by feet in seconds:  The elevator goes down feet each second.      The height of the elevator rises two times. Which rise happened faster? Explain using the graph.    The first rise goes up feet in seconds, which is feet per second. The second rise goes up feet in seconds, which is feet per second. The second rise is faster, and its piece of the graph is steeper.      How high is the elevator seconds after it leaves the lobby?    At seconds the elevator is halfway through the second rise, which goes from to feet. It is at feet.          The graph shows the depth of the water in an aquarium, in inches, while it is cleaned. The input is time, in minutes after the cleaning starts.   A graph of water depth over 36 minutes that falls, stays flat, rises twice with a short flat piece between, and then stays flat.   The horizontal axis is time in minutes, from 0 to 36. The vertical axis is depth in inches, from 0 to 20. Straight segments connect (0, 18), (8, 6), (20, 6), (28, 14), (30, 14), (32, 18), and (36, 18).       Time (minutes)  Depth (inches)           What is happening from minute to minute ? How fast is the depth changing during that time? Include units.    Water is being drained out of the aquarium. The depth drops from inches to inches, a change of inches in minutes:      During which minutes is the depth not changing? What could explain the longest of these times?    From to minutes, from to minutes, and from to minutes. The longest is from to minutes, when the water is low and no water is being added or removed. That could be when the glass and the gravel are being scrubbed.      The depth rises two times. Which rise happened faster? Explain using the graph.    The first rise goes from to inches in minutes, which is inch per minute. The second rise goes from to inches in minutes, which is inches per minute. The second rise is faster, even though it adds less water in all.      What was the depth of the water minutes after the cleaning started?    The depth drops inches each minute, so after minutes it is inches. You can also read this from the graph, since minutes is halfway between and .      "
+},
+{
+  "id": "xr108-lt7-elevator",
+  "level": "2",
+  "url": "xr108-lt7.html#xr108-lt7-elevator",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The graph shows the height of an elevator above the lobby floor, in feet. The input is time, in seconds after the elevator leaves the lobby.   A graph of elevator height over 70 seconds with two rises, two flat pieces, and one long drop.   The horizontal axis is time in seconds, from 0 to 70. The vertical axis is height in feet, from 0 to 120. Straight segments connect (0, 0), (10, 40), (25, 40), (35, 100), (50, 100), and (70, 0).       Time (seconds)  Height (feet)           During which seconds is the height of the elevator not changing? What could explain that?    From to seconds and from to seconds. The elevator is stopped at a floor, at feet and then at feet, so people can get on and off.      What is happening from second to second ? How fast is the height changing during that time? Include units.    The elevator goes down from feet back to the lobby. The height changes by feet in seconds:  The elevator goes down feet each second.      The height of the elevator rises two times. Which rise happened faster? Explain using the graph.    The first rise goes up feet in seconds, which is feet per second. The second rise goes up feet in seconds, which is feet per second. The second rise is faster, and its piece of the graph is steeper.      How high is the elevator seconds after it leaves the lobby?    At seconds the elevator is halfway through the second rise, which goes from to feet. It is at feet.    "
+},
+{
+  "id": "xr108-lt7-aquarium",
+  "level": "2",
+  "url": "xr108-lt7.html#xr108-lt7-aquarium",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The graph shows the depth of the water in an aquarium, in inches, while it is cleaned. The input is time, in minutes after the cleaning starts.   A graph of water depth over 36 minutes that falls, stays flat, rises twice with a short flat piece between, and then stays flat.   The horizontal axis is time in minutes, from 0 to 36. The vertical axis is depth in inches, from 0 to 20. Straight segments connect (0, 18), (8, 6), (20, 6), (28, 14), (30, 14), (32, 18), and (36, 18).       Time (minutes)  Depth (inches)           What is happening from minute to minute ? How fast is the depth changing during that time? Include units.    Water is being drained out of the aquarium. The depth drops from inches to inches, a change of inches in minutes:      During which minutes is the depth not changing? What could explain the longest of these times?    From to minutes, from to minutes, and from to minutes. The longest is from to minutes, when the water is low and no water is being added or removed. That could be when the glass and the gravel are being scrubbed.      The depth rises two times. Which rise happened faster? Explain using the graph.    The first rise goes from to inches in minutes, which is inch per minute. The second rise goes from to inches in minutes, which is inches per minute. The second rise is faster, even though it adds less water in all.      What was the depth of the water minutes after the cleaning started?    The depth drops inches each minute, so after minutes it is inches. You can also read this from the graph, since minutes is halfway between and .    "
+},
+{
+  "id": "xr108-lt8",
+  "level": "1",
+  "url": "xr108-lt8.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT8: Proportional Relationships",
+  "body": " LT8: Proportional Relationships   On the final, this learning target is one question about a graph of a cost. You explain how you can tell the relationship is proportional, write an equation of the form , find the output for a given input, and find the input for a given output. A proportional relationship has a graph that is a straight line through , and in a table, is the same for every pair.       A grocery store sells trail mix by the pound. The graph shows the cost of buying different amounts of trail mix.   A straight line through the origin showing the cost of trail mix, with marked points at 2.5 pounds and 5 pounds.   The horizontal axis is weight in pounds, from 0 to 8. The vertical axis is cost in dollars, from 0 to 56. A straight line starts at (0, 0) and rises to the right. The points (2.5, 16) and (5, 32) are marked on the line.       Weight (pounds)  Cost (dollars)              How can you tell from the graph that this is a proportional relationship?    The graph is a straight line that goes through the origin, . Zero pounds of trail mix costs zero dollars.      Let be the weight of the trail mix in pounds and the cost in dollars. Write an equation for in terms of . Show how you found it.    The point means pounds cost , so the cost per pound is The equation is .  The other marked point gives the same rate: .      How much do pounds of trail mix cost?    , so pounds cost .      A customer spent on trail mix. How many pounds did they buy?     The customer bought pounds of trail mix.        The graph shows the fare for a taxi ride based on the distance of the ride.   A straight line showing taxi fare that starts at 4 dollars on the vertical axis.   The horizontal axis is distance in miles, from 0 to 10. The vertical axis is fare in dollars, from 0 to 28. A straight line starts at (0, 4) and rises to the right. The points (0, 4) and (5, 14) are marked on the line.       Distance (miles)  Fare (dollars)             Is this a proportional relationship? Explain how you can tell from the graph.    No. The graph is a straight line, but it does not go through the origin. It starts at , so a ride of miles still costs . Comparing ratios shows the same thing: a -mile ride costs dollars per mile, but a -mile ride costs dollars per mile. The ratio is not the same for every point.          Only one of the tables below shows a proportional relationship.     Hours worked  Pay (dollars)          Tickets  Cost (dollars)            Which table is proportional? Explain how you know, and explain why the other table is not.    The pay table is proportional. Dividing pay by hours gives the same number every time:  The ticket table is not. Dividing cost by tickets gives but , so the ratio changes. The tickets cost each plus a fee, and the fee keeps the relationship from being proportional.      For the proportional table, let be the hours worked and the pay in dollars. Write an equation for in terms of .           A car uses gas at a steady rate on the highway and travels miles on gallons of gas. Let be the number of gallons used and the number of miles traveled.     Write an equation for in terms of .    The car goes miles per gallon, so .      Complete the table.    Gallons,  Miles,           Multiply gallons by to get miles, and divide miles by to get gallons.    Gallons,  Miles,             "
+},
+{
+  "id": "xr108-lt8-trail-mix",
+  "level": "2",
+  "url": "xr108-lt8.html#xr108-lt8-trail-mix",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A grocery store sells trail mix by the pound. The graph shows the cost of buying different amounts of trail mix.   A straight line through the origin showing the cost of trail mix, with marked points at 2.5 pounds and 5 pounds.   The horizontal axis is weight in pounds, from 0 to 8. The vertical axis is cost in dollars, from 0 to 56. A straight line starts at (0, 0) and rises to the right. The points (2.5, 16) and (5, 32) are marked on the line.       Weight (pounds)  Cost (dollars)              How can you tell from the graph that this is a proportional relationship?    The graph is a straight line that goes through the origin, . Zero pounds of trail mix costs zero dollars.      Let be the weight of the trail mix in pounds and the cost in dollars. Write an equation for in terms of . Show how you found it.    The point means pounds cost , so the cost per pound is The equation is .  The other marked point gives the same rate: .      How much do pounds of trail mix cost?    , so pounds cost .      A customer spent on trail mix. How many pounds did they buy?     The customer bought pounds of trail mix.    "
+},
+{
+  "id": "xr108-lt8-taxi",
+  "level": "2",
+  "url": "xr108-lt8.html#xr108-lt8-taxi",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The graph shows the fare for a taxi ride based on the distance of the ride.   A straight line showing taxi fare that starts at 4 dollars on the vertical axis.   The horizontal axis is distance in miles, from 0 to 10. The vertical axis is fare in dollars, from 0 to 28. A straight line starts at (0, 4) and rises to the right. The points (0, 4) and (5, 14) are marked on the line.       Distance (miles)  Fare (dollars)             Is this a proportional relationship? Explain how you can tell from the graph.    No. The graph is a straight line, but it does not go through the origin. It starts at , so a ride of miles still costs . Comparing ratios shows the same thing: a -mile ride costs dollars per mile, but a -mile ride costs dollars per mile. The ratio is not the same for every point.    "
+},
+{
+  "id": "xr108-lt8-tables",
+  "level": "2",
+  "url": "xr108-lt8.html#xr108-lt8-tables",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Only one of the tables below shows a proportional relationship.     Hours worked  Pay (dollars)          Tickets  Cost (dollars)            Which table is proportional? Explain how you know, and explain why the other table is not.    The pay table is proportional. Dividing pay by hours gives the same number every time:  The ticket table is not. Dividing cost by tickets gives but , so the ratio changes. The tickets cost each plus a fee, and the fee keeps the relationship from being proportional.      For the proportional table, let be the hours worked and the pay in dollars. Write an equation for in terms of .       "
+},
+{
+  "id": "xr108-lt8-miles",
+  "level": "2",
+  "url": "xr108-lt8.html#xr108-lt8-miles",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A car uses gas at a steady rate on the highway and travels miles on gallons of gas. Let be the number of gallons used and the number of miles traveled.     Write an equation for in terms of .    The car goes miles per gallon, so .      Complete the table.    Gallons,  Miles,           Multiply gallons by to get miles, and divide miles by to get gallons.    Gallons,  Miles,           "
+},
+{
+  "id": "xr108-lt9",
+  "level": "1",
+  "url": "xr108-lt9.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT9: Meaning of Slope",
+  "body": " LT9: Meaning of Slope   On the final, this learning target is one question with two proportional situations. For each, you identify the slope and its units and explain in a complete sentence what the slope means. In one of them you first write the equation from a sentence. The slope is the unit rate: the amount the output changes for each unit of input, with units of output per input. A good meaning sentence names both quantities, the number, and the units.       Each equation below describes a proportional relationship. Identify the slope and its units, and explain in a complete sentence what the slope means in the situation.     , where is the weight, in pounds, of gallons of water.    Slope: . Units: pounds per gallon.  Meaning: Each gallon of water weighs pounds, so every additional gallon adds pounds to the total weight.      , where is a distance in miles and is the same distance in kilometers.    Slope: . Units: miles per kilometer.  Meaning: Each kilometer is miles, so the distance in miles goes up by for each additional kilometer.      , where is the tip, in dollars, left on a restaurant bill of dollars.    Slope: . Units: dollars of tip per dollar of the bill.  Meaning: For each dollar on the bill, the tip is , which is a tip.      For above, a student wrote: The slope means the water weighs pounds. What is missing from this sentence?    The sentence leaves out the per gallon. The slope is a rate, so it has to say how much the weight changes for each gallon, not just a weight.          Each situation below describes a proportional relationship. Write the equation, identify the slope and its units, and explain in a complete sentence what the slope means.     A garden hose fills a -gallon tank in minutes, at a steady rate. Write an equation for the amount of water , in gallons, in the tank minutes after the hose is turned on.    The rate is gallons per minute, so .  Slope: . Units: gallons per minute.  Meaning: The hose adds gallons of water to the tank each minute.      A cyclist rides miles in hours at a steady pace. Write an equation for the distance , in miles, the cyclist has ridden hours after starting.    The rate is miles per hour, so .  Slope: . Units: miles per hour.  Meaning: The cyclist rides miles each hour.      A bakery uses pounds of flour to make loaves of bread. Write an equation for the amount of flour , in pounds, needed for loaves.    The rate is pounds per loaf, so .  Slope: . Units: pounds of flour per loaf.  Meaning: Each loaf of bread uses pounds of flour.  Dividing the other way, , gives loaves per pound, which is not the slope here. The slope is always output per input.        A second hose fills a -gallon tank in minutes. Compare it with the hose above, which adds gallons per minute.     What is the slope for the second hose? Which hose fills a tank faster?    The second hose adds gallons per minute. The first hose is faster, since gallons per minute is more than .      How long would each hose take to fill a -gallon tank?    First hose: , so minutes. Second hose: , so minutes.      "
+},
+{
+  "id": "xr108-lt9-equations",
+  "level": "2",
+  "url": "xr108-lt9.html#xr108-lt9-equations",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Each equation below describes a proportional relationship. Identify the slope and its units, and explain in a complete sentence what the slope means in the situation.     , where is the weight, in pounds, of gallons of water.    Slope: . Units: pounds per gallon.  Meaning: Each gallon of water weighs pounds, so every additional gallon adds pounds to the total weight.      , where is a distance in miles and is the same distance in kilometers.    Slope: . Units: miles per kilometer.  Meaning: Each kilometer is miles, so the distance in miles goes up by for each additional kilometer.      , where is the tip, in dollars, left on a restaurant bill of dollars.    Slope: . Units: dollars of tip per dollar of the bill.  Meaning: For each dollar on the bill, the tip is , which is a tip.      For above, a student wrote: The slope means the water weighs pounds. What is missing from this sentence?    The sentence leaves out the per gallon. The slope is a rate, so it has to say how much the weight changes for each gallon, not just a weight.    "
+},
+{
+  "id": "xr108-lt9-sentences",
+  "level": "2",
+  "url": "xr108-lt9.html#xr108-lt9-sentences",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Each situation below describes a proportional relationship. Write the equation, identify the slope and its units, and explain in a complete sentence what the slope means.     A garden hose fills a -gallon tank in minutes, at a steady rate. Write an equation for the amount of water , in gallons, in the tank minutes after the hose is turned on.    The rate is gallons per minute, so .  Slope: . Units: gallons per minute.  Meaning: The hose adds gallons of water to the tank each minute.      A cyclist rides miles in hours at a steady pace. Write an equation for the distance , in miles, the cyclist has ridden hours after starting.    The rate is miles per hour, so .  Slope: . Units: miles per hour.  Meaning: The cyclist rides miles each hour.      A bakery uses pounds of flour to make loaves of bread. Write an equation for the amount of flour , in pounds, needed for loaves.    The rate is pounds per loaf, so .  Slope: . Units: pounds of flour per loaf.  Meaning: Each loaf of bread uses pounds of flour.  Dividing the other way, , gives loaves per pound, which is not the slope here. The slope is always output per input.    "
+},
+{
+  "id": "xr108-lt9-compare",
+  "level": "2",
+  "url": "xr108-lt9.html#xr108-lt9-compare",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A second hose fills a -gallon tank in minutes. Compare it with the hose above, which adds gallons per minute.     What is the slope for the second hose? Which hose fills a tank faster?    The second hose adds gallons per minute. The first hose is faster, since gallons per minute is more than .      How long would each hose take to fill a -gallon tank?    First hose: , so minutes. Second hose: , so minutes.    "
+},
+{
+  "id": "xr108-lt10",
+  "level": "1",
+  "url": "xr108-lt10.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT10: Linear Relationships in Graphs, Tables, and Words",
+  "body": " LT10: Linear Relationships in Graphs, Tables, and Words   On the final, this learning target is one question with three linear relationships: one given by a graph, one by a table, and one in words. For each, you find the slope and the -intercept, explain how you know, and write an equation in the form . If a table does not include , use the slope to work back to it.       For each graph, find the slope and the -intercept, and explain how you know. Then write an equation in the form .      A line rising from left to right through the marked points (0, negative 3) and (2, 2).   A coordinate grid from negative 6 to 6 on both axes. A straight line rises from left to right. The points (0, negative 3) and (2, 2) are marked on the line.       x  y            The line crosses the -axis at , so .  From to , the line goes up and over :  The equation is , or .       A line falling from left to right through the marked points (0, 4) and (3, 2).   A coordinate grid from negative 6 to 6 on both axes. A straight line falls from left to right. The points (0, 4) and (3, 2) are marked on the line, and the line crosses the horizontal axis at (6, 0).       x  y            The line crosses the -axis at , so .  From to , the line goes down and over :  The equation is . The line falls from left to right, which matches the negative slope.          Each table below shows a linear relationship. Find the slope and the -intercept, and explain how you know. Then write an equation in the form .                       Each time goes up by , goes up by , so  The table does not show . To get there from , go back steps of , which subtracts from :  The equation is . Check with the last column: .  Watch for . The first column of the table is , not .                        The -values do not go up by the same amount, so use two points. From to :  Going back from to is one step back, so goes up by :  The equation is . Check: and .      This table is not linear. Explain how you can tell.                    Each time goes up by , goes up by , then , then . The rate of change is not the same each time, so the relationship is not linear.          Each situation below describes a linear relationship. Find the slope and the -intercept, and explain how you know. Then write an equation in the form .     A candle is inches tall when it is lit, and it burns down inches each hour. Let be the number of hours after the candle is lit and the height of the candle, in inches.    The starting height is inches when , so . The height goes down inches each hour, so . The slope is negative because the height is decreasing.  The equation is .      A savings jar has in it, and its owner adds to it at the end of each week. Let be the number of weeks from now and the amount of money in the jar, in dollars.    The jar starts with , so . It gains each week, so .  The equation is .      "
+},
+{
+  "id": "xr108-lt10-graphs",
+  "level": "2",
+  "url": "xr108-lt10.html#xr108-lt10-graphs",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  For each graph, find the slope and the -intercept, and explain how you know. Then write an equation in the form .      A line rising from left to right through the marked points (0, negative 3) and (2, 2).   A coordinate grid from negative 6 to 6 on both axes. A straight line rises from left to right. The points (0, negative 3) and (2, 2) are marked on the line.       x  y            The line crosses the -axis at , so .  From to , the line goes up and over :  The equation is , or .       A line falling from left to right through the marked points (0, 4) and (3, 2).   A coordinate grid from negative 6 to 6 on both axes. A straight line falls from left to right. The points (0, 4) and (3, 2) are marked on the line, and the line crosses the horizontal axis at (6, 0).       x  y            The line crosses the -axis at , so .  From to , the line goes down and over :  The equation is . The line falls from left to right, which matches the negative slope.    "
+},
+{
+  "id": "xr108-lt10-tables",
+  "level": "2",
+  "url": "xr108-lt10.html#xr108-lt10-tables",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Each table below shows a linear relationship. Find the slope and the -intercept, and explain how you know. Then write an equation in the form .                       Each time goes up by , goes up by , so  The table does not show . To get there from , go back steps of , which subtracts from :  The equation is . Check with the last column: .  Watch for . The first column of the table is , not .                        The -values do not go up by the same amount, so use two points. From to :  Going back from to is one step back, so goes up by :  The equation is . Check: and .      This table is not linear. Explain how you can tell.                    Each time goes up by , goes up by , then , then . The rate of change is not the same each time, so the relationship is not linear.    "
+},
+{
+  "id": "xr108-lt10-words",
+  "level": "2",
+  "url": "xr108-lt10.html#xr108-lt10-words",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Each situation below describes a linear relationship. Find the slope and the -intercept, and explain how you know. Then write an equation in the form .     A candle is inches tall when it is lit, and it burns down inches each hour. Let be the number of hours after the candle is lit and the height of the candle, in inches.    The starting height is inches when , so . The height goes down inches each hour, so . The slope is negative because the height is decreasing.  The equation is .      A savings jar has in it, and its owner adds to it at the end of each week. Let be the number of weeks from now and the amount of money in the jar, in dollars.    The jar starts with , so . It gains each week, so .  The equation is .    "
+},
+{
+  "id": "xr108-lt12",
+  "level": "1",
+  "url": "xr108-lt12.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT12: Linear Situations in Context",
+  "body": " LT12: Linear Situations in Context   On the final, this learning target is one question about a situation with a starting amount and a steady rate. You write the equation, give the slope with units, explain the vertical intercept, find the output for a given input and explain what it means, find the input for a given output, and decide which inputs make sense. Given an input, substitute it and compute. Given an output, set the equation equal to it and solve.       A gift card for a smoothie shop starts with on it. Each smoothie costs , and the cost is taken off the card. Let be the number of smoothies bought with the card and the amount left on the card, in dollars.     Write an equation for in terms of .    , which can also be written .      What is the slope, including units? Explain what it means in this situation.    The slope is dollars per smoothie. Each smoothie bought lowers the amount on the card by .      What is the vertical intercept? Explain what it means in this situation.    The vertical intercept is . Before any smoothies are bought, the card has on it.      Find when . What does your answer mean in this situation?    . After buying smoothies, there is left on the card.      After some smoothies, the card has left. How many smoothies have been bought?     smoothies have been bought.      What values of make sense in this situation? Explain.    The number of smoothies has to be a whole number, and the card cannot go below . Setting gives . After smoothies, the card has left, which is not enough for another one. So can be any whole number from to .          A climbing gym charges a membership fee for the season plus for each visit. Let be the number of visits and the total cost for the season, in dollars.     Write an equation for in terms of .         What is the slope, including units? What is the vertical intercept? Explain what each one means.    The slope is dollars per visit: each visit adds to the total cost.  The vertical intercept is : a member who never visits still pays the fee.      Find when . What does your answer mean?    . A member who visits times pays for the season.      One member paid for the season. How many times did they visit?     The member visited times.      Another member has to spend on the gym this season. What values of make sense for this member? Explain.    Setting gives . Visits must be whole numbers, and visits would cost , which is too much. So can be any whole number from to .          A moving truck rents for plus per mile driven. Let be the number of miles driven and the total rental cost, in dollars.     Write an equation for in terms of .         Find the cost of renting the truck for a -mile move.    . The rental costs .      A renter can spend at most . How many miles can they drive? What values of make sense for this renter?     Miles do not have to be whole numbers, so any distance from miles up to about miles makes sense. This is different from the smoothies and the climbing visits, which had to be whole numbers.      "
+},
+{
+  "id": "xr108-lt12-gift-card",
+  "level": "2",
+  "url": "xr108-lt12.html#xr108-lt12-gift-card",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A gift card for a smoothie shop starts with on it. Each smoothie costs , and the cost is taken off the card. Let be the number of smoothies bought with the card and the amount left on the card, in dollars.     Write an equation for in terms of .    , which can also be written .      What is the slope, including units? Explain what it means in this situation.    The slope is dollars per smoothie. Each smoothie bought lowers the amount on the card by .      What is the vertical intercept? Explain what it means in this situation.    The vertical intercept is . Before any smoothies are bought, the card has on it.      Find when . What does your answer mean in this situation?    . After buying smoothies, there is left on the card.      After some smoothies, the card has left. How many smoothies have been bought?     smoothies have been bought.      What values of make sense in this situation? Explain.    The number of smoothies has to be a whole number, and the card cannot go below . Setting gives . After smoothies, the card has left, which is not enough for another one. So can be any whole number from to .    "
+},
+{
+  "id": "xr108-lt12-climbing",
+  "level": "2",
+  "url": "xr108-lt12.html#xr108-lt12-climbing",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A climbing gym charges a membership fee for the season plus for each visit. Let be the number of visits and the total cost for the season, in dollars.     Write an equation for in terms of .         What is the slope, including units? What is the vertical intercept? Explain what each one means.    The slope is dollars per visit: each visit adds to the total cost.  The vertical intercept is : a member who never visits still pays the fee.      Find when . What does your answer mean?    . A member who visits times pays for the season.      One member paid for the season. How many times did they visit?     The member visited times.      Another member has to spend on the gym this season. What values of make sense for this member? Explain.    Setting gives . Visits must be whole numbers, and visits would cost , which is too much. So can be any whole number from to .    "
+},
+{
+  "id": "xr108-lt12-truck",
+  "level": "2",
+  "url": "xr108-lt12.html#xr108-lt12-truck",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A moving truck rents for plus per mile driven. Let be the number of miles driven and the total rental cost, in dollars.     Write an equation for in terms of .         Find the cost of renting the truck for a -mile move.    . The rental costs .      A renter can spend at most . How many miles can they drive? What values of make sense for this renter?     Miles do not have to be whole numbers, so any distance from miles up to about miles makes sense. This is different from the smoothies and the climbing visits, which had to be whole numbers.    "
+},
+{
+  "id": "xr108-lt13",
+  "level": "1",
+  "url": "xr108-lt13.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT13: Solving Linear Equations",
+  "body": " LT13: Solving Linear Equations   On the final, this learning target is one question with two equations to solve: one with the variable on both sides, and one where you also need to distribute. Distribute and combine like terms on each side first. Then get the variable terms on one side and the numbers on the other, doing the same thing to both sides. Check your answer by substituting it into the original equation.       Solve each equation. Show each step and check your answer.         Check: and .          Check: and .          Check: and .          Check: .          Solve each equation. Distribute first, then solve. Check your answer.         Check: and .          Check: and .          Check: .          Check: and .          A student solved this way:     Show that does not make the original equation true.    , not .      Find the mistake, then solve the equation correctly.    The times is , not .  Check: .        The graphs of and are shown below.   Two lines that cross at the point (2, 3).   A coordinate grid from negative 6 to 6 on both axes. The line y = 2x minus 1 rises from left to right. The line y = negative x plus 5 falls from left to right. The two lines cross at the point (2, 3).       x  y     y = 2x - 1  y = -x + 5         Use the graph to solve . Explain how the graph shows the answer.    The two sides are equal where the lines cross. They cross at , so the solution is . At , both sides equal .      Solve the same equation without the graph to check.         "
+},
+{
+  "id": "xr108-lt13-both-sides",
+  "level": "2",
+  "url": "xr108-lt13.html#xr108-lt13-both-sides",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Solve each equation. Show each step and check your answer.         Check: and .          Check: and .          Check: and .          Check: .    "
+},
+{
+  "id": "xr108-lt13-distribute",
+  "level": "2",
+  "url": "xr108-lt13.html#xr108-lt13-distribute",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Solve each equation. Distribute first, then solve. Check your answer.         Check: and .          Check: and .          Check: .          Check: and .    "
+},
+{
+  "id": "xr108-lt13-error",
+  "level": "2",
+  "url": "xr108-lt13.html#xr108-lt13-error",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A student solved this way:     Show that does not make the original equation true.    , not .      Find the mistake, then solve the equation correctly.    The times is , not .  Check: .    "
+},
+{
+  "id": "xr108-lt13-graph",
+  "level": "2",
+  "url": "xr108-lt13.html#xr108-lt13-graph",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  The graphs of and are shown below.   Two lines that cross at the point (2, 3).   A coordinate grid from negative 6 to 6 on both axes. The line y = 2x minus 1 rises from left to right. The line y = negative x plus 5 falls from left to right. The two lines cross at the point (2, 3).       x  y     y = 2x - 1  y = -x + 5         Use the graph to solve . Explain how the graph shows the answer.    The two sides are equal where the lines cross. They cross at , so the solution is . At , both sides equal .      Solve the same equation without the graph to check.       "
+},
+{
+  "id": "xr108-lt15",
+  "level": "1",
+  "url": "xr108-lt15.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT15: Setting Up Systems of Equations",
+  "body": " LT15: Setting Up Systems of Equations   On the final, this learning target is one question. You read a situation with two unknown amounts, define a variable for each one, and write a system of two equations you could use to find them. You do not need to solve it. Write one equation for each fact you are given, such as a total number of items and a total value. In a Quantity Rate Value table, Quantity times Rate equals Value in each row.       A school play sold tickets and collected . Adult tickets cost each and student tickets cost each.     Define your variables.    Let be the number of adult tickets sold and the number of student tickets sold.      Write a system of equations you could use to find how many of each kind of ticket were sold.    One equation counts the tickets and the other adds up the money:  Watch for or . The prices multiply the numbers of tickets, and the total number of tickets is , not the total money.      The play sold adult tickets and student tickets. Show that these numbers work in both of your equations.    and . Both equations are true.        A jar holds coins, all dimes and quarters. The coins are worth in all. Define your variables and write a system of equations you could use to find how many of each kind of coin are in the jar.     Variables and system:    Let be the number of dimes and the number of quarters.  A dime is worth and a quarter is worth . As a check, dimes and quarters work: and .          A delivery truck carries boxes with a total weight of pounds. Each small box weighs pounds and each large box weighs pounds. Define your variables and write a system of equations you could use to find how many boxes of each size are on the truck.     Variables and system:    Let be the number of small boxes and the number of large boxes.  The second equation adds up weight instead of money, but it works the same way. As a check, small boxes and large boxes work: and .        A coffee cart sold drinks one morning and collected . Drip coffee costs and a latte costs . Let be the number of drip coffees and the number of lattes.     Complete the Quantity Rate Value table.         Quantity  Rate (dollars each)  Value (dollars)    Drip coffee       Latte       Total            Quantity  Rate (dollars each)  Value (dollars)    Drip coffee       Latte       Total           Use the table to write a system of equations.    The Quantity column gives one equation and the Value column gives the other:  As a check, drip coffees and lattes work: and .          One gym charges to join plus per month. Another gym charges to join plus per month. Let be the number of months and the total cost, in dollars.     Write a system of equations, one for each gym.         After how many months do the two gyms cost the same amount? What is that cost?    Set the two costs equal and solve:  After months, both gyms cost .      "
+},
+{
+  "id": "xr108-lt15-tickets",
+  "level": "2",
+  "url": "xr108-lt15.html#xr108-lt15-tickets",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A school play sold tickets and collected . Adult tickets cost each and student tickets cost each.     Define your variables.    Let be the number of adult tickets sold and the number of student tickets sold.      Write a system of equations you could use to find how many of each kind of ticket were sold.    One equation counts the tickets and the other adds up the money:  Watch for or . The prices multiply the numbers of tickets, and the total number of tickets is , not the total money.      The play sold adult tickets and student tickets. Show that these numbers work in both of your equations.    and . Both equations are true.    "
+},
+{
+  "id": "xr108-lt15-coins",
+  "level": "2",
+  "url": "xr108-lt15.html#xr108-lt15-coins",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A jar holds coins, all dimes and quarters. The coins are worth in all. Define your variables and write a system of equations you could use to find how many of each kind of coin are in the jar.     Variables and system:    Let be the number of dimes and the number of quarters.  A dime is worth and a quarter is worth . As a check, dimes and quarters work: and .    "
+},
+{
+  "id": "xr108-lt15-boxes",
+  "level": "2",
+  "url": "xr108-lt15.html#xr108-lt15-boxes",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A delivery truck carries boxes with a total weight of pounds. Each small box weighs pounds and each large box weighs pounds. Define your variables and write a system of equations you could use to find how many boxes of each size are on the truck.     Variables and system:    Let be the number of small boxes and the number of large boxes.  The second equation adds up weight instead of money, but it works the same way. As a check, small boxes and large boxes work: and .    "
+},
+{
+  "id": "xr108-lt15-coffee",
+  "level": "2",
+  "url": "xr108-lt15.html#xr108-lt15-coffee",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A coffee cart sold drinks one morning and collected . Drip coffee costs and a latte costs . Let be the number of drip coffees and the number of lattes.     Complete the Quantity Rate Value table.         Quantity  Rate (dollars each)  Value (dollars)    Drip coffee       Latte       Total            Quantity  Rate (dollars each)  Value (dollars)    Drip coffee       Latte       Total           Use the table to write a system of equations.    The Quantity column gives one equation and the Value column gives the other:  As a check, drip coffees and lattes work: and .    "
+},
+{
+  "id": "xr108-lt15-gyms",
+  "level": "2",
+  "url": "xr108-lt15.html#xr108-lt15-gyms",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  One gym charges to join plus per month. Another gym charges to join plus per month. Let be the number of months and the total cost, in dollars.     Write a system of equations, one for each gym.         After how many months do the two gyms cost the same amount? What is that cost?    Set the two costs equal and solve:  After months, both gyms cost .    "
+},
+{
   "id": "mth108-order-of-operations",
   "level": "1",
   "url": "mth108-order-of-operations.html",
