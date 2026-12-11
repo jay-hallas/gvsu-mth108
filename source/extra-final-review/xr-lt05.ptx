@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt5">
+<title>LT5: Scatterplots</title>
+<introduction>
+<p>On the final, this learning target is one question. You make a scatterplot of a data table on a blank grid, label each axis with what it measures and its units, choose a scale so the points use most of the grid, and describe the trend. To choose a scale, divide the largest value by the number of squares, then round up to a friendly number. The two axes can have different scales.</p>
+</introduction>
+
+<page>
+<!-- LT5: increasing, close to a line -->
+<exercise xml:id="xr108-lt5-sunflower">
+<introduction>
+<p>A garden club measured the height of a sunflower at the end of several weeks after it was planted.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Weeks after planting</cell>
+<cell>Height (cm)</cell>
+</row>
+<row><cell right="minor"><m>2</m></cell><cell><m>14</m></cell></row>
+<row><cell right="minor"><m>3</m></cell><cell><m>22</m></cell></row>
+<row><cell right="minor"><m>5</m></cell><cell><m>39</m></cell></row>
+<row><cell right="minor"><m>6</m></cell><cell><m>46</m></cell></row>
+<row><cell right="minor"><m>8</m></cell><cell><m>63</m></cell></row>
+<row><cell right="minor"><m>9</m></cell><cell><m>70</m></cell></row>
+<row><cell right="minor"><m>11</m></cell><cell><m>88</m></cell></row>
+<row><cell right="minor"><m>12</m></cell><cell><m>95</m></cell></row>
+</tabular>
+</introduction>
+
+<task>
+<statement>
+<p>Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.</p>
+<image width="60%">
+<shortdescription>A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.</shortdescription>
+<description>
+<p>A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt5-grid-1">
+<diagram dimensions="(420,360)" margins="(40,40,12,12)">
+<coordinates bbox="(0,0,12+0.8,10+0.8)">
+<grid spacings="((0,1,12),(0,1,10))"/>
+<line endpoints="((0,0),(12+0.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,10+0.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>Weeks after planting go on the horizontal axis and height goes on the vertical axis. The weeks reach <m>12</m> and there are <m>12</m> squares across, so <m>1</m> week per square works. The heights reach <m>95</m>, and <m>95 \div 10 = 9.5</m>, so round up to <m>10</m> centimeters per square.</p>
+<image width="70%">
+<shortdescription>Scatterplot of sunflower height against weeks after planting, with points rising in a nearly straight line.</shortdescription>
+<description>
+<p>The horizontal axis is weeks after planting, from 0 to 12 with 1 week per square. The vertical axis is height in centimeters, from 0 to 100 with 10 centimeters per square. The points (2, 14), (3, 22), (5, 39), (6, 46), (8, 63), (9, 70), (11, 88), and (12, 95) rise from left to right in a nearly straight line.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt5-ans-1">
+<diagram dimensions="(520,380)" margins="(60,50,140,18)">
+<coordinates bbox="(-0.6,-8,12.6,108)">
+<grid-axes hticks="(0,1,12)" hlabels="(0,2,12)" vticks="(0,10,100)" vlabels="(0,20,100)" spacings="((0,1,12),(0,10,100))" h-zero-label="yes">
+<xlabel alignment="se">Weeks after planting</xlabel>
+<ylabel alignment="ne">Height (cm)</ylabel>
+</grid-axes>
+<point p="(2,14)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(3,22)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(5,39)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(6,46)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(8,63)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(9,70)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(11,88)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(12,95)" size="4" fill="#002967" stroke="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Describe the trend in the data. Do the points look like they fall close to a line?</p>
+</statement>
+<answer>
+<p>As the weeks go by, the sunflower gets taller. The points fall close to a straight line, and the plant grows about <m>8</m> centimeters each week.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT5: decreasing, large input values -->
+<exercise xml:id="xr108-lt5-elevation">
+<introduction>
+<p>On a summer afternoon, a driver recorded the air temperature at several elevations while driving up a mountain road.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Elevation (feet)</cell>
+<cell>Temperature (°F)</cell>
+</row>
+<row><cell right="minor"><m>1200</m></cell><cell><m>91</m></cell></row>
+<row><cell right="minor"><m>2500</m></cell><cell><m>87</m></cell></row>
+<row><cell right="minor"><m>3600</m></cell><cell><m>83</m></cell></row>
+<row><cell right="minor"><m>4800</m></cell><cell><m>79</m></cell></row>
+<row><cell right="minor"><m>6100</m></cell><cell><m>75</m></cell></row>
+<row><cell right="minor"><m>7300</m></cell><cell><m>71</m></cell></row>
+<row><cell right="minor"><m>8500</m></cell><cell><m>67</m></cell></row>
+<row><cell right="minor"><m>9800</m></cell><cell><m>62</m></cell></row>
+</tabular>
+</introduction>
+
+<task>
+<statement>
+<p>Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.</p>
+<image width="60%">
+<shortdescription>A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.</shortdescription>
+<description>
+<p>A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt5-grid-2">
+<diagram dimensions="(420,360)" margins="(40,40,12,12)">
+<coordinates bbox="(0,0,12+0.8,10+0.8)">
+<grid spacings="((0,1,12),(0,1,10))"/>
+<line endpoints="((0,0),(12+0.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,10+0.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>Elevation goes on the horizontal axis and temperature on the vertical axis. The elevations reach <m>9800</m>, and <m>9800 \div 12 \approx 817</m>, so round up to <m>1000</m> feet per square. The temperatures reach <m>91</m>, and <m>91 \div 10 = 9.1</m>, so round up to <m>10</m> degrees per square.</p>
+<image width="70%">
+<shortdescription>Scatterplot of temperature against elevation, with points falling in a nearly straight line.</shortdescription>
+<description>
+<p>The horizontal axis is elevation in feet, from 0 to 12,000 with 1000 feet per square. The vertical axis is temperature in degrees Fahrenheit, from 0 to 100 with 10 degrees per square. The points (1200, 91), (2500, 87), (3600, 83), (4800, 79), (6100, 75), (7300, 71), (8500, 67), and (9800, 62) fall from left to right in a nearly straight line.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt5-ans-2">
+<diagram dimensions="(520,380)" margins="(60,50,140,18)">
+<coordinates bbox="(-600,-8,12600,108)">
+<grid-axes hticks="(0,1000,12000)" hlabels="(0,2000,12000)" vticks="(0,10,100)" vlabels="(0,20,100)" spacings="((0,1000,12000),(0,10,100))" h-zero-label="yes">
+<xlabel alignment="se">Elevation (feet)</xlabel>
+<ylabel alignment="ne">Temperature (degrees F)</ylabel>
+</grid-axes>
+<point p="(1200,91)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(2500,87)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(3600,83)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(4800,79)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(6100,75)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(7300,71)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(8500,67)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(9800,62)" size="4" fill="#002967" stroke="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>What scale did you use on the horizontal axis? Why would <m>100</m> feet per square not work?</p>
+</statement>
+<answer>
+<p>The scale is <m>1000</m> feet per square. With <m>100</m> feet per square, the <m>12</m> squares would only reach <m>1200</m> feet, and every point after the first would be off the grid.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Describe the trend in the data. Do the points look like they fall close to a line?</p>
+</statement>
+<answer>
+<p>As the elevation goes up, the temperature goes down. The points fall close to a straight line, with the temperature dropping about <m>3</m> or <m>4</m> degrees for every <m>1000</m> feet of elevation.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT5: a trend that is not close to a line -->
+<exercise xml:id="xr108-lt5-orchard">
+<introduction>
+<p>An orchard recorded the age of several apple trees and the number of apples picked from each tree in one season.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Age of tree (years)</cell>
+<cell>Apples picked</cell>
+</row>
+<row><cell right="minor"><m>2</m></cell><cell><m>40</m></cell></row>
+<row><cell right="minor"><m>4</m></cell><cell><m>160</m></cell></row>
+<row><cell right="minor"><m>6</m></cell><cell><m>330</m></cell></row>
+<row><cell right="minor"><m>8</m></cell><cell><m>520</m></cell></row>
+<row><cell right="minor"><m>10</m></cell><cell><m>680</m></cell></row>
+<row><cell right="minor"><m>13</m></cell><cell><m>800</m></cell></row>
+<row><cell right="minor"><m>16</m></cell><cell><m>850</m></cell></row>
+<row><cell right="minor"><m>19</m></cell><cell><m>870</m></cell></row>
+<row><cell right="minor"><m>22</m></cell><cell><m>880</m></cell></row>
+</tabular>
+</introduction>
+
+<task>
+<statement>
+<p>Make a scatterplot of the data on the grid. Label each axis with what it measures and its units, and choose a scale so that the points use most of the grid.</p>
+<image width="60%">
+<shortdescription>A blank grid, 12 squares wide and 10 squares tall, with unlabeled axes.</shortdescription>
+<description>
+<p>A blank grid 12 squares wide and 10 squares tall. The horizontal and vertical axes are drawn along the bottom and left edges with arrows, but there are no numbers or labels.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt5-grid-3">
+<diagram dimensions="(420,360)" margins="(40,40,12,12)">
+<coordinates bbox="(0,0,12+0.8,10+0.8)">
+<grid spacings="((0,1,12),(0,1,10))"/>
+<line endpoints="((0,0),(12+0.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,10+0.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>Age goes on the horizontal axis and apples picked on the vertical axis. The ages reach <m>22</m>, and <m>22 \div 12 \approx 1.8</m>, so round up to <m>2</m> years per square. The apple counts reach <m>880</m>, and <m>880 \div 10 = 88</m>, so round up to <m>100</m> apples per square.</p>
+<image width="70%">
+<shortdescription>Scatterplot of apples picked against age of tree, with points that rise steeply and then level off.</shortdescription>
+<description>
+<p>The horizontal axis is age of tree in years, from 0 to 24 with 2 years per square. The vertical axis is apples picked, from 0 to 1000 with 100 apples per square. The points (2, 40), (4, 160), (6, 330), (8, 520), (10, 680), (13, 800), (16, 850), (19, 870), and (22, 880) rise steeply at first and then level off near 850 to 880.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt5-ans-3">
+<diagram dimensions="(520,380)" margins="(60,50,140,18)">
+<coordinates bbox="(-1.2,-80,25.2,1080)">
+<grid-axes hticks="(0,2,24)" hlabels="(0,4,24)" vticks="(0,100,1000)" vlabels="(0,200,1000)" spacings="((0,2,24),(0,100,1000))" h-zero-label="yes">
+<xlabel alignment="se">Age of tree (years)</xlabel>
+<ylabel alignment="ne">Apples picked</ylabel>
+</grid-axes>
+<point p="(2,40)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(4,160)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(6,330)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(8,520)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(10,680)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(13,800)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(16,850)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(19,870)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(22,880)" size="4" fill="#002967" stroke="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Describe the trend in the data. Do the points look like they fall close to a line?</p>
+</statement>
+<answer>
+<p>Older trees produce more apples, but the increase slows down. The count climbs quickly for young trees, then levels off for trees older than about <m>13</m> years. The points bend, so they do not fall close to a single straight line.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

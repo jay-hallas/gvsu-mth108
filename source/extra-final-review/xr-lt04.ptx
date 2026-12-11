@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt4">
+<title>LT4: Distributing and Combining Like Terms</title>
+<introduction>
+<p>On the final, this learning target is one question with three expressions to simplify: one with a single number to distribute, one product of two groups, and one with two groups of three terms. The number in front of a group multiplies every term inside, and its sign comes with it. When two groups are multiplied, multiply each term in the first group by each term in the second.</p>
+</introduction>
+
+<page>
+<!-- LT4: distribute one number -->
+<exercise xml:id="xr108-lt4-distribute">
+<introduction>
+<p>Simplify each expression by distributing and then combining like terms. Show each step.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>12 - 5(x - 3) + 2x</m></p>
+</statement>
+<answer>
+<p>Distribute the <m>-5</m> to both terms. Notice that <m>-5 \cdot (-3) = +15</m>.<md>
+<mrow>12 - 5x + 15 + 2x</mrow>
+</md></p>
+<p>Group and combine the like terms:<md>
+<mrow>-5x + 2x + 12 + 15 = -3x + 27</mrow>
+</md></p>
+<p>Watch for <m>12 - 5 = 7</m> as a first step. The <m>5</m> belongs to the parentheses, so it has to be multiplied before anything is subtracted.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>4(2x + 1) - (6x - 7)</m></p>
+</statement>
+<answer>
+<p>Distribute the <m>4</m>, and distribute the negative sign to both terms in the second group:<md>
+<mrow>8x + 4 - 6x + 7</mrow>
+</md></p>
+<p>Combine the like terms:<md>
+<mrow>8x - 6x + 4 + 7 = 2x + 11</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>-3(x + 4) - 2(5 - x)</m></p>
+</statement>
+<answer>
+<p>Distribute the <m>-3</m> and the <m>-2</m>:<md>
+<mrow>-3x - 12 - 10 + 2x</mrow>
+</md></p>
+<p>Combine the like terms:<md>
+<mrow>-3x + 2x - 12 - 10 = -x - 22</mrow>
+</md></p>
+<p>The <m>-2</m> times <m>-x</m> gives <m>+2x</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT4: multiply two groups -->
+<exercise xml:id="xr108-lt4-products">
+<introduction>
+<p>Multiply and simplify. A box can help you keep track of every product.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>(x + 6)(x - 2)</m></p>
+</statement>
+<answer>
+<p>Multiply each term in the first group by each term in the second:<md>
+<mrow>x^2 - 2x + 6x - 12</mrow>
+</md></p>
+<p>Combine the like terms:<md>
+<mrow>x^2 + 4x - 12</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>(x - 7)(2x + 3)</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \cdot 2x + x \cdot 3 - 7 \cdot 2x - 7 \cdot 3 \amp= 2x^2 + 3x - 14x - 21</mrow>
+<mrow>\amp= 2x^2 - 11x - 21</mrow>
+</md></p>
+<p>Watch for <m>2x^2 - 21</m>, which only multiplies the first terms and the last terms and misses the two middle products.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>(3x - 2)(4x - 5)</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>3x \cdot 4x - 3x \cdot 5 - 2 \cdot 4x + (-2)(-5) \amp= 12x^2 - 15x - 8x + 10</mrow>
+<mrow>\amp= 12x^2 - 23x + 10</mrow>
+</md></p>
+<p>The last product is <m>(-2)(-5) = +10</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT4: two groups of three terms -->
+<exercise xml:id="xr108-lt4-trinomials">
+<introduction>
+<p>Simplify each expression by distributing and then combining like terms. Show each step.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p><m>5(x^2 - 2x + 3) - 2(2x^2 + x - 6)</m></p>
+</statement>
+<answer>
+<p>Distribute the <m>5</m> and the <m>-2</m>:<md>
+<mrow>5x^2 - 10x + 15 - 4x^2 - 2x + 12</mrow>
+</md></p>
+<p>Group and combine the like terms:<md>
+<mrow>5x^2 - 4x^2 - 10x - 2x + 15 + 12 = x^2 - 12x + 27</mrow>
+</md></p>
+<p>The <m>-2</m> multiplies every term in the second group, so <m>-6</m> becomes <m>+12</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>4(x^2 + 3x - 1) - 3(x^2 - x + 5)</m></p>
+</statement>
+<answer>
+<p>Distribute the <m>4</m> and the <m>-3</m>:<md>
+<mrow>4x^2 + 12x - 4 - 3x^2 + 3x - 15</mrow>
+</md></p>
+<p>Combine the like terms:<md>
+<mrow>4x^2 - 3x^2 + 12x + 3x - 4 - 15 = x^2 + 15x - 19</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>-2(3x^2 - 4x + 1) + 7(x^2 - x - 2)</m></p>
+</statement>
+<answer>
+<p>Distribute the <m>-2</m> and the <m>7</m>:<md>
+<mrow>-6x^2 + 8x - 2 + 7x^2 - 7x - 14</mrow>
+</md></p>
+<p>Combine the like terms:<md>
+<mrow>-6x^2 + 7x^2 + 8x - 7x - 2 - 14 = x^2 + x - 16</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT4: error analysis -->
+<exercise xml:id="xr108-lt4-errors">
+<introduction>
+<p>Each simplification below has a mistake.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>A student simplified <m>8 - 3(2x - 5)</m> this way:<md>
+<mrow>8 - 3(2x - 5) = 5(2x - 5) = 10x - 25</mrow>
+</md>Describe the mistake, then simplify the expression correctly.</p>
+</statement>
+<answer>
+<p>The student subtracted <m>8 - 3</m> first. The <m>3</m> is multiplied by the group, and multiplication comes before subtraction. Distribute the <m>-3</m> instead:<md>
+<mrow>8 - 6x + 15 = -6x + 23</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>A student simplified <m>(x - 4)(x + 9)</m> as <m>x^2 - 36</m>. Describe the mistake, then simplify the expression correctly.</p>
+</statement>
+<answer>
+<p>The student only multiplied the first terms and the last terms. There are four products in all:<md>
+<mrow>x^2 + 9x - 4x - 36 = x^2 + 5x - 36</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

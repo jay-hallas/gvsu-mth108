@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt6">
+<title>LT6: Sketching Graphs from a Story</title>
+<introduction>
+<p>On the final, this learning target is one question. You read a short story, sketch a graph of one quantity over time, label each axis, and explain what different pieces of the graph mean. No numbers are needed. Rising means the output is increasing, falling means it is decreasing, flat means it is not changing, and steeper means faster.</p>
+</introduction>
+
+<page>
+<!-- LT6: distance that never returns to zero -->
+<exercise xml:id="xr108-lt6-class">
+<introduction>
+<p>A student leaves the dining hall and walks toward class at a steady pace. Partway there, the student stops to talk with a friend for a few minutes. Then the student realizes class is about to start and jogs the rest of the way at a steady pace. The student stays in class until it ends.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Identify the input and output quantities in this story.</p>
+</statement>
+<answer>
+<p>The input is the time since the student left the dining hall. The output is the student's distance from the dining hall.</p>
+</answer>
+</task>
+
+<task>
+<statement>
+<p>On the axes, sketch the student's distance from the dining hall over time. Label each axis with the quantity it shows.</p>
+<image width="55%">
+<shortdescription>Blank axes with arrows and no labels.</shortdescription>
+<description>
+<p>A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt6-axes-1">
+<diagram dimensions="(420,280)" margins="(30,30,12,12)">
+<coordinates bbox="(0,0,10.8,6.8)">
+<line endpoints="((0,0),(10.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,6.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>The graph starts at zero, rises steadily while the student walks, stays flat while the student talks, rises more steeply while the student jogs, and stays flat during class.</p>
+<image width="60%">
+<shortdescription>A sample graph of distance from the dining hall over time.</shortdescription>
+<description>
+<p>The horizontal axis is labeled Time and the vertical axis is labeled Distance from dining hall. The graph starts at the origin, rises in a straight segment, stays flat for a short time, rises in a steeper straight segment, and then stays flat until the right edge.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt6-ans-1">
+<diagram dimensions="(440,300)" margins="(40,40,12,12)">
+<coordinates bbox="(0,0,10.8,6.8)">
+<line endpoints="((0,0),(10.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,6.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<polygon points="((0,0),(2.5,1.8),(4.5,1.8),(6,5),(10,5))" stroke="#0072CE" thickness="3"/>
+<label anchor="(5.3,-0.5)" alignment="south">Time</label>
+<label anchor="(-0.55,3.3)" alignment="center" rotate="90">Distance from dining hall</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Where does your graph touch the horizontal axis? Explain using the story.</p>
+</statement>
+<answer>
+<p>Only at the very start. The student is at the dining hall when the story begins, and the student never goes back, so the distance is never zero again.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Which piece of your graph is steepest? Which pieces are flat? Explain why using the story.</p>
+</statement>
+<answer>
+<p>The jogging piece is steepest, because the distance changes fastest when the student jogs. The two flat pieces are the time talking with the friend and the time in class, since the student is not moving and the distance is not changing.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT6: a quantity other than distance -->
+<exercise xml:id="xr108-lt6-gas">
+<introduction>
+<p>A family starts a road trip with a full tank of gas and drives on the highway at a steady speed. After a few hours, they stop for lunch. After lunch, they drive again at the same speed until the tank is nearly empty. They stop at a gas station and quickly fill the tank, then drive the rest of the way at the same speed.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Identify the input and output quantities in this story.</p>
+</statement>
+<answer>
+<p>The input is the time since the trip started. The output is the amount of gas in the tank.</p>
+</answer>
+</task>
+
+<task>
+<statement>
+<p>On the axes, sketch the amount of gas in the tank over time. Label each axis with the quantity it shows.</p>
+<image width="55%">
+<shortdescription>Blank axes with arrows and no labels.</shortdescription>
+<description>
+<p>A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt6-axes-2">
+<diagram dimensions="(420,280)" margins="(30,30,12,12)">
+<coordinates bbox="(0,0,10.8,6.8)">
+<line endpoints="((0,0),(10.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,6.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>The graph starts high, falls steadily, stays flat during lunch, falls again with the same steepness until it is close to the horizontal axis, jumps back up to the starting height in a very short time, and then falls with the same steepness as before.</p>
+<image width="60%">
+<shortdescription>A sample graph of the amount of gas in the tank over time.</shortdescription>
+<description>
+<p>The horizontal axis is labeled Time and the vertical axis is labeled Gas in tank. The graph starts high, falls in a straight segment, stays flat, falls again with the same steepness to a low value, rises almost straight up back to the starting height, and then falls again with the same steepness until the right edge.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt6-ans-2">
+<diagram dimensions="(440,300)" margins="(40,40,12,12)">
+<coordinates bbox="(0,0,10.8,6.8)">
+<line endpoints="((0,0),(10.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,6.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<polygon points="((0,6),(3,3.5),(4,3.5),(6.76,1.2),(7.1,6),(10,3.58))" stroke="#0072CE" thickness="3"/>
+<label anchor="(5.3,-0.5)" alignment="south">Time</label>
+<label anchor="(-0.55,3.3)" alignment="center" rotate="90">Gas in tank</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>The three pieces where the family is driving should all have the same steepness. Explain why using the story.</p>
+</statement>
+<answer>
+<p>The family drives at the same steady speed each time, so the car uses gas at the same rate each time. The same rate means the same steepness.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Which piece of your graph is steepest, and what is happening then? Does your graph ever touch the horizontal axis?</p>
+</statement>
+<answer>
+<p>The steepest piece is the fill-up at the gas station, where the amount of gas rises a lot in a very short time. The graph does not touch the horizontal axis, because the tank is nearly empty but never completely empty.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT6: oven temperature -->
+<exercise xml:id="xr108-lt6-oven">
+<introduction>
+<p>An oven starts at room temperature. It is turned on to preheat, and its temperature rises steadily until it reaches <m>375</m> degrees, where it stays. When a tray of cookies goes in, opening the door makes the temperature drop quickly, and then the oven heats back up to <m>375</m> degrees. When the cookies are done, the oven is turned off, and it slowly cools.</p>
+</introduction>
+
+<task>
+<statement>
+<p>On the axes, sketch the temperature of the oven over time. Label each axis with the quantity it shows.</p>
+<image width="55%">
+<shortdescription>Blank axes with arrows and no labels.</shortdescription>
+<description>
+<p>A horizontal axis and a vertical axis that meet at the lower left, each with an arrow. There is no grid, no numbers, and no labels.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt6-axes-3">
+<diagram dimensions="(420,280)" margins="(30,30,12,12)">
+<coordinates bbox="(0,0,10.8,6.8)">
+<line endpoints="((0,0),(10.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,6.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>The horizontal axis is the time since the oven was turned on, and the vertical axis is the temperature of the oven.</p>
+<image width="60%">
+<shortdescription>A sample graph of oven temperature over time.</shortdescription>
+<description>
+<p>The horizontal axis is labeled Time and the vertical axis is labeled Oven temperature. The graph starts a little above the horizontal axis, rises in a straight segment, stays flat at a high level, drops quickly a short way, rises back to the same high level, stays flat again, and then falls more and more gently until the right edge.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt6-ans-3">
+<diagram dimensions="(440,300)" margins="(40,40,12,12)">
+<coordinates bbox="(0,0,10.8,6.8)">
+<line endpoints="((0,0),(10.6,0))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<line endpoints="((0,0),(0,6.6))" arrows="1" thickness="2" stroke="#3E4A59"/>
+<polygon points="((0,1),(2.5,5.5),(6,5.5),(6.25,4.3),(7.2,5.5),(8.3,5.5),(9,4.5),(9.8,3.8),(10.5,3.4))" stroke="#0072CE" thickness="3"/>
+<label anchor="(5.3,-0.5)" alignment="south">Time</label>
+<label anchor="(-0.55,3.3)" alignment="center" rotate="90">Oven temperature</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Where are the flat pieces of your graph, and what is happening during each one?</p>
+</statement>
+<answer>
+<p>There are two flat pieces, both at <m>375</m> degrees: once after preheating and once while the cookies bake. The oven is holding its temperature, so the temperature is not changing.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Your graph falls two times. Which drop should be steeper? Explain using the story.</p>
+</statement>
+<answer>
+<p>The drop when the door opens should be steeper, because the story says the temperature drops quickly. After the oven is turned off, it cools slowly, so that piece of the graph is less steep.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Why does the graph start above the horizontal axis instead of at it?</p>
+</statement>
+<answer>
+<p>A height of zero would mean the oven is at <m>0</m> degrees. The oven starts at room temperature, which is well above zero.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

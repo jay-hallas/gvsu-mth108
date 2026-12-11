@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt15">
+<title>LT15: Setting Up Systems of Equations</title>
+<introduction>
+<p>On the final, this learning target is one question. You read a situation with two unknown amounts, define a variable for each one, and write a system of two equations you could use to find them. You do not need to solve it. Write one equation for each fact you are given, such as a total number of items and a total value. In a Quantity Rate Value table, Quantity times Rate equals Value in each row.</p>
+</introduction>
+
+<page>
+<!-- LT15: count and value -->
+<exercise xml:id="xr108-lt15-tickets">
+<introduction>
+<p>A school play sold <m>340</m> tickets and collected <m>\$2{,}340</m>. Adult tickets cost <m>\$9</m> each and student tickets cost <m>\$5</m> each.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Define your variables.</p>
+</statement>
+<answer>
+<p>Let <m>x</m> be the number of adult tickets sold and <m>y</m> the number of student tickets sold.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Write a system of equations you could use to find how many of each kind of ticket were sold.</p>
+</statement>
+<answer>
+<p>One equation counts the tickets and the other adds up the money:<md>
+<mrow>x + y \amp= 340</mrow>
+<mrow>9x + 5y \amp= 2340</mrow>
+</md></p>
+<p>Watch for <m>9 + 5 = 2340</m> or <m>x + y = 2340</m>. The prices multiply the numbers of tickets, and the total number of tickets is <m>340</m>, not the total money.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>The play sold <m>160</m> adult tickets and <m>180</m> student tickets. Show that these numbers work in both of your equations.</p>
+</statement>
+<answer>
+<p><m>160 + 180 = 340</m> and <m>9(160) + 5(180) = 1440 + 900 = 2340</m>. Both equations are true.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT15: coins -->
+<exercise xml:id="xr108-lt15-coins">
+<introduction>
+<p>A jar holds <m>64</m> coins, all dimes and quarters. The coins are worth <m>\$10.60</m> in all. Define your variables and write a system of equations you could use to find how many of each kind of coin are in the jar.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Variables and system:</p>
+</statement>
+<answer>
+<p>Let <m>x</m> be the number of dimes and <m>y</m> the number of quarters.<md>
+<mrow>x + y \amp= 64</mrow>
+<mrow>0.10x + 0.25y \amp= 10.60</mrow>
+</md></p>
+<p>A dime is worth <m>\$0.10</m> and a quarter is worth <m>\$0.25</m>. As a check, <m>36</m> dimes and <m>28</m> quarters work: <m>36 + 28 = 64</m> and <m>3.60 + 7.00 = 10.60</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT15: weight instead of money -->
+<exercise xml:id="xr108-lt15-boxes">
+<introduction>
+<p>A delivery truck carries <m>45</m> boxes with a total weight of <m>900</m> pounds. Each small box weighs <m>12</m> pounds and each large box weighs <m>30</m> pounds. Define your variables and write a system of equations you could use to find how many boxes of each size are on the truck.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Variables and system:</p>
+</statement>
+<answer>
+<p>Let <m>x</m> be the number of small boxes and <m>y</m> the number of large boxes.<md>
+<mrow>x + y \amp= 45</mrow>
+<mrow>12x + 30y \amp= 900</mrow>
+</md></p>
+<p>The second equation adds up weight instead of money, but it works the same way. As a check, <m>25</m> small boxes and <m>20</m> large boxes work: <m>25 + 20 = 45</m> and <m>300 + 600 = 900</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT15: Quantity Rate Value table -->
+<exercise xml:id="xr108-lt15-coffee">
+<introduction>
+<p>A coffee cart sold <m>120</m> drinks one morning and collected <m>\$462</m>. Drip coffee costs <m>\$2.50</m> and a latte costs <m>\$4.75</m>. Let <m>x</m> be the number of drip coffees and <m>y</m> the number of lattes.</p>
+</introduction>
+
+<task>
+<statement>
+<p>Complete the Quantity Rate Value table.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col width="25%"/>
+<col width="25%"/>
+<col width="25%"/>
+<col width="25%"/>
+<row header="yes" bottom="minor">
+<cell right="minor"/>
+<cell right="minor">Quantity</cell>
+<cell right="minor">Rate (dollars each)</cell>
+<cell>Value (dollars)</cell>
+</row>
+<row>
+<cell right="minor">Drip coffee</cell>
+<cell right="minor"><m>\rule{0pt}{0.35in}</m></cell>
+<cell right="minor"><m>\rule{0pt}{0.35in}</m></cell>
+<cell><m>\rule{0pt}{0.35in}</m></cell>
+</row>
+<row>
+<cell right="minor">Latte</cell>
+<cell right="minor"><m>\rule{0pt}{0.35in}</m></cell>
+<cell right="minor"><m>\rule{0pt}{0.35in}</m></cell>
+<cell><m>\rule{0pt}{0.35in}</m></cell>
+</row>
+<row>
+<cell right="minor">Total</cell>
+<cell right="minor"><m>\rule{0pt}{0.35in}</m></cell>
+<cell right="minor"/>
+<cell><m>\rule{0pt}{0.35in}</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor"/>
+<cell right="minor">Quantity</cell>
+<cell right="minor">Rate (dollars each)</cell>
+<cell>Value (dollars)</cell>
+</row>
+<row>
+<cell right="minor">Drip coffee</cell>
+<cell right="minor"><m>x</m></cell>
+<cell right="minor"><m>2.50</m></cell>
+<cell><m>2.5x</m></cell>
+</row>
+<row>
+<cell right="minor">Latte</cell>
+<cell right="minor"><m>y</m></cell>
+<cell right="minor"><m>4.75</m></cell>
+<cell><m>4.75y</m></cell>
+</row>
+<row>
+<cell right="minor">Total</cell>
+<cell right="minor"><m>120</m></cell>
+<cell right="minor"/>
+<cell><m>462</m></cell>
+</row>
+</tabular>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Use the table to write a system of equations.</p>
+</statement>
+<answer>
+<p>The Quantity column gives one equation and the Value column gives the other:<md>
+<mrow>x + y \amp= 120</mrow>
+<mrow>2.5x + 4.75y \amp= 462</mrow>
+</md></p>
+<p>As a check, <m>48</m> drip coffees and <m>72</m> lattes work: <m>48 + 72 = 120</m> and <m>120 + 342 = 462</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT15: comparing two plans -->
+<exercise xml:id="xr108-lt15-gyms">
+<introduction>
+<p>One gym charges <m>\$40</m> to join plus <m>\$25</m> per month. Another gym charges <m>\$10</m> to join plus <m>\$31</m> per month. Let <m>x</m> be the number of months and <m>y</m> the total cost, in dollars.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Write a system of equations, one for each gym.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>y \amp= 25x + 40</mrow>
+<mrow>y \amp= 31x + 10</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>After how many months do the two gyms cost the same amount? What is that cost?</p>
+</statement>
+<answer>
+<p>Set the two costs equal and solve:<md>
+<mrow>25x + 40 \amp= 31x + 10</mrow>
+<mrow>40 \amp= 6x + 10</mrow>
+<mrow>30 \amp= 6x</mrow>
+<mrow>5 \amp= x</mrow>
+</md></p>
+<p>After <m>5</m> months, both gyms cost <m>25(5) + 40 = \$165</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

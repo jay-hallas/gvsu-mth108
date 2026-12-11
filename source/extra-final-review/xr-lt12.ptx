@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt12">
+<title>LT12: Linear Situations in Context</title>
+<introduction>
+<p>On the final, this learning target is one question about a situation with a starting amount and a steady rate. You write the equation, give the slope with units, explain the vertical intercept, find the output for a given input and explain what it means, find the input for a given output, and decide which inputs make sense. Given an input, substitute it and compute. Given an output, set the equation equal to it and solve.</p>
+</introduction>
+
+<page>
+<!-- LT12: a decreasing situation -->
+<exercise xml:id="xr108-lt12-gift-card">
+<introduction>
+<p>A gift card for a smoothie shop starts with <m>\$60</m> on it. Each smoothie costs <m>\$4.50</m>, and the cost is taken off the card. Let <m>x</m> be the number of smoothies bought with the card and <m>y</m> the amount left on the card, in dollars.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Write an equation for <m>y</m> in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p><m>y = -4.5x + 60</m>, which can also be written <m>y = 60 - 4.5x</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>What is the slope, including units? Explain what it means in this situation.</p>
+</statement>
+<answer>
+<p>The slope is <m>-4.50</m> dollars per smoothie. Each smoothie bought lowers the amount on the card by <m>\$4.50</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What is the vertical intercept? Explain what it means in this situation.</p>
+</statement>
+<answer>
+<p>The vertical intercept is <m>(0, 60)</m>. Before any smoothies are bought, the card has <m>\$60</m> on it.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>y</m> when <m>x = 8</m>. What does your answer mean in this situation?</p>
+</statement>
+<answer>
+<p><m>y = 60 - 4.5(8) = 60 - 36 = 24</m>. After buying <m>8</m> smoothies, there is <m>\$24</m> left on the card.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>After some smoothies, the card has <m>\$15</m> left. How many smoothies have been bought?</p>
+</statement>
+<answer>
+<p><md>
+<mrow>60 - 4.5x \amp= 15</mrow>
+<mrow>-4.5x \amp= -45</mrow>
+<mrow>x \amp= 10</mrow>
+</md></p>
+<p><m>10</m> smoothies have been bought.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>What values of <m>x</m> make sense in this situation? Explain.</p>
+</statement>
+<answer>
+<p>The number of smoothies has to be a whole number, and the card cannot go below <m>\$0</m>. Setting <m>y = 0</m> gives <m>x = \frac{60}{4.5} \approx 13.3</m>. After <m>13</m> smoothies, the card has <m>60 - 58.50 = \$1.50</m> left, which is not enough for another one. So <m>x</m> can be any whole number from <m>0</m> to <m>13</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: an increasing situation -->
+<exercise xml:id="xr108-lt12-climbing">
+<introduction>
+<p>A climbing gym charges a <m>\$30</m> membership fee for the season plus <m>\$6</m> for each visit. Let <m>x</m> be the number of visits and <m>y</m> the total cost for the season, in dollars.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Write an equation for <m>y</m> in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p><m>y = 6x + 30</m></p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>What is the slope, including units? What is the vertical intercept? Explain what each one means.</p>
+</statement>
+<answer>
+<p>The slope is <m>6</m> dollars per visit: each visit adds <m>\$6</m> to the total cost.</p>
+<p>The vertical intercept is <m>(0, 30)</m>: a member who never visits still pays the <m>\$30</m> fee.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>y</m> when <m>x = 9</m>. What does your answer mean?</p>
+</statement>
+<answer>
+<p><m>y = 6(9) + 30 = 84</m>. A member who visits <m>9</m> times pays <m>\$84</m> for the season.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>One member paid <m>\$108</m> for the season. How many times did they visit?</p>
+</statement>
+<answer>
+<p><md>
+<mrow>6x + 30 \amp= 108</mrow>
+<mrow>6x \amp= 78</mrow>
+<mrow>x \amp= 13</mrow>
+</md></p>
+<p>The member visited <m>13</m> times.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Another member has <m>\$70</m> to spend on the gym this season. What values of <m>x</m> make sense for this member? Explain.</p>
+</statement>
+<answer>
+<p>Setting <m>6x + 30 = 70</m> gives <m>x = \frac{40}{6} \approx 6.7</m>. Visits must be whole numbers, and <m>7</m> visits would cost <m>\$72</m>, which is too much. So <m>x</m> can be any whole number from <m>0</m> to <m>6</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: inputs that do not have to be whole numbers -->
+<exercise xml:id="xr108-lt12-truck">
+<introduction>
+<p>A moving truck rents for <m>\$29.95</m> plus <m>\$0.79</m> per mile driven. Let <m>x</m> be the number of miles driven and <m>y</m> the total rental cost, in dollars.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Write an equation for <m>y</m> in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p><m>y = 0.79x + 29.95</m></p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the cost of renting the truck for a <m>64</m>-mile move.</p>
+</statement>
+<answer>
+<p><m>y = 0.79(64) + 29.95 = 50.56 + 29.95 = 80.51</m>. The rental costs <m>\$80.51</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>A renter can spend at most <m>\$100</m>. How many miles can they drive? What values of <m>x</m> make sense for this renter?</p>
+</statement>
+<answer>
+<p><md>
+<mrow>0.79x + 29.95 \amp= 100</mrow>
+<mrow>0.79x \amp= 70.05</mrow>
+<mrow>x \amp\approx 88.7</mrow>
+</md></p>
+<p>Miles do not have to be whole numbers, so any distance from <m>0</m> miles up to about <m>88.7</m> miles makes sense. This is different from the smoothies and the climbing visits, which had to be whole numbers.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

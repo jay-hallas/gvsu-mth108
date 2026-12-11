@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt7">
+<title>LT7: Reading Graphs</title>
+<introduction>
+<p>On the final, this learning target is one question about a graph of a quantity over time. You tell when the quantity is not changing and why, describe what is happening on an interval and how fast, with units, and compare two pieces of the graph. Rate of change is the change in output divided by the change in input, in output units per input unit.</p>
+</introduction>
+
+<page>
+<!-- LT7: elevator height -->
+<exercise xml:id="xr108-lt7-elevator">
+<introduction>
+<p>The graph shows the height of an elevator above the lobby floor, in feet. The input is time, in seconds after the elevator leaves the lobby.</p>
+<image width="75%">
+<shortdescription>A graph of elevator height over 70 seconds with two rises, two flat pieces, and one long drop.</shortdescription>
+<description>
+<p>The horizontal axis is time in seconds, from 0 to 70. The vertical axis is height in feet, from 0 to 120. Straight segments connect (0, 0), (10, 40), (25, 40), (35, 100), (50, 100), and (70, 0).</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt7-elevator">
+<diagram dimensions="(540,340)" margins="(60,50,140,18)">
+<coordinates bbox="(-3.5,-9.6,73.5,129.6)">
+<grid-axes hticks="(0,5,70)" hlabels="(0,10,70)" vticks="(0,10,120)" vlabels="(0,20,120)" spacings="((0,5,70),(0,10,120))" h-zero-label="yes">
+<xlabel alignment="se">Time (seconds)</xlabel>
+<ylabel alignment="ne">Height (feet)</ylabel>
+</grid-axes>
+<polygon points="((0,0),(10,40),(25,40),(35,100),(50,100),(70,0))" stroke="#0072CE" thickness="3"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>During which seconds is the height of the elevator not changing? What could explain that?</p>
+</statement>
+<answer>
+<p>From <m>10</m> to <m>25</m> seconds and from <m>35</m> to <m>50</m> seconds. The elevator is stopped at a floor, at <m>40</m> feet and then at <m>100</m> feet, so people can get on and off.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>What is happening from second <m>50</m> to second <m>70</m>? How fast is the height changing during that time? Include units.</p>
+</statement>
+<answer>
+<p>The elevator goes down from <m>100</m> feet back to the lobby. The height changes by <m>0 - 100 = -100</m> feet in <m>20</m> seconds:<md>
+<mrow>\frac{-100 \text{ feet}}{20 \text{ seconds}} = -5 \text{ feet per second}</mrow>
+</md></p>
+<p>The elevator goes down <m>5</m> feet each second.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>The height of the elevator rises two times. Which rise happened faster? Explain using the graph.</p>
+</statement>
+<answer>
+<p>The first rise goes up <m>40</m> feet in <m>10</m> seconds, which is <m>4</m> feet per second. The second rise goes up <m>100 - 40 = 60</m> feet in <m>35 - 25 = 10</m> seconds, which is <m>6</m> feet per second. The second rise is faster, and its piece of the graph is steeper.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>How high is the elevator <m>30</m> seconds after it leaves the lobby?</p>
+</statement>
+<answer>
+<p>At <m>30</m> seconds the elevator is halfway through the second rise, which goes from <m>40</m> to <m>100</m> feet. It is at <m>70</m> feet.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: aquarium water depth -->
+<exercise xml:id="xr108-lt7-aquarium">
+<introduction>
+<p>The graph shows the depth of the water in an aquarium, in inches, while it is cleaned. The input is time, in minutes after the cleaning starts.</p>
+<image width="75%">
+<shortdescription>A graph of water depth over 36 minutes that falls, stays flat, rises twice with a short flat piece between, and then stays flat.</shortdescription>
+<description>
+<p>The horizontal axis is time in minutes, from 0 to 36. The vertical axis is depth in inches, from 0 to 20. Straight segments connect (0, 18), (8, 6), (20, 6), (28, 14), (30, 14), (32, 18), and (36, 18).</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt7-aquarium">
+<diagram dimensions="(540,340)" margins="(60,50,140,18)">
+<coordinates bbox="(-1.8,-1.6,37.8,21.6)">
+<grid-axes hticks="(0,2,36)" hlabels="(0,4,36)" vticks="(0,2,20)" vlabels="(0,4,20)" spacings="((0,2,36),(0,2,20))" h-zero-label="yes">
+<xlabel alignment="se">Time (minutes)</xlabel>
+<ylabel alignment="ne">Depth (inches)</ylabel>
+</grid-axes>
+<polygon points="((0,18),(8,6),(20,6),(28,14),(30,14),(32,18),(36,18))" stroke="#0072CE" thickness="3"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>What is happening from minute <m>0</m> to minute <m>8</m>? How fast is the depth changing during that time? Include units.</p>
+</statement>
+<answer>
+<p>Water is being drained out of the aquarium. The depth drops from <m>18</m> inches to <m>6</m> inches, a change of <m>-12</m> inches in <m>8</m> minutes:<md>
+<mrow>\frac{-12 \text{ inches}}{8 \text{ minutes}} = -1.5 \text{ inches per minute}</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>During which minutes is the depth not changing? What could explain the longest of these times?</p>
+</statement>
+<answer>
+<p>From <m>8</m> to <m>20</m> minutes, from <m>28</m> to <m>30</m> minutes, and from <m>32</m> to <m>36</m> minutes. The longest is from <m>8</m> to <m>20</m> minutes, when the water is low and no water is being added or removed. That could be when the glass and the gravel are being scrubbed.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>The depth rises two times. Which rise happened faster? Explain using the graph.</p>
+</statement>
+<answer>
+<p>The first rise goes from <m>6</m> to <m>14</m> inches in <m>8</m> minutes, which is <m>1</m> inch per minute. The second rise goes from <m>14</m> to <m>18</m> inches in <m>2</m> minutes, which is <m>2</m> inches per minute. The second rise is faster, even though it adds less water in all.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What was the depth of the water <m>4</m> minutes after the cleaning started?</p>
+</statement>
+<answer>
+<p>The depth drops <m>1.5</m> inches each minute, so after <m>4</m> minutes it is <m>18 - 4(1.5) = 12</m> inches. You can also read this from the graph, since <m>4</m> minutes is halfway between <m>0</m> and <m>8</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

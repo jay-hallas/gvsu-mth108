@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Extra final exam review: one worksheet per learning target on the final.
+     Every problem here is new; none are taken from the final exam versions. -->
+<chapter xml:id="xr108-final-review" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Extra Final Exam Review</title>
+
+<introduction>
+<p>This review gives you more practice for every learning target on the final exam. Each section below matches one question on the final, and the problems in each section are the same kinds of problems you will see on the exam, with new numbers and new situations.</p>
+<p>Try each problem on paper before you open its answer. The answers show the work, so if yours does not match, compare your steps to find where they went a different way.</p>
+<p>You may use a calculator and your notes on the final, and a reference sheet is on the last page of the exam. Your work from this review makes a good set of notes to bring.</p>
+</introduction>
+
+<xi:include href="./xr-lt01.ptx"/>
+<xi:include href="./xr-lt02.ptx"/>
+<xi:include href="./xr-lt03.ptx"/>
+<xi:include href="./xr-lt04.ptx"/>
+<xi:include href="./xr-lt05.ptx"/>
+<xi:include href="./xr-lt06.ptx"/>
+<xi:include href="./xr-lt07.ptx"/>
+<xi:include href="./xr-lt08.ptx"/>
+<xi:include href="./xr-lt09.ptx"/>
+<xi:include href="./xr-lt10.ptx"/>
+<xi:include href="./xr-lt12.ptx"/>
+<xi:include href="./xr-lt13.ptx"/>
+<xi:include href="./xr-lt15.ptx"/>
+
+</chapter>

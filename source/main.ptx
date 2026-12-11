@@ -89,6 +89,9 @@
     <!-- ========== Midterm Review ========== -->
     <xi:include href="./lt-practice-quiz/midterm-review.ptx"/>
 
+    <!-- ========== Extra Final Exam Review ========== -->
+    <xi:include href="./extra-final-review/extra-final-review.ptx"/>
+
     <!-- ========== In-Class Activities ========== -->
     <chapter xml:id="activities">
       <title>In-Class Activities</title>

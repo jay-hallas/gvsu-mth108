@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt9">
+<title>LT9: Meaning of Slope</title>
+<introduction>
+<p>On the final, this learning target is one question with two proportional situations. For each, you identify the slope and its units and explain in a complete sentence what the slope means. In one of them you first write the equation from a sentence. The slope is the unit rate: the amount the output changes for each <m>1</m> unit of input, with units of output per input. A good meaning sentence names both quantities, the number, and the units.</p>
+</introduction>
+
+<page>
+<!-- LT9: slope from an equation -->
+<exercise xml:id="xr108-lt9-equations">
+<introduction>
+<p>Each equation below describes a proportional relationship. Identify the slope and its units, and explain in a complete sentence what the slope means in the situation.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>W = 8.34x</m>, where <m>W</m> is the weight, in pounds, of <m>x</m> gallons of water.</p>
+</statement>
+<answer>
+<p>Slope: <m>8.34</m>. Units: pounds per gallon.</p>
+<p>Meaning: Each gallon of water weighs <m>8.34</m> pounds, so every additional gallon adds <m>8.34</m> pounds to the total weight.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>y = 0.62x</m>, where <m>y</m> is a distance in miles and <m>x</m> is the same distance in kilometers.</p>
+</statement>
+<answer>
+<p>Slope: <m>0.62</m>. Units: miles per kilometer.</p>
+<p>Meaning: Each kilometer is <m>0.62</m> miles, so the distance in miles goes up by <m>0.62</m> for each additional kilometer.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>T = 0.15x</m>, where <m>T</m> is the tip, in dollars, left on a restaurant bill of <m>x</m> dollars.</p>
+</statement>
+<answer>
+<p>Slope: <m>0.15</m>. Units: dollars of tip per dollar of the bill.</p>
+<p>Meaning: For each dollar on the bill, the tip is <m>\$0.15</m>, which is a <m>15\%</m> tip.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>For <m>W = 8.34x</m> above, a student wrote: <q>The slope means the water weighs <m>8.34</m> pounds.</q> What is missing from this sentence?</p>
+</statement>
+<answer>
+<p>The sentence leaves out the <q>per gallon.</q> The slope is a rate, so it has to say how much the weight changes for each gallon, not just a weight.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT9: write the equation from a sentence -->
+<exercise xml:id="xr108-lt9-sentences">
+<introduction>
+<p>Each situation below describes a proportional relationship. Write the equation, identify the slope and its units, and explain in a complete sentence what the slope means.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>A garden hose fills a <m>45</m>-gallon tank in <m>9</m> minutes, at a steady rate. Write an equation for the amount of water <m>A</m>, in gallons, in the tank <m>x</m> minutes after the hose is turned on.</p>
+</statement>
+<answer>
+<p>The rate is <m>\frac{45}{9} = 5</m> gallons per minute, so <m>A = 5x</m>.</p>
+<p>Slope: <m>5</m>. Units: gallons per minute.</p>
+<p>Meaning: The hose adds <m>5</m> gallons of water to the tank each minute.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>A cyclist rides <m>39</m> miles in <m>2.5</m> hours at a steady pace. Write an equation for the distance <m>D</m>, in miles, the cyclist has ridden <m>x</m> hours after starting.</p>
+</statement>
+<answer>
+<p>The rate is <m>\frac{39}{2.5} = 15.6</m> miles per hour, so <m>D = 15.6x</m>.</p>
+<p>Slope: <m>15.6</m>. Units: miles per hour.</p>
+<p>Meaning: The cyclist rides <m>15.6</m> miles each hour.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>A bakery uses <m>18</m> pounds of flour to make <m>40</m> loaves of bread. Write an equation for the amount of flour <m>F</m>, in pounds, needed for <m>x</m> loaves.</p>
+</statement>
+<answer>
+<p>The rate is <m>\frac{18}{40} = 0.45</m> pounds per loaf, so <m>F = 0.45x</m>.</p>
+<p>Slope: <m>0.45</m>. Units: pounds of flour per loaf.</p>
+<p>Meaning: Each loaf of bread uses <m>0.45</m> pounds of flour.</p>
+<p>Dividing the other way, <m>\frac{40}{18}</m>, gives loaves per pound, which is not the slope here. The slope is always output per input.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT9: comparing two rates -->
+<exercise xml:id="xr108-lt9-compare">
+<introduction>
+<p>A second hose fills a <m>28</m>-gallon tank in <m>7</m> minutes. Compare it with the hose above, which adds <m>5</m> gallons per minute.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>What is the slope for the second hose? Which hose fills a tank faster?</p>
+</statement>
+<answer>
+<p>The second hose adds <m>\frac{28}{7} = 4</m> gallons per minute. The first hose is faster, since <m>5</m> gallons per minute is more than <m>4</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>How long would each hose take to fill a <m>60</m>-gallon tank?</p>
+</statement>
+<answer>
+<p>First hose: <m>5x = 60</m>, so <m>x = 12</m> minutes. Second hose: <m>4x = 60</m>, so <m>x = 15</m> minutes.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

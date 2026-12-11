@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt2">
+<title>LT2: Visual Patterns</title>
+<introduction>
+<p>On the final, this learning target is one question about a tile pattern. You describe how the pattern grows, draw the next case, find the number of tiles in a later case, and work backward to find which case has a given number of tiles. In each pattern, look for the part that stays the same and the part that grows.</p>
+</introduction>
+
+<page>
+<!-- LT2: corner pattern, grows by 2 -->
+<exercise xml:id="xr108-lt2-corner">
+<introduction>
+<p>The first three cases of a tile pattern are shown below. In each case, the square of four dark tiles in the corner stays the same.</p>
+<image width="85%">
+<shortdescription>Three cases of a tile pattern shaped like the letter L, with a square of four dark tiles in the corner and two light arms that grow.</shortdescription>
+<description>
+<p>Each case has a square of four dark tiles in the lower left corner. A row of light tiles extends to the right from the bottom of the square, and a column of light tiles extends up from the left side of the square. In Case 1 each arm has 1 light tile, for 6 tiles. In Case 2 each arm has 2 light tiles, for 8 tiles. In Case 3 each arm has 3 light tiles, for 10 tiles.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt2-corner">
+<diagram dimensions="(560,220)" margins="5">
+<coordinates bbox="(-0.7,-1.6,15.7,4.6)">
+<rectangle lower-left="(-0.45,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(0.55,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(0.55,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(1.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(-0.45,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(1,-1.05)" alignment="center"><m>\text{Case 1}</m></label>
+<rectangle lower-left="(4.05,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(5.05,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(4.05,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(5.05,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(6.05,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(4.05,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(7.05,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(4.05,2.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(6,-1.05)" alignment="center"><m>\text{Case 2}</m></label>
+<rectangle lower-left="(9.55,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(10.55,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(9.55,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(10.55,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(11.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(9.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(12.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(9.55,2.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(13.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(9.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(12,-1.05)" alignment="center"><m>\text{Case 3}</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>How does the number of tiles change from one case to the next? Describe where the new tiles appear in the picture.</p>
+</statement>
+<answer>
+<p>Each case has <m>2</m> more tiles than the case before it. One new tile is added to the end of the arm along the bottom, and one new tile is added to the top of the arm going up. The counts are <m>6</m>, <m>8</m>, and <m>10</m>.</p>
+</answer>
+</task>
+
+<task workspace="2in">
+<statement>
+<p>Draw Case 4.</p>
+</statement>
+<answer>
+<p>Case 4 has the square of four dark tiles with <m>4</m> light tiles going to the right and <m>4</m> light tiles going up, for <m>4 + 4 + 4 = 12</m> tiles.</p>
+<image width="30%">
+<shortdescription>Case 4 of the corner pattern.</shortdescription>
+<description>
+<p>A square of four dark tiles in the lower left corner, with a row of 4 light tiles extending to the right from the bottom of the square and a column of 4 light tiles extending up from the left side of the square.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt2-corner-4">
+<diagram dimensions="(220,250)" margins="5">
+<coordinates bbox="(-0.7,-1.6,5.7,5.6)">
+<rectangle lower-left="(-0.45,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(0.55,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(0.55,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(1.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(-0.45,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(2.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(-0.45,2.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(3.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(-0.45,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(4.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(-0.45,4.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(2.5,-1.05)" alignment="center"><m>\text{Case 4}</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>How many tiles are in Case 10? Explain how you know without drawing it.</p>
+</statement>
+<answer>
+<p>In Case 10, each arm has <m>10</m> light tiles, and the dark square has <m>4</m> tiles, so there are<md>
+<mrow>4 + 2(10) = 24 \text{ tiles.}</mrow>
+</md></p>
+<p>Another way: Case 3 has <m>10</m> tiles, and getting to Case 10 takes <m>7</m> more steps of <m>2</m> tiles, so <m>10 + 7(2) = 24</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Which case has <m>50</m> tiles? Show how you found it.</p>
+</statement>
+<answer>
+<p>Take away the four dark tiles: <m>50 - 4 = 46</m> light tiles are left. They are split evenly between the two arms, so each arm has <m>46 \div 2 = 23</m> tiles. That is Case <m>23</m>.</p>
+<p>Check: <m>4 + 2(23) = 4 + 46 = 50</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Describe in words how to find the number of tiles in any case of this pattern.</p>
+</statement>
+<answer>
+<p>Double the case number and add <m>4</m>. The doubled case number counts the light tiles in the two arms, and the <m>4</m> counts the dark square.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT2: E pattern, grows by 3 -->
+<exercise xml:id="xr108-lt2-e">
+<introduction>
+<p>The first three cases of a different tile pattern are shown below. In each case, the column of five dark tiles on the left stays the same.</p>
+<image width="80%">
+<shortdescription>Three cases of a tile pattern shaped like the letter E, with a column of five dark tiles and three light arms that grow to the right.</shortdescription>
+<description>
+<p>Each case has a column of five dark tiles. Light arms extend to the right from the top, middle, and bottom dark tiles. In Case 1 each arm has 1 light tile, for 8 tiles. In Case 2 each arm has 2 light tiles, for 11 tiles. In Case 3 each arm has 3 light tiles, for 14 tiles.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt2-e">
+<diagram dimensions="(500,250)" margins="5">
+<coordinates bbox="(-0.7,-1.6,12.7,4.6)">
+<rectangle lower-left="(-0.45,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,1.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,2.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,3.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(0.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(0.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(0.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(0.5,-1.05)" alignment="center"><m>\text{Case 1}</m></label>
+<rectangle lower-left="(3.55,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(3.55,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(3.55,1.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(3.55,2.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(3.55,3.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(4.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(4.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(4.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(5.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(5.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(5.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(5,-1.05)" alignment="center"><m>\text{Case 2}</m></label>
+<rectangle lower-left="(8.55,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(8.55,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(8.55,1.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(8.55,2.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(8.55,3.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(9.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(9.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(9.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(10.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(10.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(10.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(11.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(11.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(11.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(10.5,-1.05)" alignment="center"><m>\text{Case 3}</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>How does the number of tiles change from one case to the next? Describe where the new tiles appear in the picture.</p>
+</statement>
+<answer>
+<p>Each case has <m>3</m> more tiles than the case before it. One new tile is added to the end of each of the three arms: the top arm, the middle arm, and the bottom arm. The counts are <m>8</m>, <m>11</m>, and <m>14</m>.</p>
+</answer>
+</task>
+
+<task workspace="2in">
+<statement>
+<p>Draw Case 4.</p>
+</statement>
+<answer>
+<p>Case 4 has the column of five dark tiles with three arms of <m>4</m> light tiles each, for <m>5 + 3(4) = 17</m> tiles.</p>
+<image width="25%">
+<shortdescription>Case 4 of the E pattern.</shortdescription>
+<description>
+<p>A column of five dark tiles with three arms of 4 light tiles each, extending to the right from the top, middle, and bottom dark tiles.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt2-e-4">
+<diagram dimensions="(200,250)" margins="5">
+<coordinates bbox="(-0.7,-1.6,4.7,4.6)">
+<rectangle lower-left="(-0.45,-0.45)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,0.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,1.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,2.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(-0.45,3.55)" dimensions="(0.9,0.9)" fill="darkslateblue" stroke="black"/>
+<rectangle lower-left="(0.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(0.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(0.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(1.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(1.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(1.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(2.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(2.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(2.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(3.55,-0.45)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(3.55,1.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<rectangle lower-left="(3.55,3.55)" dimensions="(0.9,0.9)" fill="cornflowerblue" stroke="black"/>
+<label anchor="(2,-1.05)" alignment="center"><m>\text{Case 4}</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>How many tiles are in Case 10? Explain how you know without drawing it.</p>
+</statement>
+<answer>
+<p>In Case 10, each of the three arms has <m>10</m> light tiles, and the dark column has <m>5</m> tiles, so there are<md>
+<mrow>5 + 3(10) = 35 \text{ tiles.}</mrow>
+</md></p>
+<p>Watch for <m>3(10) = 30</m>, which forgets the dark column.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Which case has <m>65</m> tiles? Show how you found it.</p>
+</statement>
+<answer>
+<p>Take away the five dark tiles: <m>65 - 5 = 60</m> light tiles. They are split evenly among three arms, so each arm has <m>60 \div 3 = 20</m> tiles. That is Case <m>20</m>.</p>
+<p>Check: <m>5 + 3(20) = 65</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Is there a case with exactly <m>40</m> tiles? Explain.</p>
+</statement>
+<answer>
+<p>No. Taking away the five dark tiles leaves <m>35</m> light tiles, and <m>35</m> cannot be split evenly into three arms, since <m>35 \div 3</m> is not a whole number. Case 11 has <m>5 + 33 = 38</m> tiles and Case 12 has <m>5 + 36 = 41</m> tiles, so the pattern skips over <m>40</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

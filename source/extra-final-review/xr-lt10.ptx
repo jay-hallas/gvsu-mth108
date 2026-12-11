@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt10">
+<title>LT10: Linear Relationships in Graphs, Tables, and Words</title>
+<introduction>
+<p>On the final, this learning target is one question with three linear relationships: one given by a graph, one by a table, and one in words. For each, you find the slope and the <m>y</m>-intercept, explain how you know, and write an equation in the form <m>y = mx + b</m>. If a table does not include <m>x = 0</m>, use the slope to work back to it.</p>
+</introduction>
+
+<page>
+<!-- LT10: from graphs -->
+<exercise xml:id="xr108-lt10-graphs">
+<introduction>
+<p>For each graph, find the slope and the <m>y</m>-intercept, and explain how you know. Then write an equation in the form <m>y = mx + b</m>.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<image width="45%">
+<shortdescription>A line rising from left to right through the marked points (0, negative 3) and (2, 2).</shortdescription>
+<description>
+<p>A coordinate grid from negative 6 to 6 on both axes. A straight line rises from left to right. The points (0, negative 3) and (2, 2) are marked on the line.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt10-graph-a">
+<diagram dimensions="(340,340)" margins="(10,10,22,22)">
+<coordinates bbox="(-6.5,-6.5,6.5,6.5)">
+<grid-axes spacings="((-6,1,6),(-6,1,6))" hlabels="(-6,2,6)" vlabels="(-6,2,6)">
+<xlabel>x</xlabel>
+<ylabel>y</ylabel>
+</grid-axes>
+<line endpoints="((-1.2,-6),(3.6,6))" stroke="#0072CE" thickness="3" arrows="2"/>
+<point p="(0,-3)" size="4" fill="#002967"/>
+<point p="(2,2)" size="4" fill="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>The line crosses the <m>y</m>-axis at <m>(0, -3)</m>, so <m>b = -3</m>.</p>
+<p>From <m>(0, -3)</m> to <m>(2, 2)</m>, the line goes up <m>5</m> and over <m>2</m>:<md>
+<mrow>m = \frac{2 - (-3)}{2 - 0} = \frac{5}{2}</mrow>
+</md></p>
+<p>The equation is <m>y = \frac{5}{2}x - 3</m>, or <m>y = 2.5x - 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<image width="45%">
+<shortdescription>A line falling from left to right through the marked points (0, 4) and (3, 2).</shortdescription>
+<description>
+<p>A coordinate grid from negative 6 to 6 on both axes. A straight line falls from left to right. The points (0, 4) and (3, 2) are marked on the line, and the line crosses the horizontal axis at (6, 0).</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt10-graph-b">
+<diagram dimensions="(340,340)" margins="(10,10,22,22)">
+<coordinates bbox="(-6.5,-6.5,6.5,6.5)">
+<grid-axes spacings="((-6,1,6),(-6,1,6))" hlabels="(-6,2,6)" vlabels="(-6,2,6)">
+<xlabel>x</xlabel>
+<ylabel>y</ylabel>
+</grid-axes>
+<line endpoints="((-3,6),(6,0))" stroke="#0072CE" thickness="3" arrows="2"/>
+<point p="(0,4)" size="4" fill="#002967"/>
+<point p="(3,2)" size="4" fill="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</statement>
+<answer>
+<p>The line crosses the <m>y</m>-axis at <m>(0, 4)</m>, so <m>b = 4</m>.</p>
+<p>From <m>(0, 4)</m> to <m>(3, 2)</m>, the line goes down <m>2</m> and over <m>3</m>:<md>
+<mrow>m = \frac{2 - 4}{3 - 0} = -\frac{2}{3}</mrow>
+</md></p>
+<p>The equation is <m>y = -\frac{2}{3}x + 4</m>. The line falls from left to right, which matches the negative slope.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: from tables -->
+<exercise xml:id="xr108-lt10-tables">
+<introduction>
+<p>Each table below shows a linear relationship. Find the slope and the <m>y</m>-intercept, and explain how you know. Then write an equation in the form <m>y = mx + b</m>.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row bottom="minor">
+<cell right="minor"><m>x</m></cell>
+<cell right="minor"><m>3</m></cell>
+<cell right="minor"><m>5</m></cell>
+<cell right="minor"><m>7</m></cell>
+<cell><m>9</m></cell>
+</row>
+<row>
+<cell right="minor"><m>y</m></cell>
+<cell right="minor"><m>2</m></cell>
+<cell right="minor"><m>12</m></cell>
+<cell right="minor"><m>22</m></cell>
+<cell><m>32</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>Each time <m>x</m> goes up by <m>2</m>, <m>y</m> goes up by <m>10</m>, so<md>
+<mrow>m = \frac{10}{2} = 5</mrow>
+</md></p>
+<p>The table does not show <m>x = 0</m>. To get there from <m>x = 3</m>, go back <m>3</m> steps of <m>1</m>, which subtracts <m>3(5) = 15</m> from <m>y</m>:<md>
+<mrow>b = 2 - 15 = -13</mrow>
+</md></p>
+<p>The equation is <m>y = 5x - 13</m>. Check with the last column: <m>5(9) - 13 = 32</m>.</p>
+<p>Watch for <m>b = 2</m>. The first column of the table is <m>x = 3</m>, not <m>x = 0</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row bottom="minor">
+<cell right="minor"><m>x</m></cell>
+<cell right="minor"><m>-2</m></cell>
+<cell right="minor"><m>1</m></cell>
+<cell right="minor"><m>4</m></cell>
+<cell><m>10</m></cell>
+</row>
+<row>
+<cell right="minor"><m>y</m></cell>
+<cell right="minor"><m>11</m></cell>
+<cell right="minor"><m>5</m></cell>
+<cell right="minor"><m>-1</m></cell>
+<cell><m>-13</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>The <m>x</m>-values do not go up by the same amount, so use two points. From <m>(1, 5)</m> to <m>(4, -1)</m>:<md>
+<mrow>m = \frac{-1 - 5}{4 - 1} = \frac{-6}{3} = -2</mrow>
+</md></p>
+<p>Going back from <m>x = 1</m> to <m>x = 0</m> is one step back, so <m>y</m> goes up by <m>2</m>:<md>
+<mrow>b = 5 + 2 = 7</mrow>
+</md></p>
+<p>The equation is <m>y = -2x + 7</m>. Check: <m>-2(-2) + 7 = 11</m> and <m>-2(10) + 7 = -13</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>This table is not linear. Explain how you can tell.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row bottom="minor">
+<cell right="minor"><m>x</m></cell>
+<cell right="minor"><m>0</m></cell>
+<cell right="minor"><m>1</m></cell>
+<cell right="minor"><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row>
+<cell right="minor"><m>y</m></cell>
+<cell right="minor"><m>3</m></cell>
+<cell right="minor"><m>5</m></cell>
+<cell right="minor"><m>9</m></cell>
+<cell><m>15</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>Each time <m>x</m> goes up by <m>1</m>, <m>y</m> goes up by <m>2</m>, then <m>4</m>, then <m>6</m>. The rate of change is not the same each time, so the relationship is not linear.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: from words -->
+<exercise xml:id="xr108-lt10-words">
+<introduction>
+<p>Each situation below describes a linear relationship. Find the slope and the <m>y</m>-intercept, and explain how you know. Then write an equation in the form <m>y = mx + b</m>.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>A candle is <m>12</m> inches tall when it is lit, and it burns down <m>0.8</m> inches each hour. Let <m>x</m> be the number of hours after the candle is lit and <m>y</m> the height of the candle, in inches.</p>
+</statement>
+<answer>
+<p>The starting height is <m>12</m> inches when <m>x = 0</m>, so <m>b = 12</m>. The height goes down <m>0.8</m> inches each hour, so <m>m = -0.8</m>. The slope is negative because the height is decreasing.</p>
+<p>The equation is <m>y = -0.8x + 12</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>A savings jar has <m>\$35</m> in it, and its owner adds <m>\$15</m> to it at the end of each week. Let <m>x</m> be the number of weeks from now and <m>y</m> the amount of money in the jar, in dollars.</p>
+</statement>
+<answer>
+<p>The jar starts with <m>\$35</m>, so <m>b = 35</m>. It gains <m>\$15</m> each week, so <m>m = 15</m>.</p>
+<p>The equation is <m>y = 15x + 35</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt3">
+<title>LT3: Number Patterns</title>
+<introduction>
+<p>On the final, this learning target is one question about a list of numbers that changes by the same amount each step. You describe the pattern, move several spots forward and back from a number in the list, and write nearby numbers in terms of <m>x</m>. If the list goes up by <m>d</m> each step, moving <m>n</m> spots forward adds <m>n \cdot d</m> and moving <m>n</m> spots back subtracts <m>n \cdot d</m>.</p>
+</introduction>
+
+<page>
+<!-- LT3: increasing list -->
+<exercise xml:id="xr108-lt3-up">
+<introduction>
+<p>The numbers below follow a pattern.<md>
+<mrow>9, \quad 23, \quad 37, \quad 51, \quad 65, \quad 79, \quad \ldots</mrow>
+</md></p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Describe in words how to get from one number in the list to the next.</p>
+</statement>
+<answer>
+<p>Add <m>14</m> to get the next number.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>The number <m>513</m> is in this list. Find the number six spots after <m>513</m> and the number three spots before <m>513</m>. Show how you found each one.</p>
+</statement>
+<answer>
+<p>Six spots after: moving forward six spots adds <m>14</m> six times.<md>
+<mrow>513 + 6(14) = 513 + 84 = 597</mrow>
+</md></p>
+<p>Three spots before: moving back three spots subtracts <m>14</m> three times.<md>
+<mrow>513 - 3(14) = 513 - 42 = 471</mrow>
+</md></p>
+<p>Watch for <m>513 + 6 = 519</m>. Six spots means six steps of <m>14</m>, not adding <m>6</m>.</p>
+</answer>
+</task>
+
+<task>
+<statement>
+<p>Suppose <m>x</m> is a number somewhere in this list. Fill in the table, writing each entry in terms of <m>x</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col width="20%"/>
+<col width="20%"/>
+<col width="20%"/>
+<col width="20%"/>
+<col width="20%"/>
+<row header="yes" bottom="minor">
+<cell right="minor">Two spots before</cell>
+<cell right="minor">Previous</cell>
+<cell right="minor">Current</cell>
+<cell right="minor">Next</cell>
+<cell>Two spots after</cell>
+</row>
+<row>
+<cell right="minor"><m>\rule{0pt}{0.45in}</m></cell>
+<cell right="minor"><m>\rule{0pt}{0.45in}</m></cell>
+<cell right="minor"><m>x</m></cell>
+<cell right="minor"><m>\rule{0pt}{0.45in}</m></cell>
+<cell><m>\rule{0pt}{0.45in}</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>Each step forward adds <m>14</m> and each step back subtracts <m>14</m>, so the row reads<md>
+<mrow>x - 28, \quad x - 14, \quad x, \quad x + 14, \quad x + 28</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Write the number ten spots after <m>x</m> in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p>Ten steps of <m>14</m> adds <m>140</m>, so the number is <m>x + 140</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT3: decreasing list -->
+<exercise xml:id="xr108-lt3-down">
+<introduction>
+<p>A different list follows the pattern below.<md>
+<mrow>50, \quad 44, \quad 38, \quad 32, \quad 26, \quad \ldots</mrow>
+</md></p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Describe in words how to get from one number in the list to the next.</p>
+</statement>
+<answer>
+<p>Subtract <m>6</m> to get the next number.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>The number <m>-34</m> is in this list. Find the number three spots after <m>-34</m> and the number two spots before <m>-34</m>.</p>
+</statement>
+<answer>
+<p>Three spots after: each step subtracts <m>6</m>, so<md>
+<mrow>-34 - 3(6) = -34 - 18 = -52</mrow>
+</md></p>
+<p>Two spots before: going back undoes the subtraction, so add <m>6</m> twice.<md>
+<mrow>-34 + 2(6) = -34 + 12 = -22</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>If <m>x</m> is a number in this list, write the next number, the previous number, the number three spots after <m>x</m>, and the number two spots before <m>x</m>, all in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p>Next: <m>x - 6</m>. Previous: <m>x + 6</m>. Three spots after: <m>x - 18</m>. Two spots before: <m>x + 12</m>.</p>
+<p>In a list that goes down, the numbers after <m>x</m> are smaller, so they subtract, and the numbers before <m>x</m> are larger, so they add. Watch for <m>x + 18</m> and <m>x - 12</m>, which have the signs switched.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT3: work backward to the step size -->
+<exercise xml:id="xr108-lt3-backward">
+<introduction>
+<p>A list of numbers changes by the same amount each step. If <m>x</m> is a number in the list, the number three spots after <m>x</m> is <m>x + 27</m>.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>How much does the list change from one number to the next? Explain how you know.</p>
+</statement>
+<answer>
+<p>Three steps add <m>27</m> in all, so each step adds <m>27 \div 3 = 9</m>. The list goes up by <m>9</m> each time.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>The number <m>100</m> is in this list. What number comes right before <m>100</m>? What number is two spots after <m>100</m>?</p>
+</statement>
+<answer>
+<p>Right before: <m>100 - 9 = 91</m>. Two spots after: <m>100 + 2(9) = 118</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

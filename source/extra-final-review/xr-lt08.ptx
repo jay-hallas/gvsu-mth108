@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr108-lt8">
+<title>LT8: Proportional Relationships</title>
+<introduction>
+<p>On the final, this learning target is one question about a graph of a cost. You explain how you can tell the relationship is proportional, write an equation of the form <m>y = kx</m>, find the output for a given input, and find the input for a given output. A proportional relationship has a graph that is a straight line through <m>(0, 0)</m>, and in a table, <m>\frac{y}{x}</m> is the same for every pair.</p>
+</introduction>
+
+<page>
+<!-- LT8: from a graph -->
+<exercise xml:id="xr108-lt8-trail-mix">
+<introduction>
+<p>A grocery store sells trail mix by the pound. The graph shows the cost of buying different amounts of trail mix.</p>
+<image width="60%">
+<shortdescription>A straight line through the origin showing the cost of trail mix, with marked points at 2.5 pounds and 5 pounds.</shortdescription>
+<description>
+<p>The horizontal axis is weight in pounds, from 0 to 8. The vertical axis is cost in dollars, from 0 to 56. A straight line starts at (0, 0) and rises to the right. The points (2.5, 16) and (5, 32) are marked on the line.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt8-trail">
+<diagram dimensions="(460,380)" margins="(60,50,140,18)">
+<coordinates bbox="(-0.4,-4.48,8.4,60.48)">
+<grid-axes hticks="(0,0.5,8)" hlabels="(0,1,8)" vticks="(0,4,56)" vlabels="(0,8,56)" spacings="((0,0.5,8),(0,4,56))" h-zero-label="yes">
+<xlabel alignment="se">Weight (pounds)</xlabel>
+<ylabel alignment="ne">Cost (dollars)</ylabel>
+</grid-axes>
+<line endpoints="((0,0),(8,51.2))" stroke="#0072CE" thickness="3"/>
+<point p="(0,0)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(2.5,16)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(5,32)" size="4" fill="#002967" stroke="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>How can you tell from the graph that this is a proportional relationship?</p>
+</statement>
+<answer>
+<p>The graph is a straight line that goes through the origin, <m>(0, 0)</m>. Zero pounds of trail mix costs zero dollars.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Let <m>x</m> be the weight of the trail mix in pounds and <m>C</m> the cost in dollars. Write an equation for <m>C</m> in terms of <m>x</m>. Show how you found it.</p>
+</statement>
+<answer>
+<p>The point <m>(5, 32)</m> means <m>5</m> pounds cost <m>\$32</m>, so the cost per pound is<md>
+<mrow>k = \frac{32}{5} = 6.40 \text{ dollars per pound}</mrow>
+</md>The equation is <m>C = 6.4x</m>.</p>
+<p>The other marked point gives the same rate: <m>\frac{16}{2.5} = 6.40</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>How much do <m>3.5</m> pounds of trail mix cost?</p>
+</statement>
+<answer>
+<p><m>C = 6.4(3.5) = 22.40</m>, so <m>3.5</m> pounds cost <m>\$22.40</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>A customer spent <m>\$40</m> on trail mix. How many pounds did they buy?</p>
+</statement>
+<answer>
+<p><md>
+<mrow>6.4x \amp= 40</mrow>
+<mrow>x \amp= \frac{40}{6.4} = 6.25</mrow>
+</md></p>
+<p>The customer bought <m>6.25</m> pounds of trail mix.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT8: a line that is not proportional -->
+<exercise xml:id="xr108-lt8-taxi">
+<introduction>
+<p>The graph shows the fare for a taxi ride based on the distance of the ride.</p>
+<image width="60%">
+<shortdescription>A straight line showing taxi fare that starts at 4 dollars on the vertical axis.</shortdescription>
+<description>
+<p>The horizontal axis is distance in miles, from 0 to 10. The vertical axis is fare in dollars, from 0 to 28. A straight line starts at (0, 4) and rises to the right. The points (0, 4) and (5, 14) are marked on the line.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr108-lt8-taxi">
+<diagram dimensions="(460,380)" margins="(60,50,140,18)">
+<coordinates bbox="(-0.5,-2.24,10.5,30.24)">
+<grid-axes hticks="(0,1,10)" hlabels="(0,1,10)" vticks="(0,2,28)" vlabels="(0,4,28)" spacings="((0,1,10),(0,2,28))" h-zero-label="yes">
+<xlabel alignment="se">Distance (miles)</xlabel>
+<ylabel alignment="ne">Fare (dollars)</ylabel>
+</grid-axes>
+<line endpoints="((0,4),(10,24))" stroke="#0072CE" thickness="3"/>
+<point p="(0,4)" size="4" fill="#002967" stroke="#002967"/>
+<point p="(5,14)" size="4" fill="#002967" stroke="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Is this a proportional relationship? Explain how you can tell from the graph.</p>
+</statement>
+<answer>
+<p>No. The graph is a straight line, but it does not go through the origin. It starts at <m>\$4</m>, so a ride of <m>0</m> miles still costs <m>\$4</m>. Comparing ratios shows the same thing: a <m>5</m>-mile ride costs <m>\frac{14}{5} = 2.80</m> dollars per mile, but a <m>10</m>-mile ride costs <m>\frac{24}{10} = 2.40</m> dollars per mile. The ratio is not the same for every point.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: from tables -->
+<exercise xml:id="xr108-lt8-tables">
+<introduction>
+<p>Only one of the tables below shows a proportional relationship.</p>
+<sidebyside widths="45% 45%" margins="0%">
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Hours worked</cell>
+<cell>Pay (dollars)</cell>
+</row>
+<row><cell right="minor"><m>3</m></cell><cell><m>57</m></cell></row>
+<row><cell right="minor"><m>5</m></cell><cell><m>95</m></cell></row>
+<row><cell right="minor"><m>8</m></cell><cell><m>152</m></cell></row>
+<row><cell right="minor"><m>12</m></cell><cell><m>228</m></cell></row>
+</tabular>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Tickets</cell>
+<cell>Cost (dollars)</cell>
+</row>
+<row><cell right="minor"><m>2</m></cell><cell><m>26</m></cell></row>
+<row><cell right="minor"><m>4</m></cell><cell><m>46</m></cell></row>
+<row><cell right="minor"><m>6</m></cell><cell><m>66</m></cell></row>
+<row><cell right="minor"><m>8</m></cell><cell><m>86</m></cell></row>
+</tabular>
+</sidebyside>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Which table is proportional? Explain how you know, and explain why the other table is not.</p>
+</statement>
+<answer>
+<p>The pay table is proportional. Dividing pay by hours gives the same number every time:<md>
+<mrow>\frac{57}{3} = 19, \quad \frac{95}{5} = 19, \quad \frac{152}{8} = 19, \quad \frac{228}{12} = 19</mrow>
+</md></p>
+<p>The ticket table is not. Dividing cost by tickets gives <m>\frac{26}{2} = 13</m> but <m>\frac{46}{4} = 11.5</m>, so the ratio changes. The tickets cost <m>\$10</m> each plus a <m>\$6</m> fee, and the fee keeps the relationship from being proportional.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>For the proportional table, let <m>x</m> be the hours worked and <m>y</m> the pay in dollars. Write an equation for <m>y</m> in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p><m>y = 19x</m></p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT8: from a sentence -->
+<exercise xml:id="xr108-lt8-miles">
+<introduction>
+<p>A car uses gas at a steady rate on the highway and travels <m>168</m> miles on <m>6</m> gallons of gas. Let <m>x</m> be the number of gallons used and <m>y</m> the number of miles traveled.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Write an equation for <m>y</m> in terms of <m>x</m>.</p>
+</statement>
+<answer>
+<p>The car goes <m>\frac{168}{6} = 28</m> miles per gallon, so <m>y = 28x</m>.</p>
+</answer>
+</task>
+
+<task>
+<statement>
+<p>Complete the table.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Gallons, <m>x</m></cell>
+<cell>Miles, <m>y</m></cell>
+</row>
+<row><cell right="minor"><m>0</m></cell><cell><m>\rule{0pt}{0.3in}</m></cell></row>
+<row><cell right="minor"><m>1</m></cell><cell><m>\rule{0pt}{0.3in}</m></cell></row>
+<row><cell right="minor"><m>2.5</m></cell><cell><m>\rule{0pt}{0.3in}</m></cell></row>
+<row><cell right="minor"><m>\rule{0pt}{0.3in}</m></cell><cell><m>98</m></cell></row>
+<row><cell right="minor"><m>10</m></cell><cell><m>\rule{0pt}{0.3in}</m></cell></row>
+</tabular>
+</statement>
+<answer>
+<p>Multiply gallons by <m>28</m> to get miles, and divide miles by <m>28</m> to get gallons.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor">Gallons, <m>x</m></cell>
+<cell>Miles, <m>y</m></cell>
+</row>
+<row><cell right="minor"><m>0</m></cell><cell><m>0</m></cell></row>
+<row><cell right="minor"><m>1</m></cell><cell><m>28</m></cell></row>
+<row><cell right="minor"><m>2.5</m></cell><cell><m>70</m></cell></row>
+<row><cell right="minor"><m>3.5</m></cell><cell><m>98</m></cell></row>
+<row><cell right="minor"><m>10</m></cell><cell><m>280</m></cell></row>
+</tabular>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>
